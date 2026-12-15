@@ -651,9 +651,10 @@ function genProcedural(code) {
 let decks = {}, deckLang = null, prompt = "", kind = "word", remoteBuf = [], promptSeq = 0;
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function maxPhraseChars(code) {
+  // Handwriting takes far more room than the typed prompt: budget roughly 24px per letter (48px per hanzi)
   const w = cv.clientWidth || innerWidth;
-  if (code === "zh") return w < 540 ? 12 : 24;
-  return w < 560 ? 32 : 58;
+  if (code === "zh") return Math.max(6, Math.floor(w / 48));
+  return Math.max(14, Math.floor(w / 24));
 }
 async function fetchRemotePrompt(l, reqKind) {
   if (!CONFIG.useSupabasePrompts || !live) return null;
@@ -702,7 +703,8 @@ async function nextPrompt() {
       if (seq !== promptSeq) return;
       const maxLen = maxPhraseChars(lang.code);
       let phrasePool = [...pool.short_phrase, ...pool.long_phrase].filter(s => s.length <= maxLen);
-      if (!phrasePool.length) phrasePool = [...pool.short_phrase, ...pool.long_phrase];
+      // Too few sentences fit this screen (phones held upright): use words instead of repeating the same few
+      if (phrasePool.length < 5) phrasePool = [];
 
       chosenKind = wantKind;
       if (chosenKind === "phrase" && !phrasePool.length) chosenKind = "word";
