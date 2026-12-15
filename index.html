@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Handwriting collection</title>
+<meta name="claude:search" content="A handwriting collection page for building a handwriting recognition dataset. Contributors pick a writing language, accept a consent form, choose words, sentences or a mix, pick how many to write or choose endless mode, then write each prompted word or short sentence with a stylus or finger on a drawing pad with undo, clear, skip and next. Clean paper and ink look with a ballpoint blue accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#141414,#f1efe9);--mute:light-dark(#5c5f66,#a4a7ad);--line:light-dark(#e2e2dc,#2c2e31);--pad:light-dark(#fbfbf7,#1a1b1d);--blue:light-dark(#1f4fd8,#86a5ff);--onblue:light-dark(#ffffff,#0c1530)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--bg);padding:0 18px;font-weight:600}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.primary{background:var(--blue);color:var(--onblue);border-color:var(--blue)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#start{max-width:640px;margin:0 auto;padding:clamp(32px,7vw,72px) max(20px,env(safe-area-inset-left)) 48px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:800;margin:0 0 16px;letter-spacing:-.02em}
+.lead{font-size:18px;color:var(--mute);margin:0 0 36px}
+h2{font-size:19px;margin:0 0 12px}
+.amounts{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.amounts button{min-width:76px;height:52px;font-size:17px}
+.amounts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.consent{border:1px solid var(--line);border-radius:18px;padding:6px 18px;margin-bottom:24px}
+.consent label{display:flex;gap:14px;align-items:flex-start;padding:14px 0;cursor:pointer}
+.consent label+label{border-top:1px solid var(--line)}
+.consent input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--blue)}
+.opt{color:var(--mute)}
+#go{width:100%;height:56px;font-size:18px}
+.demo{font-size:14px;color:var(--mute);margin:14px 0 0;text-align:center}
+details{margin-top:36px;border-top:1px solid var(--line);padding-top:18px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details h3{font-size:16px;margin:20px 0 4px}
+details p{margin:0;color:var(--mute)}
+details a{color:var(--blue)}
+</style>
+<main id="start">
+  <h1>Lend us your handwriting</h1>
+  <p class="lead">We're building open-source handwriting recognition. Write a few words with your stylus or finger and they become training data.</p>
+
+  <h2>Which language will you write in?</h2>
+  <div class="amounts" id="langs"></div>
+
+  <h2>What do you want to write?</h2>
+  <div class="amounts" id="kinds">
+    <button type="button" data-k="word" aria-pressed="false">Words</button>
+    <button type="button" data-k="phrase" aria-pressed="false">Sentences</button>
+    <button type="button" data-k="mixed" aria-pressed="true">Mixed</button>
+  </div>
+
+  <h2>How many?</h2>
+  <div class="amounts" id="amounts">
+    <button type="button" data-n="10" aria-pressed="false">10</button>
+    <button type="button" data-n="25" aria-pressed="true">25</button>
+    <button type="button" data-n="50" aria-pressed="false">50</button>
+    <button type="button" data-n="0" aria-pressed="false">Endless</button>
+  </div>
+
+  <div class="consent">
+    <label><input type="checkbox" id="c-train"><span>I agree that the handwriting I submit is stored and used to train handwriting recognition models, which will be released as open source. I've read the privacy notice below.</span></label>
+    <label><input type="checkbox" id="c-age"><span>I am <span class="age">16</span> or older.</span></label>
+    <label><input type="checkbox" id="c-public"><span>I also allow my samples to be included in a public dataset, if one is released. <span class="opt">Optional</span></span></label>
+  </div>
+
+  <button type="button" class="primary" id="go" disabled>Start writing</button>
+  <p class="demo" id="demo" hidden>Preview mode: no database is connected, so nothing leaves this device.</p>
+
+  <details>
+    <summary>Privacy notice</summary>
+    <h3>Who we are</h3>
+    <p><span class="ctrl"></span>. Contact: <a class="mail"></a></p>
+    <h3>What we collect</h3>
+    <p>The pen strokes you draw (position, timing and pressure), the word you were asked to write, your drawing area size, your input type (pen, finger or mouse) and the time of submission. We don't ask for your name or email, and IP addresses are not part of the dataset. Our hosting provider keeps short-lived technical logs.</p>
+    <h3>Why, and on what basis</h3>
+    <p>To train and evaluate handwriting recognition models, based on your consent (GDPR Article 6(1)(a)).</p>
+    <h3>What gets published</h3>
+    <p>The trained models are released as open source. Your handwriting itself only goes into a public dataset if you tick the optional box.</p>
+    <h3>Where and how long</h3>
+    <p>Stored in the EU (<span class="region"></span>) until the project ends or you ask us to delete it.</p>
+    <h3>Your rights</h3>
+    <p>You can ask to see or delete your samples and withdraw consent at any time, using the contribution code you get at the end. Withdrawing doesn't change models that were already trained or released. You can complain to Datatilsynet, the Norwegian Data Protection Authority.</p>
+    <h3>Please don't</h3>
+    <p>Write your name, signature or anything personal. Only write the word shown.</p>
+  </details>
+</main>
+
+<style>
+#write{position:fixed;inset:0;display:flex;flex-direction:column;padding:max(12px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));gap:12px;background:var(--bg)}
+.top{display:flex;align-items:center;gap:12px}
+#count{font-weight:600;color:var(--mute);flex:1;font-variant-numeric:tabular-nums}
+#sync{font-size:14px;color:var(--mute)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .25s}
+#word{font-family:"Schibsted Grotesk","PingFang SC","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;align-self:center;font-size:clamp(36px,7vw,64px);font-weight:800;line-height:1.1;margin:4px 0 2px;text-align:center;overflow-wrap:anywhere;max-width:100%}
+#word.long{font-size:clamp(24px,4.2vw,38px);font-weight:700;line-height:1.25}
+.padwrap{position:relative;flex:1;border:1px solid var(--line);border-radius:20px;background:var(--pad);overflow:hidden}
+.padwrap::after{content:"";position:absolute;left:5%;right:5%;top:64%;border-top:2px dashed var(--line);pointer-events:none}
+#pad{position:absolute;inset:0;width:100%;height:100%;touch-action:none;color:var(--ink);cursor:crosshair}
+.tools{display:flex;gap:10px;flex-wrap:wrap}
+.tools button{height:52px;font-size:17px}
+#next{flex:1;min-width:140px}
+</style>
+<section id="write" hidden>
+  <div class="top">
+    <span id="count"></span>
+    <span id="sync"></span>
+    <button type="button" id="finish">Finish</button>
+  </div>
+  <div class="bar" id="bar"><i></i></div>
+  <div id="word"></div>
+  <div class="padwrap"><canvas id="pad"></canvas></div>
+  <div class="tools">
+    <button type="button" id="undo" disabled>Undo</button>
+    <button type="button" id="clear" disabled>Clear</button>
+    <button type="button" id="skip">Skip</button>
+    <button type="button" class="primary" id="next" disabled>Next</button>
+  </div>
+</section>
+
+<style>
+#done{max-width:560px;margin:0 auto;padding:clamp(48px,10vw,96px) 20px 48px;text-align:center}
+#done-n{font-size:clamp(64px,14vw,120px);font-weight:800;line-height:1;margin:0;color:var(--blue)}
+#done-msg{font-size:18px;margin:16px 0 32px}
+.code{border:1px solid var(--line);border-radius:18px;padding:18px;text-align:left;margin-bottom:28px}
+.code p{margin:0 0 10px;color:var(--mute);font-size:15px}
+.code div{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.code code{flex:1;font:600 15px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.again{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+</style>
+<main id="done" hidden>
+  <p id="done-n">0</p>
+  <p id="done-msg"></p>
+  <div class="code">
+    <p>Your contribution code. Keep it if you might want your samples deleted later.</p>
+    <div><code id="code"></code><button type="button" id="copy">Copy</button></div>
+  </div>
+  <div class="again">
+    <button type="button" class="primary" id="more">Write more</button>
+    <button type="button" id="home">Back to start</button>
+  </div>
+</main>
+
+<script>
+{
+/* ===== Configuration: fill these in before publishing ===== */
+const CONFIG = {
+  supabaseUrl: "https://liajqxbduqyuupapndrc.supabase.co",          // e.g. https://abcdefgh.supabase.co
+  supabaseAnonKey: "sb_publishable_vWD7_4Xk5dM0J2oz-pRPmw_rojNjBB9",      // the publishable key (sb_publishable_...) or legacy anon key
+  controller: "The Mnemo team",
+  contactEmail: "privacy@mnemo.one",
+  region: "Ireland",
+  minAge: 16,
+  consentVersion: "2026-12-15",
+  // Add a language by adding an entry. code is saved with every sample.
+  languages: [
+    { code: "en", name: "English", phrases: ["The quick brown fox jumps over the lazy dog.", "Sphinx of black quartz, judge my vow.", "We left the harbour just after 6 o'clock.", "Could you buy milk, eggs and bread?", "The train to Oslo leaves at 14:35.", "She wrote the letter twice before sending it.", "It rained all week, so we stayed inside.", "My grandmother grows tomatoes every summer.", "Turn left at the bakery, then keep going.", "The meeting moved to Thursday, March 3rd.", "Please don't forget your keys!", "How many stars can you count tonight?", "A cold wind blew across the empty field.", "He paid $12.50 for two tickets.", "Our cat sleeps on the warm windowsill.", "The library closes early on Sundays.", "Quiet zebras jog past the old museum.", "Fresh snow covered the mountain overnight.", "I'll call you when I get home.", "The recipe needs 3 cups of flour.", "Lightning lit up the whole valley.", "Every morning starts with a cup of tea.", "Mix the paint until it turns deep green.", "They walked along the beach at sunset.", "Is this seat taken?", "The old bridge was built in 1887.", "Keep the receipt, just in case.", "Buy two apples, one lemon and some yogurt.", "Exams start next week, so study hard.", "The box of jazz records was very heavy.", "Wait here; I'll be back in 10 minutes.", "Why does the kettle whistle so loudly?", "Send me the photos from Friday.", "Six pilots flew over the frozen lake.", "Bring an extra jacket (it gets cold)."],
+      words: [
+      "the","and","people","water","house","quick","brown","fox","jumps","over","lazy","dog","apple","river","mountain",
+      "yellow","window","garden","music","letter","number","paper","pencil","school","doctor","heart","light","night",
+      "morning","evening","coffee","bread","butter","winter","summer","autumn","travel","station","bridge","forest",
+      "island","ocean","planet","rocket","simple","strange","quiet","happy","little","enough","through","thought",
+      "rhythm","knowledge","question","answer","because","between","together","yesterday","tomorrow","probably",
+      "beautiful","Friday","Wednesday","London","Hello","Why?","don't","e-mail","42","1999","3.14","07:30"
+    ]},
+    { code: "de", name: "Deutsch", phrases: ["Franz jagt im komplett verwahrlosten Taxi quer durch Bayern.", "Der Zug nach München fährt um 9 Uhr ab.", "Wir trinken jeden Morgen Kaffee.", "Die Straße ist nach dem Regen nass.", "Können Sie mir bitte helfen?", "Im Winter fällt hier viel Schnee.", "Meine Schwester wohnt in Köln.", "Das Frühstück steht auf dem Tisch.", "Über die Brücke gehen wir zu Fuß.", "Vergiss nicht, die Tür abzuschließen!", "Wie spät ist es eigentlich?", "Der Hund schläft unter dem Stuhl.", "Morgen gehen wir ins Schwimmbad.", "Ich habe 3 Äpfel und 2 Birnen gekauft.", "Das Buch liegt auf dem Küchentisch.", "Die Kinder spielen draußen im Garten."],
+      words: [
+      "Straße","Mädchen","schön","Brücke","Größe","Käse","Fußball","über","Bäckerei","Frühstück","Hund","Haus",
+      "Wasser","Zeitung","Schmetterling","Kühlschrank","weiß","heißen","Äpfel","Öl","Übung","grün","Mutter","Vater",
+      "Freund","Arbeit","Wohnung","Zucker","Fenster","Stuhl","morgen","gestern","warum","vielleicht","zwölf","Löwe",
+      "Tür","Gemüse","Geschwindigkeit","Donnerstag"
+    ]},
+    { code: "pl", name: "Polski", phrases: ["Pchnąć w tę łódź jeża lub ośm skrzyń fig.", "Zażółć gęślą jaźń.", "Pociąg do Krakowa odjeżdża o 8:15.", "Jutro idziemy do kina z przyjaciółmi.", "Czy możesz mi pomóc?", "Kot śpi na ciepłym parapecie.", "Zimą w górach jest dużo śniegu.", "Kupiłem chleb, masło i dwa jabłka.", "Moja babcia piecze najlepsze ciasto.", "Nie zapomnij zamknąć drzwi!", "Rzeka płynie wolno przez miasto.", "Lubię czytać książki wieczorem.", "Która jest teraz godzina?", "Wczoraj padał deszcz przez cały dzień."],
+      words: [
+      "źdźbło","żółw","gęś","jabłko","dziękuję","cześć","książka","mąż","ręka","słońce","pięć","łódź","źródło","ćma",
+      "śnieg","żaba","chleb","woda","szkoła","przyjaciel","miłość","jutro","wczoraj","dlaczego","może","róża",
+      "pszczoła","chrząszcz","ząb","kość","język","rzeka","góra","miasto","dom","kot","pies","zielony","żółty","niedziela"
+    ]},
+    { code: "nb", name: "Norsk", phrases: ["Vår sære Zulu fra badeøya spilte jo whist og quickstep i min taxi.", "Bussen til sentrum går klokka 07:45.", "Vi gikk tur i fjellet på søndag.", "Kan du kjøpe melk og brød?", "Katten sover på det varme vindusbrettet.", "Det snødde hele natta i Trondheim.", "Husk å låse døra når du går!", "Bestemor baker de beste vaflene.", "Hvor mye koster billetten?", "Elva renner stille gjennom byen.", "Jeg leser en bok hver kveld.", "Møtet er flyttet til torsdag.", "Blåbærene er modne i august.", "Vi så nordlyset fra hytta."],
+      words: [
+      "og","ikke","hjem","skole","fjell","sjø","båt","øye","ære","blåbær","smørbrød","kjøkken","høst","våren",
+      "lærer","jordbær","gøy","hjerte","brød","kaffe","mørke","lys","rød","grønn","gul","Trondheim","Bergen",
+      "kjærlighet","sykkel","fotball","regnvær","snø","ærlig","hvorfor","kanskje","språk","dør","skjære","tusen"
+    ]},
+    { code: "zh", name: "中文", phrases: ["今天天气很好。", "我们明天去学校。", "你喜欢喝茶吗？", "火车八点出发。", "我的猫在睡觉。", "请把门关上。", "这本书很有意思。", "周末我们去爬山吧。", "他每天早上跑步。", "现在几点了？", "妈妈做的饭很好吃。", "北京的冬天很冷。"],
+      words: [
+      "你好","谢谢","中国","学校","老师","朋友","水","火","山","人","大","小","天气","今天","明天","昨天","电话",
+      "电脑","书","汉字","学习","工作","医生","苹果","米饭","喝茶","北京","上海","爸爸","妈妈","猫","狗","红色",
+      "绿色","星期一","时间","快乐","飞机","火车","我们"
+    ]}
+  ]
+};
+/* ========================================================== */
+
+const live = !!(CONFIG.supabaseUrl && CONFIG.supabaseAnonKey);
+const $ = s => document.querySelector(s);
+const uuid = () => crypto.randomUUID ? crypto.randomUUID() :
+  "10000000-1000-4000-8000-100000000000".replace(/[018]/g, c => (c ^ crypto.getRandomValues(new Uint8Array(1))[0] & 15 >> c / 4).toString(16));
+
+document.querySelectorAll(".ctrl").forEach(e => e.textContent = CONFIG.controller);
+document.querySelectorAll(".mail").forEach(e => { e.textContent = CONFIG.contactEmail; e.href = "mailto:" + CONFIG.contactEmail; });
+document.querySelectorAll(".region").forEach(e => e.textContent = CONFIG.region);
+document.querySelectorAll(".age").forEach(e => e.textContent = CONFIG.minAge);
+$("#demo").hidden = live;
+
+const show = id => { for (const v of ["start", "write", "done"]) $("#" + v).hidden = v !== id; if (id === "write") fit(); };
+
+/* ----- Start screen ----- */
+const nav = (navigator.language || "en").toLowerCase();
+let lang = CONFIG.languages.find(l => nav.startsWith(l.code) || (l.code === "nb" && /^(no|nn)/.test(nav))) || CONFIG.languages[0];
+const langBox = $("#langs");
+CONFIG.languages.forEach(l => {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = l.name; b.dataset.code = l.code;
+  b.setAttribute("aria-pressed", l === lang);
+  langBox.append(b);
+});
+langBox.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  lang = CONFIG.languages.find(l => l.code === b.dataset.code);
+  for (const x of langBox.children) x.setAttribute("aria-pressed", x === b);
+});
+
+let kindMode = "mixed";
+$("#kinds").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  kindMode = b.dataset.k;
+  for (const x of $("#kinds").children) x.setAttribute("aria-pressed", x === b);
+});
+
+let target = 25;
+$("#amounts").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  target = +b.dataset.n;
+  for (const x of $("#amounts").children) x.setAttribute("aria-pressed", x === b);
+});
+const req = [$("#c-train"), $("#c-age")];
+const check = () => $("#go").disabled = !req.every(c => c.checked);
+req.forEach(c => c.addEventListener("change", check));
+
+let sessionId = null, roundDone = 0, total = 0;
+$("#go").addEventListener("click", () => {
+  if (!sessionId) {
+    sessionId = uuid();
+    send("start_session", { p_id: sessionId, p_consent_version: CONFIG.consentVersion, p_public_ok: $("#c-public").checked, p_mode: target ? String(target) : "endless" });
+  }
+  begin();
+});
+
+/* ----- Upload queue (sequential, retries on network errors) ----- */
+const queue = []; let busy = false, delay = 1000;
+function send(fn, body) { queue.push({ fn, body }); status(); flush(); }
+async function post({ fn, body }) {
+  if (!live) { await new Promise(r => setTimeout(r, 120)); return; }
+  const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/rpc/${fn}`, {
+    method: "POST",
+    // New sb_publishable_ keys go in apikey only; legacy anon JWT keys also need the Bearer header
+    headers: Object.assign({ apikey: CONFIG.supabaseAnonKey, "Content-Type": "application/json" },
+      CONFIG.supabaseAnonKey.startsWith("eyJ") ? { Authorization: "Bearer " + CONFIG.supabaseAnonKey } : {}),
+    body: JSON.stringify(body)
+  });
+  if (r.ok) return;
+  if (r.status >= 400 && r.status < 500 && r.status !== 408 && r.status !== 429) { console.warn("Rejected", fn, await r.text()); return; }
+  throw new Error("HTTP " + r.status);
+}
+async function flush() {
+  if (busy) return; busy = true;
+  while (queue.length) {
+    try { await post(queue[0]); queue.shift(); delay = 1000; status(); }
+    catch { status(true); setTimeout(flush, delay); delay = Math.min(delay * 2, 30000); break; }
+  }
+  busy = false;
+}
+function status(failed) {
+  const t = failed ? "Offline, retrying" : queue.length ? "Saving" : "";
+  $("#sync").textContent = t;
+  if (!$("#done").hidden) doneMsg();
+}
+addEventListener("beforeunload", e => { if (queue.length) e.preventDefault(); });
+
+/* ----- Prompts ----- */
+let decks = {}, deckLang = null, prompt = "", kind = "word";
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function nextPrompt() {
+  if (deckLang !== lang) { decks = {}; deckLang = lang; }
+  kind = kindMode === "mixed" ? (Math.random() < 0.5 ? "phrase" : "word") : kindMode;
+  if (kind === "phrase" && !(lang.phrases || []).length) kind = "word";
+  const src = kind === "phrase" ? lang.phrases : lang.words;
+  let d = decks[kind];
+  if (!d || d.i >= d.list.length) d = decks[kind] = { list: shuffle([...src]), i: 0 };
+  prompt = d.list[d.i++];
+  $("#word").classList.toggle("long", kind === "phrase");
+  $("#word").textContent = prompt;
+  $("#word").lang = lang.code;
+  strokes = []; history = []; draw(); ui();
+}
+function begin() {
+  roundDone = 0;
+  $("#bar").hidden = !target;
+  show("write"); nextPrompt();
+}
+
+/* ----- Drawing pad ----- */
+const cv = $("#pad"), ctx = cv.getContext("2d");
+let strokes = [], history = [], cur = null, pid = null, t0 = 0, penSeen = false, inputType = null;
+
+function fit() {
+  const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1;
+  if (!r.width) return;
+  cv.width = Math.round(r.width * d); cv.height = Math.round(r.height * d);
+  ctx.setTransform(d, 0, 0, d, 0, 0); draw();
+}
+const padObserver = new ResizeObserver(fit); padObserver.observe(cv);
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => draw());
+const themeObserver = new MutationObserver(() => draw()); themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+const width = p => 1.6 + p * 3.4;
+function seg(a, b) {
+  ctx.lineWidth = width(b[3]); ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
+}
+function dot(a) { ctx.beginPath(); ctx.arc(a[0], a[1], width(a[3]) / 2, 0, Math.PI * 2); ctx.fill(); }
+function draw() {
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  const ink = getComputedStyle(cv).color;
+  ctx.strokeStyle = ctx.fillStyle = ink; ctx.lineCap = ctx.lineJoin = "round";
+  for (const s of strokes) { dot(s[0]); for (let i = 1; i < s.length; i++) seg(s[i - 1], s[i]); }
+}
+const r1 = v => Math.round(v * 10) / 10, r3 = v => Math.round(v * 1000) / 1000;
+function point(e) {
+  const r = cv.getBoundingClientRect();
+  const p = e.pointerType === "mouse" || !e.pressure ? 0.5 : e.pressure;
+  return [r1(e.clientX - r.left), r1(e.clientY - r.top), Math.max(0, Math.round(e.timeStamp - t0)), r3(p)];
+}
+cv.addEventListener("pointerdown", e => {
+  if (e.pointerType === "pen") penSeen = true;
+  if (e.pointerType === "touch" && penSeen) return;   // palm rejection once a pen has been used
+  if (cur || e.button > 0) return;
+  e.preventDefault(); cv.setPointerCapture(e.pointerId); pid = e.pointerId;
+  if (!strokes.length) t0 = e.timeStamp;
+  inputType = e.pointerType;
+  cur = [point(e)]; strokes.push(cur); history.push("stroke");
+  const ink = getComputedStyle(cv).color; ctx.strokeStyle = ctx.fillStyle = ink; ctx.lineCap = ctx.lineJoin = "round";
+  dot(cur[0]);
+});
+cv.addEventListener("pointermove", e => {
+  if (e.pointerId !== pid || !cur) return;
+  let evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [];
+  if (!evs.length) evs = [e];
+  for (const ev of evs) { const p = point(ev); seg(cur[cur.length - 1], p); cur.push(p); }
+});
+const end = e => { if (e.pointerId !== pid) return; cur = null; pid = null; ui(); };
+cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
+
+function ui() {
+  const has = strokes.length > 0 && !cur;
+  $("#next").disabled = !has; $("#clear").disabled = !has; $("#undo").disabled = !history.length;
+  $("#count").textContent = target ? `${Math.min(roundDone + 1, target)} of ${target}` : `${roundDone} written`;
+  $("#bar i").style.width = target ? (roundDone / target * 100) + "%" : "0";
+}
+
+/* ----- Tools ----- */
+function undo() {
+  const h = history.pop(); if (!h) return;
+  if (h === "stroke") strokes.pop(); else strokes = h.restore;
+  draw(); ui();
+}
+function clear() { if (!strokes.length) return; history.push({ restore: strokes }); strokes = []; draw(); ui(); }
+function next() {
+  if (!strokes.length || cur) return;
+  send("submit_sample", {
+    p_session: sessionId, p_prompt: prompt, p_kind: kind, p_lang: lang.code, p_strokes: strokes,
+    p_width: Math.round(cv.clientWidth), p_height: Math.round(cv.clientHeight),
+    p_dpr: devicePixelRatio || 1, p_input: inputType
+  });
+  roundDone++; total++;
+  if (target && roundDone >= target) finish(); else nextPrompt();
+}
+$("#undo").addEventListener("click", undo);
+$("#clear").addEventListener("click", clear);
+$("#skip").addEventListener("click", nextPrompt);
+$("#next").addEventListener("click", next);
+$("#finish").addEventListener("click", finish);
+addEventListener("keydown", e => {
+  if ($("#write").hidden) return;
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); undo(); }
+  else if (e.key === "Enter") { e.preventDefault(); next(); }
+});
+
+/* ----- Done screen ----- */
+function doneMsg() {
+  const base = total === 1 ? "sample written. Thank you!" : "samples written. Thank you!";
+  $("#done-msg").textContent = queue.length ? `Saving ${queue.length} more, keep this page open…` : base;
+}
+function finish() {
+  $("#done-n").textContent = total;
+  $("#code").textContent = sessionId;
+  doneMsg(); show("done");
+}
+$("#copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(sessionId); $("#copy").textContent = "Copied"; }
+  catch { $("#copy").textContent = "Select and copy"; }
+});
+$("#more").addEventListener("click", begin);
+$("#home").addEventListener("click", () => show("start"));
+}
+</script>
+</body>
