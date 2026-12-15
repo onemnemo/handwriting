@@ -1,0 +1,10931 @@
+{
+ "lang": "zh",
+ "version": "1.0",
+ "bcp47": "zh-Hans",
+ "script": "Hans",
+ "label": "中文 (简体)",
+ "items": [
+  {
+   "id": "zh_w_0001",
+   "kind": "word",
+   "text": "政府",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0002",
+   "kind": "word",
+   "text": "因为",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0003",
+   "kind": "word",
+   "text": "或许",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0004",
+   "kind": "word",
+   "text": "科学",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0005",
+   "kind": "word",
+   "text": "处理",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0006",
+   "kind": "word",
+   "text": "死亡",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0007",
+   "kind": "word",
+   "text": "推荐",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0008",
+   "kind": "word",
+   "text": "知识",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0009",
+   "kind": "word",
+   "text": "连接",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0010",
+   "kind": "word",
+   "text": "投资",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0011",
+   "kind": "word",
+   "text": "增加",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0012",
+   "kind": "word",
+   "text": "杀菌",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0013",
+   "kind": "word",
+   "text": "属于",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0014",
+   "kind": "word",
+   "text": "人群",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0015",
+   "kind": "word",
+   "text": "经验",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0016",
+   "kind": "word",
+   "text": "独立",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0017",
+   "kind": "word",
+   "text": "频道",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0018",
+   "kind": "word",
+   "text": "海湾",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0019",
+   "kind": "word",
+   "text": "青春",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0020",
+   "kind": "word",
+   "text": "财产",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0021",
+   "kind": "word",
+   "text": "出席",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0022",
+   "kind": "word",
+   "text": "韩国",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0023",
+   "kind": "word",
+   "text": "纳入",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0024",
+   "kind": "word",
+   "text": "装载",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0025",
+   "kind": "word",
+   "text": "解释",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0026",
+   "kind": "word",
+   "text": "血液",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0027",
+   "kind": "word",
+   "text": "恶劣",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0028",
+   "kind": "word",
+   "text": "奥运",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0029",
+   "kind": "word",
+   "text": "冲突",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0030",
+   "kind": "word",
+   "text": "秘密",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0031",
+   "kind": "word",
+   "text": "九月",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0032",
+   "kind": "word",
+   "text": "健康",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0033",
+   "kind": "word",
+   "text": "遗憾",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0034",
+   "kind": "word",
+   "text": "爆炸",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0035",
+   "kind": "word",
+   "text": "右边",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0036",
+   "kind": "word",
+   "text": "皇帝",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0037",
+   "kind": "word",
+   "text": "扩大",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0038",
+   "kind": "word",
+   "text": "迎接",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0039",
+   "kind": "word",
+   "text": "搞定",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0040",
+   "kind": "word",
+   "text": "附近",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0041",
+   "kind": "word",
+   "text": "庆祝",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0042",
+   "kind": "word",
+   "text": "包含",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0043",
+   "kind": "word",
+   "text": "尚且",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0044",
+   "kind": "word",
+   "text": "招呼",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0045",
+   "kind": "word",
+   "text": "智慧",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0046",
+   "kind": "word",
+   "text": "敌人",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0047",
+   "kind": "word",
+   "text": "唯一",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0048",
+   "kind": "word",
+   "text": "阅读",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0049",
+   "kind": "word",
+   "text": "吉祥",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0050",
+   "kind": "word",
+   "text": "肠胃",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0051",
+   "kind": "word",
+   "text": "沙滩",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0052",
+   "kind": "word",
+   "text": "手枪",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0053",
+   "kind": "word",
+   "text": "坦克",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0054",
+   "kind": "word",
+   "text": "障碍",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0055",
+   "kind": "word",
+   "text": "蒙古",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0056",
+   "kind": "word",
+   "text": "勒令",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0057",
+   "kind": "word",
+   "text": "荣誉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0058",
+   "kind": "word",
+   "text": "估计",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0059",
+   "kind": "word",
+   "text": "逃跑",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0060",
+   "kind": "word",
+   "text": "阻止",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0061",
+   "kind": "word",
+   "text": "地震",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0062",
+   "kind": "word",
+   "text": "键盘",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0063",
+   "kind": "word",
+   "text": "途中",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0064",
+   "kind": "word",
+   "text": "搜索",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0065",
+   "kind": "word",
+   "text": "灾害",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0066",
+   "kind": "word",
+   "text": "旗帜",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0067",
+   "kind": "word",
+   "text": "遍地",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0068",
+   "kind": "word",
+   "text": "驻扎",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0069",
+   "kind": "word",
+   "text": "逼迫",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0070",
+   "kind": "word",
+   "text": "符号",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0071",
+   "kind": "word",
+   "text": "描写",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0072",
+   "kind": "word",
+   "text": "徒步",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0073",
+   "kind": "word",
+   "text": "抱歉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0074",
+   "kind": "word",
+   "text": "纷纷",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0075",
+   "kind": "word",
+   "text": "倍数",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0076",
+   "kind": "word",
+   "text": "暂时",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0077",
+   "kind": "word",
+   "text": "档案",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0078",
+   "kind": "word",
+   "text": "仪式",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0079",
+   "kind": "word",
+   "text": "虚假",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0080",
+   "kind": "word",
+   "text": "棒球",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0081",
+   "kind": "word",
+   "text": "雅致",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0082",
+   "kind": "word",
+   "text": "忍耐",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0083",
+   "kind": "word",
+   "text": "迪拜",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0084",
+   "kind": "word",
+   "text": "队伍",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0085",
+   "kind": "word",
+   "text": "乏味",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0086",
+   "kind": "word",
+   "text": "丁点",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0087",
+   "kind": "word",
+   "text": "偏差",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0088",
+   "kind": "word",
+   "text": "恢复",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0089",
+   "kind": "word",
+   "text": "患者",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0090",
+   "kind": "word",
+   "text": "搭车",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0091",
+   "kind": "word",
+   "text": "娱乐",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0092",
+   "kind": "word",
+   "text": "弄脏",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0093",
+   "kind": "word",
+   "text": "年龄",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0094",
+   "kind": "word",
+   "text": "首饰",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0095",
+   "kind": "word",
+   "text": "呈现",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0096",
+   "kind": "word",
+   "text": "哭泣",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0097",
+   "kind": "word",
+   "text": "服役",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0098",
+   "kind": "word",
+   "text": "堡垒",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0099",
+   "kind": "word",
+   "text": "巧妙",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0100",
+   "kind": "word",
+   "text": "依赖",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0101",
+   "kind": "word",
+   "text": "辩论",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0102",
+   "kind": "word",
+   "text": "平凡",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0103",
+   "kind": "word",
+   "text": "颗粒",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0104",
+   "kind": "word",
+   "text": "焦急",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0105",
+   "kind": "word",
+   "text": "幻想",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0106",
+   "kind": "word",
+   "text": "燃烧",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0107",
+   "kind": "word",
+   "text": "骚动",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0108",
+   "kind": "word",
+   "text": "宝剑",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0109",
+   "kind": "word",
+   "text": "凭借",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0110",
+   "kind": "word",
+   "text": "敦厚",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0111",
+   "kind": "word",
+   "text": "剂量",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0112",
+   "kind": "word",
+   "text": "践行",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0113",
+   "kind": "word",
+   "text": "刷牙",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0114",
+   "kind": "word",
+   "text": "兽医",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0115",
+   "kind": "word",
+   "text": "绘画",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0116",
+   "kind": "word",
+   "text": "颁布",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0117",
+   "kind": "word",
+   "text": "酷热",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0118",
+   "kind": "word",
+   "text": "绑定",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0119",
+   "kind": "word",
+   "text": "咱们",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0120",
+   "kind": "word",
+   "text": "阁楼",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0121",
+   "kind": "word",
+   "text": "丈夫",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0122",
+   "kind": "word",
+   "text": "珍珠",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0123",
+   "kind": "word",
+   "text": "荡漾",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0124",
+   "kind": "word",
+   "text": "渡口",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0125",
+   "kind": "word",
+   "text": "脉搏",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0126",
+   "kind": "word",
+   "text": "鉴别",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0127",
+   "kind": "word",
+   "text": "戒指",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0128",
+   "kind": "word",
+   "text": "亲吻",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0129",
+   "kind": "word",
+   "text": "榜样",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0130",
+   "kind": "word",
+   "text": "泡茶",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0131",
+   "kind": "word",
+   "text": "辅导",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0132",
+   "kind": "word",
+   "text": "嗯",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0133",
+   "kind": "word",
+   "text": "丑陋",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0134",
+   "kind": "word",
+   "text": "姻缘",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0135",
+   "kind": "word",
+   "text": "羊肉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0136",
+   "kind": "word",
+   "text": "锦绣",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0137",
+   "kind": "word",
+   "text": "晋升",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0138",
+   "kind": "word",
+   "text": "洪水",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0139",
+   "kind": "word",
+   "text": "尖锐",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0140",
+   "kind": "word",
+   "text": "壮观",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0141",
+   "kind": "word",
+   "text": "宫廷",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0142",
+   "kind": "word",
+   "text": "振动",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0143",
+   "kind": "word",
+   "text": "粗糙",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0144",
+   "kind": "word",
+   "text": "诱惑",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0145",
+   "kind": "word",
+   "text": "删除",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0146",
+   "kind": "word",
+   "text": "胶水",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0147",
+   "kind": "word",
+   "text": "赵",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0148",
+   "kind": "word",
+   "text": "御寒",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0149",
+   "kind": "word",
+   "text": "稿件",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0150",
+   "kind": "word",
+   "text": "逊色",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0151",
+   "kind": "word",
+   "text": "叔叔",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0152",
+   "kind": "word",
+   "text": "凌晨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0153",
+   "kind": "word",
+   "text": "氏族",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0154",
+   "kind": "word",
+   "text": "仓库",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0155",
+   "kind": "word",
+   "text": "手帕",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0156",
+   "kind": "word",
+   "text": "栏杆",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0157",
+   "kind": "word",
+   "text": "逮住",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0158",
+   "kind": "word",
+   "text": "纠正",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0159",
+   "kind": "word",
+   "text": "长吁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0160",
+   "kind": "word",
+   "text": "亏损",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0161",
+   "kind": "word",
+   "text": "浮云",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0162",
+   "kind": "word",
+   "text": "玻璃",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0163",
+   "kind": "word",
+   "text": "吐司",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0164",
+   "kind": "word",
+   "text": "磁铁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0165",
+   "kind": "word",
+   "text": "耀眼",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0166",
+   "kind": "word",
+   "text": "倡议",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0167",
+   "kind": "word",
+   "text": "徽章",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0168",
+   "kind": "word",
+   "text": "姿势",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0169",
+   "kind": "word",
+   "text": "糊涂",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0170",
+   "kind": "word",
+   "text": "瞧见",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0171",
+   "kind": "word",
+   "text": "抑制",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0172",
+   "kind": "word",
+   "text": "小贩",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0173",
+   "kind": "word",
+   "text": "携带",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0174",
+   "kind": "word",
+   "text": "拨打",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0175",
+   "kind": "word",
+   "text": "肌肉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0176",
+   "kind": "word",
+   "text": "愚蠢",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0177",
+   "kind": "word",
+   "text": "徐徐",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0178",
+   "kind": "word",
+   "text": "摧毁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0179",
+   "kind": "word",
+   "text": "哇",
+   "len": 1,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0180",
+   "kind": "word",
+   "text": "悬挂",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0181",
+   "kind": "word",
+   "text": "罕见",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0182",
+   "kind": "word",
+   "text": "拘束",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0183",
+   "kind": "word",
+   "text": "柱子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0184",
+   "kind": "word",
+   "text": "挣钱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0185",
+   "kind": "word",
+   "text": "杉树",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0186",
+   "kind": "word",
+   "text": "胖子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0187",
+   "kind": "word",
+   "text": "辉煌",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0188",
+   "kind": "word",
+   "text": "羞涩",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0189",
+   "kind": "word",
+   "text": "崩溃",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0190",
+   "kind": "word",
+   "text": "庞大",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0191",
+   "kind": "word",
+   "text": "诉讼",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0192",
+   "kind": "word",
+   "text": "肆虐",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0193",
+   "kind": "word",
+   "text": "曝光",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0194",
+   "kind": "word",
+   "text": "夹子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0195",
+   "kind": "word",
+   "text": "沈阳",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0196",
+   "kind": "word",
+   "text": "拯救",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0197",
+   "kind": "word",
+   "text": "撰写",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0198",
+   "kind": "word",
+   "text": "摘要",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0199",
+   "kind": "word",
+   "text": "蒋老师",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0200",
+   "kind": "word",
+   "text": "宠物",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0201",
+   "kind": "word",
+   "text": "失眠",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0202",
+   "kind": "word",
+   "text": "灌溉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0203",
+   "kind": "word",
+   "text": "谨慎",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0204",
+   "kind": "word",
+   "text": "劝告",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0205",
+   "kind": "word",
+   "text": "帽子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0206",
+   "kind": "word",
+   "text": "盲道",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0207",
+   "kind": "word",
+   "text": "颇为",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0208",
+   "kind": "word",
+   "text": "匈牙利",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0209",
+   "kind": "word",
+   "text": "吞咽",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0210",
+   "kind": "word",
+   "text": "斥责",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0211",
+   "kind": "word",
+   "text": "框架",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0212",
+   "kind": "word",
+   "text": "亚洲",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0213",
+   "kind": "word",
+   "text": "消亡",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0214",
+   "kind": "word",
+   "text": "继续",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0215",
+   "kind": "word",
+   "text": "八月",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0216",
+   "kind": "word",
+   "text": "翻滚",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0217",
+   "kind": "word",
+   "text": "腾飞",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0218",
+   "kind": "word",
+   "text": "浓郁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0219",
+   "kind": "word",
+   "text": "铺设",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0220",
+   "kind": "word",
+   "text": "丧失",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0221",
+   "kind": "word",
+   "text": "丹顶",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0222",
+   "kind": "word",
+   "text": "乃至",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0223",
+   "kind": "word",
+   "text": "乔木",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0224",
+   "kind": "word",
+   "text": "仁爱",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0225",
+   "kind": "word",
+   "text": "仇恨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0226",
+   "kind": "word",
+   "text": "仔细",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0227",
+   "kind": "word",
+   "text": "似乎",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0228",
+   "kind": "word",
+   "text": "佣金",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0229",
+   "kind": "word",
+   "text": "侍者",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0230",
+   "kind": "word",
+   "text": "侠客",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0231",
+   "kind": "word",
+   "text": "侦查",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0232",
+   "kind": "word",
+   "text": "侨胞",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0233",
+   "kind": "word",
+   "text": "储存",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0234",
+   "kind": "word",
+   "text": "傻瓜",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0235",
+   "kind": "word",
+   "text": "兑换",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0236",
+   "kind": "word",
+   "text": "册子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0237",
+   "kind": "word",
+   "text": "冻结",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0238",
+   "kind": "word",
+   "text": "凯旋",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0239",
+   "kind": "word",
+   "text": "函件",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0240",
+   "kind": "word",
+   "text": "刘海",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0241",
+   "kind": "word",
+   "text": "券商",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0242",
+   "kind": "word",
+   "text": "割草",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0243",
+   "kind": "word",
+   "text": "募捐",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0244",
+   "kind": "word",
+   "text": "勤奋",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0245",
+   "kind": "word",
+   "text": "叛逆",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0246",
+   "kind": "word",
+   "text": "呵护",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0247",
+   "kind": "word",
+   "text": "哀伤",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0248",
+   "kind": "word",
+   "text": "哼唱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0249",
+   "kind": "word",
+   "text": "啥子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0250",
+   "kind": "word",
+   "text": "喇叭",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0251",
+   "kind": "word",
+   "text": "好嘛",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0252",
+   "kind": "word",
+   "text": "圈子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0253",
+   "kind": "word",
+   "text": "埋藏",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0254",
+   "kind": "word",
+   "text": "塌陷",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0255",
+   "kind": "word",
+   "text": "奈何",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0256",
+   "kind": "word",
+   "text": "奉献",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0257",
+   "kind": "word",
+   "text": "契约",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0258",
+   "kind": "word",
+   "text": "奴隶",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0259",
+   "kind": "word",
+   "text": "妥当",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0260",
+   "kind": "word",
+   "text": "妨碍",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0261",
+   "kind": "word",
+   "text": "姑姑",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0262",
+   "kind": "word",
+   "text": "娃娃",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0263",
+   "kind": "word",
+   "text": "婴儿",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0264",
+   "kind": "word",
+   "text": "宅家",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0265",
+   "kind": "word",
+   "text": "宇宙",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0266",
+   "kind": "word",
+   "text": "宏伟",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0267",
+   "kind": "word",
+   "text": "宽阔",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0268",
+   "kind": "word",
+   "text": "寺庙",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0269",
+   "kind": "word",
+   "text": "寻找",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0270",
+   "kind": "word",
+   "text": "尸体",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0271",
+   "kind": "word",
+   "text": "尿布",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0272",
+   "kind": "word",
+   "text": "屁股",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0273",
+   "kind": "word",
+   "text": "届时",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0274",
+   "kind": "word",
+   "text": "履历",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0275",
+   "kind": "word",
+   "text": "岭南",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0276",
+   "kind": "word",
+   "text": "幽静",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0277",
+   "kind": "word",
+   "text": "庸俗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0278",
+   "kind": "word",
+   "text": "廉价",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0279",
+   "kind": "word",
+   "text": "阿弗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0280",
+   "kind": "word",
+   "text": "弦琴",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0281",
+   "kind": "word",
+   "text": "悠闲",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0282",
+   "kind": "word",
+   "text": "愈合",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0283",
+   "kind": "word",
+   "text": "慈善",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0284",
+   "kind": "word",
+   "text": "慰问",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0285",
+   "kind": "word",
+   "text": "懒惰",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0286",
+   "kind": "word",
+   "text": "戈壁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0287",
+   "kind": "word",
+   "text": "抚摸",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0288",
+   "kind": "word",
+   "text": "抢劫",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0289",
+   "kind": "word",
+   "text": "抵达",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0290",
+   "kind": "word",
+   "text": "拓展",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0291",
+   "kind": "word",
+   "text": "拖拉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0292",
+   "kind": "word",
+   "text": "拟定",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0293",
+   "kind": "word",
+   "text": "拼音",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0294",
+   "kind": "word",
+   "text": "挡住",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0295",
+   "kind": "word",
+   "text": "挺拔",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0296",
+   "kind": "word",
+   "text": "捷径",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0297",
+   "kind": "word",
+   "text": "掠夺",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0298",
+   "kind": "word",
+   "text": "掩盖",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0299",
+   "kind": "word",
+   "text": "插座",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0300",
+   "kind": "word",
+   "text": "撤退",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0301",
+   "kind": "word",
+   "text": "旦夕",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0302",
+   "kind": "word",
+   "text": "昂首",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0303",
+   "kind": "word",
+   "text": "昆虫",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0304",
+   "kind": "word",
+   "text": "昌盛",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0305",
+   "kind": "word",
+   "text": "昏暗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0306",
+   "kind": "word",
+   "text": "晶体",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0307",
+   "kind": "word",
+   "text": "暴雨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0308",
+   "kind": "word",
+   "text": "曲子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0309",
+   "kind": "word",
+   "text": "朱红",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0310",
+   "kind": "word",
+   "text": "杨树",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0311",
+   "kind": "word",
+   "text": "杰出",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0312",
+   "kind": "word",
+   "text": "械斗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0313",
+   "kind": "word",
+   "text": "棋子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0314",
+   "kind": "word",
+   "text": "歧视",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0315",
+   "kind": "word",
+   "text": "殖民",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0316",
+   "kind": "word",
+   "text": "毕业",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0317",
+   "kind": "word",
+   "text": "氛围",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0318",
+   "kind": "word",
+   "text": "淘汰",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0319",
+   "kind": "word",
+   "text": "沟渠",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0320",
+   "kind": "word",
+   "text": "泛滥",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0321",
+   "kind": "word",
+   "text": "洁净",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0322",
+   "kind": "word",
+   "text": "浙江",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0323",
+   "kind": "word",
+   "text": "渗透",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0324",
+   "kind": "word",
+   "text": "滞留",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0325",
+   "kind": "word",
+   "text": "滴水",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0326",
+   "kind": "word",
+   "text": "潜水",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0327",
+   "kind": "word",
+   "text": "潮水",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0328",
+   "kind": "word",
+   "text": "灵魂",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0329",
+   "kind": "word",
+   "text": "炎热",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0330",
+   "kind": "word",
+   "text": "犬类",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0331",
+   "kind": "word",
+   "text": "狮子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0332",
+   "kind": "word",
+   "text": "猎人",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0333",
+   "kind": "word",
+   "text": "琳琅",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0334",
+   "kind": "word",
+   "text": "瓶子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0335",
+   "kind": "word",
+   "text": "甘甜",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0336",
+   "kind": "word",
+   "text": "申请",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0337",
+   "kind": "word",
+   "text": "疫苗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0338",
+   "kind": "word",
+   "text": "疲劳",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0339",
+   "kind": "word",
+   "text": "疾病",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0340",
+   "kind": "word",
+   "text": "痴迷",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0341",
+   "kind": "word",
+   "text": "皮肤",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0342",
+   "kind": "word",
+   "text": "眉毛",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0343",
+   "kind": "word",
+   "text": "隐瞒",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0344",
+   "kind": "word",
+   "text": "矿山",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0345",
+   "kind": "word",
+   "text": "碰撞",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0346",
+   "kind": "word",
+   "text": "礼貌",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0347",
+   "kind": "word",
+   "text": "祈祷",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0348",
+   "kind": "word",
+   "text": "祖国",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0349",
+   "kind": "word",
+   "text": "祸害",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0350",
+   "kind": "word",
+   "text": "秦朝",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0351",
+   "kind": "word",
+   "text": "秩序",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0352",
+   "kind": "word",
+   "text": "税收",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0353",
+   "kind": "word",
+   "text": "肃穆",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0354",
+   "kind": "word",
+   "text": "窃取",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0355",
+   "kind": "word",
+   "text": "粮食",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0356",
+   "kind": "word",
+   "text": "糖果",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0357",
+   "kind": "word",
+   "text": "糟糕",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0358",
+   "kind": "word",
+   "text": "繁忙",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0359",
+   "kind": "word",
+   "text": "纵横",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0360",
+   "kind": "word",
+   "text": "纹理",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0361",
+   "kind": "word",
+   "text": "缔造",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0362",
+   "kind": "word",
+   "text": "羽毛",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0363",
+   "kind": "word",
+   "text": "耗费",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0364",
+   "kind": "word",
+   "text": "耻辱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0365",
+   "kind": "word",
+   "text": "聘请",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0366",
+   "kind": "word",
+   "text": "肥皂",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0367",
+   "kind": "word",
+   "text": "肾脏",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0368",
+   "kind": "word",
+   "text": "胸口",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0369",
+   "kind": "word",
+   "text": "脆弱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0370",
+   "kind": "word",
+   "text": "脱离",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0371",
+   "kind": "word",
+   "text": "膀胱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0372",
+   "kind": "word",
+   "text": "臣子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0373",
+   "kind": "word",
+   "text": "茨菇",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0374",
+   "kind": "word",
+   "text": "荒凉",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0375",
+   "kind": "word",
+   "text": "萝卜",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0376",
+   "kind": "word",
+   "text": "花蒂",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0377",
+   "kind": "word",
+   "text": "蔡甸",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0378",
+   "kind": "word",
+   "text": "藤椅",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0379",
+   "kind": "word",
+   "text": "蛇皮",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0380",
+   "kind": "word",
+   "text": "衡量",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0381",
+   "kind": "word",
+   "text": "衰弱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0382",
+   "kind": "word",
+   "text": "裂缝",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0383",
+   "kind": "word",
+   "text": "裸露",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0384",
+   "kind": "word",
+   "text": "览胜",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0385",
+   "kind": "word",
+   "text": "讽刺",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0386",
+   "kind": "word",
+   "text": "诈骗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0387",
+   "kind": "word",
+   "text": "啊呀",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0388",
+   "kind": "word",
+   "text": "巨大",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0389",
+   "kind": "word",
+   "text": "鲁莽",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0390",
+   "kind": "word",
+   "text": "萨克斯",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0391",
+   "kind": "word",
+   "text": "裁判",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0392",
+   "kind": "word",
+   "text": "启程",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0393",
+   "kind": "word",
+   "text": "宪法",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0394",
+   "kind": "word",
+   "text": "陈旧",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0395",
+   "kind": "word",
+   "text": "涉及",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0396",
+   "kind": "word",
+   "text": "兄弟",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0397",
+   "kind": "word",
+   "text": "距离",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0398",
+   "kind": "word",
+   "text": "雄鹰",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0399",
+   "kind": "word",
+   "text": "卷子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0400",
+   "kind": "word",
+   "text": "替换",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0401",
+   "kind": "word",
+   "text": "纽扣",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0402",
+   "kind": "word",
+   "text": "废弃",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0403",
+   "kind": "word",
+   "text": "兼顾",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0404",
+   "kind": "word",
+   "text": "莱阳",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0405",
+   "kind": "word",
+   "text": "残留",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0406",
+   "kind": "word",
+   "text": "籍贯",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0407",
+   "kind": "word",
+   "text": "娘家",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0408",
+   "kind": "word",
+   "text": "坛子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0409",
+   "kind": "word",
+   "text": "胡同",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0410",
+   "kind": "word",
+   "text": "阴天",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0411",
+   "kind": "word",
+   "text": "恋爱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0412",
+   "kind": "word",
+   "text": "摩托",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0413",
+   "kind": "word",
+   "text": "菲律宾",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0414",
+   "kind": "word",
+   "text": "埃及",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0415",
+   "kind": "word",
+   "text": "允许",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0416",
+   "kind": "word",
+   "text": "疯狂",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0417",
+   "kind": "word",
+   "text": "艾草",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0418",
+   "kind": "word",
+   "text": "反映",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0419",
+   "kind": "word",
+   "text": "瑞雪",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0420",
+   "kind": "word",
+   "text": "措施",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0421",
+   "kind": "word",
+   "text": "黎明",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0422",
+   "kind": "word",
+   "text": "舰艇",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0423",
+   "kind": "word",
+   "text": "扬起",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0424",
+   "kind": "word",
+   "text": "陷阱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0425",
+   "kind": "word",
+   "text": "特殊",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0426",
+   "kind": "word",
+   "text": "欣赏",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0427",
+   "kind": "word",
+   "text": "冒险",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0428",
+   "kind": "word",
+   "text": "孙子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0429",
+   "kind": "word",
+   "text": "跨越",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0430",
+   "kind": "word",
+   "text": "玛瑙",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0431",
+   "kind": "word",
+   "text": "洞穴",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0432",
+   "kind": "word",
+   "text": "鞭炮",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0433",
+   "kind": "word",
+   "text": "犹豫",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0434",
+   "kind": "word",
+   "text": "揭晓",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0435",
+   "kind": "word",
+   "text": "驾驶",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0436",
+   "kind": "word",
+   "text": "猜测",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0437",
+   "kind": "word",
+   "text": "账单",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0438",
+   "kind": "word",
+   "text": "皆是",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0439",
+   "kind": "word",
+   "text": "返回",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0440",
+   "kind": "word",
+   "text": "防盗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0441",
+   "kind": "word",
+   "text": "董事",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0442",
+   "kind": "word",
+   "text": "轨道",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0443",
+   "kind": "word",
+   "text": "驱动",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0444",
+   "kind": "word",
+   "text": "君子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0445",
+   "kind": "word",
+   "text": "孕妇",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0446",
+   "kind": "word",
+   "text": "孤单",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0447",
+   "kind": "word",
+   "text": "厉害",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0448",
+   "kind": "word",
+   "text": "覆盖",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0449",
+   "kind": "word",
+   "text": "罢工",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0450",
+   "kind": "word",
+   "text": "陪伴",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0451",
+   "kind": "word",
+   "text": "胆量",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0452",
+   "kind": "word",
+   "text": "巡逻",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0453",
+   "kind": "word",
+   "text": "盾牌",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0454",
+   "kind": "word",
+   "text": "循环",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0455",
+   "kind": "word",
+   "text": "珍惜",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0456",
+   "kind": "word",
+   "text": "奏乐",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0457",
+   "kind": "word",
+   "text": "遵守",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0458",
+   "kind": "word",
+   "text": "嘉宾",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0459",
+   "kind": "word",
+   "text": "暖和",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0460",
+   "kind": "word",
+   "text": "忧愁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0461",
+   "kind": "word",
+   "text": "嫌弃",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0462",
+   "kind": "word",
+   "text": "泪水",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0463",
+   "kind": "word",
+   "text": "乐谱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0464",
+   "kind": "word",
+   "text": "孔雀",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0465",
+   "kind": "word",
+   "text": "裤子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0466",
+   "kind": "word",
+   "text": "岗位",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0467",
+   "kind": "word",
+   "text": "灰尘",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0468",
+   "kind": "word",
+   "text": "长矛",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0469",
+   "kind": "word",
+   "text": "宿舍",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0470",
+   "kind": "word",
+   "text": "轰动",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0471",
+   "kind": "word",
+   "text": "煤炭",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0472",
+   "kind": "word",
+   "text": "崇拜",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0473",
+   "kind": "word",
+   "text": "咨询",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0474",
+   "kind": "word",
+   "text": "迈步",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0475",
+   "kind": "word",
+   "text": "欺负",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0476",
+   "kind": "word",
+   "text": "郑重",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0477",
+   "kind": "word",
+   "text": "扮演",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0478",
+   "kind": "word",
+   "text": "剥皮",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0479",
+   "kind": "word",
+   "text": "宋朝",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0480",
+   "kind": "word",
+   "text": "牢固",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0481",
+   "kind": "word",
+   "text": "赋予",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0482",
+   "kind": "word",
+   "text": "新郎",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0483",
+   "kind": "word",
+   "text": "吴语",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0484",
+   "kind": "word",
+   "text": "屠夫",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0485",
+   "kind": "word",
+   "text": "屏幕",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0486",
+   "kind": "word",
+   "text": "赫然",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0487",
+   "kind": "word",
+   "text": "兹有",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0488",
+   "kind": "word",
+   "text": "牺牲",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0489",
+   "kind": "word",
+   "text": "霍然",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0490",
+   "kind": "word",
+   "text": "后裔",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0491",
+   "kind": "word",
+   "text": "癌症",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0492",
+   "kind": "word",
+   "text": "挖掘",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0493",
+   "kind": "word",
+   "text": "寿命",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0494",
+   "kind": "word",
+   "text": "熊猫",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0495",
+   "kind": "word",
+   "text": "添加",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0496",
+   "kind": "word",
+   "text": "寸步",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0497",
+   "kind": "word",
+   "text": "纯粹",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0498",
+   "kind": "word",
+   "text": "怜悯",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0499",
+   "kind": "word",
+   "text": "沃土",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0500",
+   "kind": "word",
+   "text": "莎草",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0501",
+   "kind": "word",
+   "text": "泄露",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0502",
+   "kind": "word",
+   "text": "杭州",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0503",
+   "kind": "word",
+   "text": "缅怀",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0504",
+   "kind": "word",
+   "text": "恒心",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0505",
+   "kind": "word",
+   "text": "嫁妆",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0506",
+   "kind": "word",
+   "text": "凤凰",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0507",
+   "kind": "word",
+   "text": "伐木",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0508",
+   "kind": "word",
+   "text": "呆板",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0509",
+   "kind": "word",
+   "text": "舆论",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0510",
+   "kind": "word",
+   "text": "纲要",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0511",
+   "kind": "word",
+   "text": "舞蹈",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0512",
+   "kind": "word",
+   "text": "寓言",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0513",
+   "kind": "word",
+   "text": "滋味",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0514",
+   "kind": "word",
+   "text": "寨子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0515",
+   "kind": "word",
+   "text": "郡县",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0516",
+   "kind": "word",
+   "text": "小贼",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0517",
+   "kind": "word",
+   "text": "柏树",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0518",
+   "kind": "word",
+   "text": "妖怪",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0519",
+   "kind": "word",
+   "text": "唤醒",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0520",
+   "kind": "word",
+   "text": "友谊",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0521",
+   "kind": "word",
+   "text": "火炉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0522",
+   "kind": "word",
+   "text": "匹配",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0523",
+   "kind": "word",
+   "text": "蛮好",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0524",
+   "kind": "word",
+   "text": "硕果",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0525",
+   "kind": "word",
+   "text": "一艘",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0526",
+   "kind": "word",
+   "text": "逝去",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0527",
+   "kind": "word",
+   "text": "棉花",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0528",
+   "kind": "word",
+   "text": "辨别",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0529",
+   "kind": "word",
+   "text": "岛屿",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0530",
+   "kind": "word",
+   "text": "石碑",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0531",
+   "kind": "word",
+   "text": "韦伯",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0532",
+   "kind": "word",
+   "text": "纺织",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0533",
+   "kind": "word",
+   "text": "骄傲",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0534",
+   "kind": "word",
+   "text": "吾辈",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0535",
+   "kind": "word",
+   "text": "狐狸",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0536",
+   "kind": "word",
+   "text": "扑通",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0537",
+   "kind": "word",
+   "text": "碳酸",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0538",
+   "kind": "word",
+   "text": "畜牧",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0539",
+   "kind": "word",
+   "text": "辟邪",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0540",
+   "kind": "word",
+   "text": "旺盛",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0541",
+   "kind": "word",
+   "text": "缴费",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0542",
+   "kind": "word",
+   "text": "忌讳",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0543",
+   "kind": "word",
+   "text": "曹县",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0544",
+   "kind": "word",
+   "text": "悦耳",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0545",
+   "kind": "word",
+   "text": "斑马",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0546",
+   "kind": "word",
+   "text": "拦截",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0547",
+   "kind": "word",
+   "text": "囚犯",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0548",
+   "kind": "word",
+   "text": "斜坡",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0549",
+   "kind": "word",
+   "text": "矩形",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0550",
+   "kind": "word",
+   "text": "斧柯",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0551",
+   "kind": "word",
+   "text": "岳母",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0552",
+   "kind": "word",
+   "text": "富裕",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0553",
+   "kind": "word",
+   "text": "乌龟",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0554",
+   "kind": "word",
+   "text": "乖巧",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0555",
+   "kind": "word",
+   "text": "颠簸",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0556",
+   "kind": "word",
+   "text": "肝脏",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0557",
+   "kind": "word",
+   "text": "葛藤",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0558",
+   "kind": "word",
+   "text": "颈项",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0559",
+   "kind": "word",
+   "text": "贱卖",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0560",
+   "kind": "word",
+   "text": "匪浅",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0561",
+   "kind": "word",
+   "text": "卸货",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0562",
+   "kind": "word",
+   "text": "彰显",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0563",
+   "kind": "word",
+   "text": "攀登",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0564",
+   "kind": "word",
+   "text": "鸿雁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0565",
+   "kind": "word",
+   "text": "熙攘",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0566",
+   "kind": "word",
+   "text": "粘贴",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0567",
+   "kind": "word",
+   "text": "哎哟",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0568",
+   "kind": "word",
+   "text": "庇护",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0569",
+   "kind": "word",
+   "text": "驰骋",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0570",
+   "kind": "word",
+   "text": "蜡烛",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0571",
+   "kind": "word",
+   "text": "白鹅",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0572",
+   "kind": "word",
+   "text": "馈赠",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0573",
+   "kind": "word",
+   "text": "彭泽",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0574",
+   "kind": "word",
+   "text": "啤酒",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0575",
+   "kind": "word",
+   "text": "慷慨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0576",
+   "kind": "word",
+   "text": "唉哟",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0577",
+   "kind": "word",
+   "text": "代表",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0578",
+   "kind": "word",
+   "text": "世界",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0579",
+   "kind": "word",
+   "text": "社会",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0580",
+   "kind": "word",
+   "text": "治疗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0581",
+   "kind": "word",
+   "text": "它们",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0582",
+   "kind": "word",
+   "text": "传统",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0583",
+   "kind": "word",
+   "text": "领导",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0584",
+   "kind": "word",
+   "text": "历史",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0585",
+   "kind": "word",
+   "text": "指示",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0586",
+   "kind": "word",
+   "text": "经济",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0587",
+   "kind": "word",
+   "text": "情况",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0588",
+   "kind": "word",
+   "text": "希望",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0589",
+   "kind": "word",
+   "text": "案例",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0590",
+   "kind": "word",
+   "text": "未来",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0591",
+   "kind": "word",
+   "text": "教育",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0592",
+   "kind": "word",
+   "text": "研究",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0593",
+   "kind": "word",
+   "text": "来源",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0594",
+   "kind": "word",
+   "text": "省份",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0595",
+   "kind": "word",
+   "text": "跟随",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0596",
+   "kind": "word",
+   "text": "版本",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0597",
+   "kind": "word",
+   "text": "引起",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0598",
+   "kind": "word",
+   "text": "排列",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0599",
+   "kind": "word",
+   "text": "维持",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0600",
+   "kind": "word",
+   "text": "百货",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0601",
+   "kind": "word",
+   "text": "往往",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0602",
+   "kind": "word",
+   "text": "效果",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0603",
+   "kind": "word",
+   "text": "阿姨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0604",
+   "kind": "word",
+   "text": "采访",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0605",
+   "kind": "word",
+   "text": "仅仅",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0606",
+   "kind": "word",
+   "text": "控制",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0607",
+   "kind": "word",
+   "text": "宣布",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0608",
+   "kind": "word",
+   "text": "尼龙",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0609",
+   "kind": "word",
+   "text": "积累",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0610",
+   "kind": "word",
+   "text": "否则",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0611",
+   "kind": "word",
+   "text": "策略",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0612",
+   "kind": "word",
+   "text": "初中",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0613",
+   "kind": "word",
+   "text": "执行",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0614",
+   "kind": "word",
+   "text": "千万",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0615",
+   "kind": "word",
+   "text": "罪犯",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0616",
+   "kind": "word",
+   "text": "抗议",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0617",
+   "kind": "word",
+   "text": "亿万",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0618",
+   "kind": "word",
+   "text": "销售",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0619",
+   "kind": "word",
+   "text": "介绍",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0620",
+   "kind": "word",
+   "text": "素材",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0621",
+   "kind": "word",
+   "text": "互相",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0622",
+   "kind": "word",
+   "text": "兵器",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0623",
+   "kind": "word",
+   "text": "临时",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0624",
+   "kind": "word",
+   "text": "婚礼",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0625",
+   "kind": "word",
+   "text": "付款",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0626",
+   "kind": "word",
+   "text": "某人",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0627",
+   "kind": "word",
+   "text": "永远",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0628",
+   "kind": "word",
+   "text": "靠近",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0629",
+   "kind": "word",
+   "text": "疑问",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0630",
+   "kind": "word",
+   "text": "毒药",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0631",
+   "kind": "word",
+   "text": "盟友",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0632",
+   "kind": "word",
+   "text": "融化",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0633",
+   "kind": "word",
+   "text": "圣诞",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0634",
+   "kind": "word",
+   "text": "缺少",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0635",
+   "kind": "word",
+   "text": "牙齿",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0636",
+   "kind": "word",
+   "text": "讯息",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0637",
+   "kind": "word",
+   "text": "恐怖",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0638",
+   "kind": "word",
+   "text": "亦是",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0639",
+   "kind": "word",
+   "text": "竟然",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0640",
+   "kind": "word",
+   "text": "概念",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0641",
+   "kind": "word",
+   "text": "摄影",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0642",
+   "kind": "word",
+   "text": "轮胎",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0643",
+   "kind": "word",
+   "text": "童年",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0644",
+   "kind": "word",
+   "text": "竞争",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0645",
+   "kind": "word",
+   "text": "堂哥",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0646",
+   "kind": "word",
+   "text": "汽车",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0647",
+   "kind": "word",
+   "text": "诺言",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0648",
+   "kind": "word",
+   "text": "培训",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0649",
+   "kind": "word",
+   "text": "既然",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0650",
+   "kind": "word",
+   "text": "洋葱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0651",
+   "kind": "word",
+   "text": "将来",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0652",
+   "kind": "word",
+   "text": "无聊",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0653",
+   "kind": "word",
+   "text": "提醒",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0654",
+   "kind": "word",
+   "text": "技术",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0655",
+   "kind": "word",
+   "text": "国际",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0656",
+   "kind": "word",
+   "text": "专业",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0657",
+   "kind": "word",
+   "text": "确实",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0658",
+   "kind": "word",
+   "text": "根据",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0659",
+   "kind": "word",
+   "text": "北京",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0660",
+   "kind": "word",
+   "text": "委屈",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0661",
+   "kind": "word",
+   "text": "官方",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0662",
+   "kind": "word",
+   "text": "华丽",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0663",
+   "kind": "word",
+   "text": "大众",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0664",
+   "kind": "word",
+   "text": "创造",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0665",
+   "kind": "word",
+   "text": "即使",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0666",
+   "kind": "word",
+   "text": "状态",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0667",
+   "kind": "word",
+   "text": "纪念",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0668",
+   "kind": "word",
+   "text": "警察",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0669",
+   "kind": "word",
+   "text": "营业",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0670",
+   "kind": "word",
+   "text": "曾经",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0671",
+   "kind": "word",
+   "text": "呢喃",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0672",
+   "kind": "word",
+   "text": "限制",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0673",
+   "kind": "word",
+   "text": "武术",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0674",
+   "kind": "word",
+   "text": "欧洲",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0675",
+   "kind": "word",
+   "text": "卡片",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0676",
+   "kind": "word",
+   "text": "苏州",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0677",
+   "kind": "word",
+   "text": "破坏",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0678",
+   "kind": "word",
+   "text": "双手",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0679",
+   "kind": "word",
+   "text": "批评",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0680",
+   "kind": "word",
+   "text": "幸福",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0681",
+   "kind": "word",
+   "text": "六月",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0682",
+   "kind": "word",
+   "text": "卫生",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0683",
+   "kind": "word",
+   "text": "网络",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0684",
+   "kind": "word",
+   "text": "审核",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0685",
+   "kind": "word",
+   "text": "汉字",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0686",
+   "kind": "word",
+   "text": "波浪",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0687",
+   "kind": "word",
+   "text": "甚至",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0688",
+   "kind": "word",
+   "text": "著名",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0689",
+   "kind": "word",
+   "text": "购物",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0690",
+   "kind": "word",
+   "text": "家庭",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0691",
+   "kind": "word",
+   "text": "利益",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0692",
+   "kind": "word",
+   "text": "俄罗斯",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0693",
+   "kind": "word",
+   "text": "哈哈",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0694",
+   "kind": "word",
+   "text": "激动",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0695",
+   "kind": "word",
+   "text": "享受",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0696",
+   "kind": "word",
+   "text": "伊朗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0697",
+   "kind": "word",
+   "text": "您好",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0698",
+   "kind": "word",
+   "text": "射箭",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0699",
+   "kind": "word",
+   "text": "失败",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0700",
+   "kind": "word",
+   "text": "减少",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0701",
+   "kind": "word",
+   "text": "媒体",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0702",
+   "kind": "word",
+   "text": "征求",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0703",
+   "kind": "word",
+   "text": "分析",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0704",
+   "kind": "word",
+   "text": "词语",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0705",
+   "kind": "word",
+   "text": "金额",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0706",
+   "kind": "word",
+   "text": "教授",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0707",
+   "kind": "word",
+   "text": "督促",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0708",
+   "kind": "word",
+   "text": "遭遇",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0709",
+   "kind": "word",
+   "text": "伦敦",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0710",
+   "kind": "word",
+   "text": "若是",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0711",
+   "kind": "word",
+   "text": "澳门",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0712",
+   "kind": "word",
+   "text": "贵重",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0713",
+   "kind": "word",
+   "text": "顿时",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0714",
+   "kind": "word",
+   "text": "综合",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0715",
+   "kind": "word",
+   "text": "考虑",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0716",
+   "kind": "word",
+   "text": "违反",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0717",
+   "kind": "word",
+   "text": "好啦",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0718",
+   "kind": "word",
+   "text": "所谓",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0719",
+   "kind": "word",
+   "text": "召开",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0720",
+   "kind": "word",
+   "text": "刑法",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0721",
+   "kind": "word",
+   "text": "汇报",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0722",
+   "kind": "word",
+   "text": "丰富",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0723",
+   "kind": "word",
+   "text": "贸易",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0724",
+   "kind": "word",
+   "text": "混乱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0725",
+   "kind": "word",
+   "text": "毁灭",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0726",
+   "kind": "word",
+   "text": "丝绸",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0727",
+   "kind": "word",
+   "text": "篇章",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0728",
+   "kind": "word",
+   "text": "援助",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0729",
+   "kind": "word",
+   "text": "谋生",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0730",
+   "kind": "word",
+   "text": "尊重",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0731",
+   "kind": "word",
+   "text": "恩情",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0732",
+   "kind": "word",
+   "text": "曼谷",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0733",
+   "kind": "word",
+   "text": "袭来",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0734",
+   "kind": "word",
+   "text": "悔恨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0735",
+   "kind": "word",
+   "text": "奸笑",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0736",
+   "kind": "word",
+   "text": "安葬",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0737",
+   "kind": "word",
+   "text": "锡纸",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0738",
+   "kind": "word",
+   "text": "瑟缩",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0739",
+   "kind": "word",
+   "text": "淫雨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0740",
+   "kind": "word",
+   "text": "盈余",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0741",
+   "kind": "word",
+   "text": "逾期",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0742",
+   "kind": "word",
+   "text": "臭豆腐",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0743",
+   "kind": "word",
+   "text": "孟加拉",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0744",
+   "kind": "word",
+   "text": "恭敬",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0745",
+   "kind": "word",
+   "text": "耶稣",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0746",
+   "kind": "word",
+   "text": "坠落",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0747",
+   "kind": "word",
+   "text": "脂肪",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0748",
+   "kind": "word",
+   "text": "嫩芽",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0749",
+   "kind": "word",
+   "text": "艳丽",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0750",
+   "kind": "word",
+   "text": "铃铛",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0751",
+   "kind": "word",
+   "text": "沦落",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0752",
+   "kind": "word",
+   "text": "舔舐",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0753",
+   "kind": "word",
+   "text": "僵硬",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0754",
+   "kind": "word",
+   "text": "缠绕",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0755",
+   "kind": "word",
+   "text": "囊括",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0756",
+   "kind": "word",
+   "text": "弊端",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0757",
+   "kind": "word",
+   "text": "畏惧",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0758",
+   "kind": "word",
+   "text": "英镑",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0759",
+   "kind": "word",
+   "text": "淋浴",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0760",
+   "kind": "word",
+   "text": "侯爵",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0761",
+   "kind": "word",
+   "text": "仗义",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0762",
+   "kind": "word",
+   "text": "浩瀚",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0763",
+   "kind": "word",
+   "text": "僧侣",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0764",
+   "kind": "word",
+   "text": "挫折",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0765",
+   "kind": "word",
+   "text": "嘴唇",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0766",
+   "kind": "word",
+   "text": "惭愧",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0767",
+   "kind": "word",
+   "text": "吕梁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0768",
+   "kind": "word",
+   "text": "富饶",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0769",
+   "kind": "word",
+   "text": "筋骨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0770",
+   "kind": "word",
+   "text": "呐喊",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0771",
+   "kind": "word",
+   "text": "湖泊",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0772",
+   "kind": "word",
+   "text": "瓷砖",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0773",
+   "kind": "word",
+   "text": "抽屉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0774",
+   "kind": "word",
+   "text": "锁头",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0775",
+   "kind": "word",
+   "text": "乳酪",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0776",
+   "kind": "word",
+   "text": "紫薇",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0777",
+   "kind": "word",
+   "text": "茉莉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0778",
+   "kind": "word",
+   "text": "荷花",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0779",
+   "kind": "word",
+   "text": "芬芳",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0780",
+   "kind": "word",
+   "text": "牵手",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0781",
+   "kind": "word",
+   "text": "挥手",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0782",
+   "kind": "word",
+   "text": "撑伞",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0783",
+   "kind": "word",
+   "text": "拒绝",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0784",
+   "kind": "word",
+   "text": "毫米",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0785",
+   "kind": "word",
+   "text": "津贴",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0786",
+   "kind": "word",
+   "text": "励志",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0787",
+   "kind": "word",
+   "text": "链条",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0788",
+   "kind": "word",
+   "text": "刺猬",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0789",
+   "kind": "word",
+   "text": "佳节",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0790",
+   "kind": "word",
+   "text": "监狱",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0791",
+   "kind": "word",
+   "text": "赞美",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0792",
+   "kind": "word",
+   "text": "刊物",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0793",
+   "kind": "word",
+   "text": "烦恼",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0794",
+   "kind": "word",
+   "text": "食欲",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0795",
+   "kind": "word",
+   "text": "贷款",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0796",
+   "kind": "word",
+   "text": "回忆",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0797",
+   "kind": "word",
+   "text": "倾听",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0798",
+   "kind": "word",
+   "text": "隔壁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0799",
+   "kind": "word",
+   "text": "侧面",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0800",
+   "kind": "word",
+   "text": "贡献",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0801",
+   "kind": "word",
+   "text": "迅速",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0802",
+   "kind": "word",
+   "text": "缓慢",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0803",
+   "kind": "word",
+   "text": "迁移",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0804",
+   "kind": "word",
+   "text": "债务",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0805",
+   "kind": "word",
+   "text": "诸位",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0806",
+   "kind": "word",
+   "text": "涨价",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0807",
+   "kind": "word",
+   "text": "趋势",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0808",
+   "kind": "word",
+   "text": "踪迹",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0809",
+   "kind": "word",
+   "text": "庄园",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0810",
+   "kind": "word",
+   "text": "幼儿",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0811",
+   "kind": "word",
+   "text": "湿润",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0812",
+   "kind": "word",
+   "text": "秒针",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0813",
+   "kind": "word",
+   "text": "彼此",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0814",
+   "kind": "word",
+   "text": "边疆",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0815",
+   "kind": "word",
+   "text": "偿还",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0816",
+   "kind": "word",
+   "text": "叙述",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0817",
+   "kind": "word",
+   "text": "梅花",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0818",
+   "kind": "word",
+   "text": "哲学",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0819",
+   "kind": "word",
+   "text": "仰望",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0820",
+   "kind": "word",
+   "text": "腊肉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0821",
+   "kind": "word",
+   "text": "三吨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0822",
+   "kind": "word",
+   "text": "伸手",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0823",
+   "kind": "word",
+   "text": "帐篷",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0824",
+   "kind": "word",
+   "text": "俱乐部",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0825",
+   "kind": "word",
+   "text": "忠诚",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0826",
+   "kind": "word",
+   "text": "闪电",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0827",
+   "kind": "word",
+   "text": "墓地",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0828",
+   "kind": "word",
+   "text": "伪装",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0829",
+   "kind": "word",
+   "text": "翰墨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0830",
+   "kind": "word",
+   "text": "磨刀",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0831",
+   "kind": "word",
+   "text": "卢森堡",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0832",
+   "kind": "word",
+   "text": "愤怒",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0833",
+   "kind": "word",
+   "text": "仿佛",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0834",
+   "kind": "word",
+   "text": "帅气",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0835",
+   "kind": "word",
+   "text": "邓州",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0836",
+   "kind": "word",
+   "text": "番茄",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0837",
+   "kind": "word",
+   "text": "烂泥",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0838",
+   "kind": "word",
+   "text": "辽宁",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0839",
+   "kind": "word",
+   "text": "杜鹃",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0840",
+   "kind": "word",
+   "text": "凶猛",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0841",
+   "kind": "word",
+   "text": "惩罚",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0842",
+   "kind": "word",
+   "text": "机翼",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0843",
+   "kind": "word",
+   "text": "恰好",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0844",
+   "kind": "word",
+   "text": "宗旨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0845",
+   "kind": "word",
+   "text": "大厦",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0846",
+   "kind": "word",
+   "text": "氧气",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0847",
+   "kind": "word",
+   "text": "滨海",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0848",
+   "kind": "word",
+   "text": "艰难",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0849",
+   "kind": "word",
+   "text": "薪水",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0850",
+   "kind": "word",
+   "text": "削皮",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0851",
+   "kind": "word",
+   "text": "聪明",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0852",
+   "kind": "word",
+   "text": "钻石",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0853",
+   "kind": "word",
+   "text": "祭典",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0854",
+   "kind": "word",
+   "text": "赤脚",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0855",
+   "kind": "word",
+   "text": "涵盖",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0856",
+   "kind": "word",
+   "text": "沙漠",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0857",
+   "kind": "word",
+   "text": "峡谷",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0858",
+   "kind": "word",
+   "text": "押金",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0859",
+   "kind": "word",
+   "text": "抱怨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0860",
+   "kind": "word",
+   "text": "狠心",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0861",
+   "kind": "word",
+   "text": "桑树",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0862",
+   "kind": "word",
+   "text": "伏天",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0863",
+   "kind": "word",
+   "text": "瞭望",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0864",
+   "kind": "word",
+   "text": "夸奖",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0865",
+   "kind": "word",
+   "text": "爵士",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0866",
+   "kind": "word",
+   "text": "凝固",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0867",
+   "kind": "word",
+   "text": "祝贺",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0868",
+   "kind": "word",
+   "text": "稀疏",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0869",
+   "kind": "word",
+   "text": "披肩",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0870",
+   "kind": "word",
+   "text": "欠款",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0871",
+   "kind": "word",
+   "text": "串门",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0872",
+   "kind": "word",
+   "text": "薄膜",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0873",
+   "kind": "word",
+   "text": "弥补",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0874",
+   "kind": "word",
+   "text": "妮子",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0875",
+   "kind": "word",
+   "text": "浏览",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0876",
+   "kind": "word",
+   "text": "党参",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0877",
+   "kind": "word",
+   "text": "避免",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0878",
+   "kind": "word",
+   "text": "漫画",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0879",
+   "kind": "word",
+   "text": "捕捉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0880",
+   "kind": "word",
+   "text": "莫非",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0881",
+   "kind": "word",
+   "text": "污染",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0882",
+   "kind": "word",
+   "text": "管辖",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0883",
+   "kind": "word",
+   "text": "唐突",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0884",
+   "kind": "word",
+   "text": "穷尽",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0885",
+   "kind": "word",
+   "text": "悲惨",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0886",
+   "kind": "word",
+   "text": "打扫",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0887",
+   "kind": "word",
+   "text": "干劲",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0888",
+   "kind": "word",
+   "text": "漏斗",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0889",
+   "kind": "word",
+   "text": "伎俩",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0890",
+   "kind": "word",
+   "text": "谎言",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0891",
+   "kind": "word",
+   "text": "渔夫",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0892",
+   "kind": "word",
+   "text": "抛弃",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0893",
+   "kind": "word",
+   "text": "雕塑",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0894",
+   "kind": "word",
+   "text": "狼藉",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0895",
+   "kind": "word",
+   "text": "陶醉",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0896",
+   "kind": "word",
+   "text": "畅通",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0897",
+   "kind": "word",
+   "text": "坑洼",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_w_0898",
+   "kind": "word",
+   "text": "浦江",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0899",
+   "kind": "word",
+   "text": "疏忽",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "zh_w_0900",
+   "kind": "word",
+   "text": "枚举",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0001",
+   "kind": "short_phrase",
+   "text": "我一直很想念你。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0002",
+   "kind": "short_phrase",
+   "text": "妈妈在厨房煮汤。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0003",
+   "kind": "short_phrase",
+   "text": "太好了！我成功了！",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0004",
+   "kind": "short_phrase",
+   "text": "他的猫咪很可爱。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0005",
+   "kind": "short_phrase",
+   "text": "这是我的笔记本。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0006",
+   "kind": "short_phrase",
+   "text": "弟弟在敲门。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0007",
+   "kind": "short_phrase",
+   "text": "阳光晒得人发热。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0008",
+   "kind": "short_phrase",
+   "text": "她每天都去跑步。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0009",
+   "kind": "short_phrase",
+   "text": "我想养一只小狗。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0010",
+   "kind": "short_phrase",
+   "text": "河水很清，鱼很多。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0011",
+   "kind": "short_phrase",
+   "text": "他跪下来捡起了钥匙。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0012",
+   "kind": "short_phrase",
+   "text": "这条裙子真漂亮。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0013",
+   "kind": "short_phrase",
+   "text": "锅里的汤在蒸。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0014",
+   "kind": "short_phrase",
+   "text": "我慌得说不出话。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0015",
+   "kind": "short_phrase",
+   "text": "请不要嘲笑别人。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0016",
+   "kind": "short_phrase",
+   "text": "她的舌头被烫了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0017",
+   "kind": "short_phrase",
+   "text": "这道题我悟出来了。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0018",
+   "kind": "short_phrase",
+   "text": "池塘里有几只虾。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0019",
+   "kind": "short_phrase",
+   "text": "他肿了一大块。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0020",
+   "kind": "short_phrase",
+   "text": "母亲催我快点。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0021",
+   "kind": "short_phrase",
+   "text": "砍柴的人回来了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0022",
+   "kind": "short_phrase",
+   "text": "山上有一条小溪。",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0023",
+   "kind": "short_phrase",
+   "text": "别砸到脚！",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0024",
+   "kind": "short_phrase",
+   "text": "他又惹事了。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0025",
+   "kind": "short_phrase",
+   "text": "山冈上开满了花。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0026",
+   "kind": "short_phrase",
+   "text": "这首歌很有魅力。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0027",
+   "kind": "short_phrase",
+   "text": "吸烟会伤肺。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0028",
+   "kind": "short_phrase",
+   "text": "我们佐餐时喝了汤。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0029",
+   "kind": "short_phrase",
+   "text": "甲乙两人见面了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0030",
+   "kind": "short_phrase",
+   "text": "他拾到一个钱包。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0031",
+   "kind": "short_phrase",
+   "text": "不必卑微。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0032",
+   "kind": "short_phrase",
+   "text": "卧室很安静。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0033",
+   "kind": "short_phrase",
+   "text": "詹姆斯是篮球运动员。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0034",
+   "kind": "short_phrase",
+   "text": "不收贿赂。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0035",
+   "kind": "short_phrase",
+   "text": "他去买了一桶油。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0036",
+   "kind": "short_phrase",
+   "text": "草丛里有鸟在鸣叫。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0037",
+   "kind": "short_phrase",
+   "text": "盐能溶解在水里。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0038",
+   "kind": "short_phrase",
+   "text": "他的字笨拙却认真。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0039",
+   "kind": "short_phrase",
+   "text": "媳妇做的饭很香。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0040",
+   "kind": "short_phrase",
+   "text": "这张照片很清晰。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0041",
+   "kind": "short_phrase",
+   "text": "房间、走廊都很狭窄。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0042",
+   "kind": "short_phrase",
+   "text": "亲戚都来了。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0043",
+   "kind": "short_phrase",
+   "text": "冰箱里有蔬菜、水果。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0044",
+   "kind": "short_phrase",
+   "text": "他很惊讶地看着我。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0045",
+   "kind": "short_phrase",
+   "text": "面团膨胀了。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0046",
+   "kind": "short_phrase",
+   "text": "请把桌子挪开。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0047",
+   "kind": "short_phrase",
+   "text": "一栋楼很高。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0048",
+   "kind": "short_phrase",
+   "text": "同僚们都很友好。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0049",
+   "kind": "short_phrase",
+   "text": "他终于遂了心愿。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0050",
+   "kind": "short_phrase",
+   "text": "魏老师很耐心。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0051",
+   "kind": "short_phrase",
+   "text": "他的衣服很朴素。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0052",
+   "kind": "short_phrase",
+   "text": "锻炼身体很重要。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0053",
+   "kind": "short_phrase",
+   "text": "她俘获了我的心。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0054",
+   "kind": "short_phrase",
+   "text": "他念着咒语。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0055",
+   "kind": "short_phrase",
+   "text": "春天的花蕾开了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0056",
+   "kind": "short_phrase",
+   "text": "他斩断了绳子。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0057",
+   "kind": "short_phrase",
+   "text": "螺丝松了！",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0058",
+   "kind": "short_phrase",
+   "text": "他担任宰相。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0059",
+   "kind": "short_phrase",
+   "text": "猴子在树上跳。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0060",
+   "kind": "short_phrase",
+   "text": "罐子里有蜂蜜。",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0061",
+   "kind": "short_phrase",
+   "text": "姊姊比我大三岁。",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0062",
+   "kind": "short_phrase",
+   "text": "他堕入了梦乡。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0063",
+   "kind": "short_phrase",
+   "text": "珊瑚很漂亮。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0064",
+   "kind": "short_phrase",
+   "text": "她像个小妃子。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0065",
+   "kind": "short_phrase",
+   "text": "尴尬极了！",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0066",
+   "kind": "short_phrase",
+   "text": "摊位前排着队。",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0067",
+   "kind": "short_phrase",
+   "text": "焚烧垃圾不好。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0068",
+   "kind": "short_phrase",
+   "text": "别放肆！我们走！",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0069",
+   "kind": "short_phrase",
+   "text": "树叶遮蔽了阳光。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0070",
+   "kind": "short_phrase",
+   "text": "撕开包装袋。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0071",
+   "kind": "short_phrase",
+   "text": "雨水侵蚀了石头。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0072",
+   "kind": "short_phrase",
+   "text": "他挽着妈妈的手。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0073",
+   "kind": "short_phrase",
+   "text": "他是个寡言的人。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0074",
+   "kind": "short_phrase",
+   "text": "他很儒雅。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0075",
+   "kind": "short_phrase",
+   "text": "樱花开了。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0076",
+   "kind": "short_phrase",
+   "text": "这个说法有谬误。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0077",
+   "kind": "short_phrase",
+   "text": "顷刻间，雨停了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0078",
+   "kind": "short_phrase",
+   "text": "她很贤惠。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0079",
+   "kind": "short_phrase",
+   "text": "不要贬低自己。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0080",
+   "kind": "short_phrase",
+   "text": "他感到寂寞。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0081",
+   "kind": "short_phrase",
+   "text": "帖子写得很好。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0082",
+   "kind": "short_phrase",
+   "text": "钥匙在桌上。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0083",
+   "kind": "short_phrase",
+   "text": "他长得很俊。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0084",
+   "kind": "short_phrase",
+   "text": "夷平了土堆。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0085",
+   "kind": "short_phrase",
+   "text": "我的手在抖。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0086",
+   "kind": "short_phrase",
+   "text": "请阐述你的观点。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0087",
+   "kind": "short_phrase",
+   "text": "芝麻很香。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0088",
+   "kind": "short_phrase",
+   "text": "艺妓很有名。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0089",
+   "kind": "short_phrase",
+   "text": "这块地有一亩。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0090",
+   "kind": "short_phrase",
+   "text": "佛像很大。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0091",
+   "kind": "short_phrase",
+   "text": "外面打雷了。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0092",
+   "kind": "short_phrase",
+   "text": "洛阳很美。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0093",
+   "kind": "short_phrase",
+   "text": "大厅里很热闹。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0094",
+   "kind": "short_phrase",
+   "text": "我看得很清楚。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0095",
+   "kind": "short_phrase",
+   "text": "天上飘着3朵云。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0096",
+   "kind": "short_phrase",
+   "text": "这里有很多白色的花。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0097",
+   "kind": "short_phrase",
+   "text": "他的声音很好听。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0098",
+   "kind": "short_phrase",
+   "text": "机器又坏了！",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0099",
+   "kind": "short_phrase",
+   "text": "下雨了，别忘了带伞。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0100",
+   "kind": "short_phrase",
+   "text": "电脑需要充电。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0101",
+   "kind": "short_phrase",
+   "text": "这个问题难吗？",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0102",
+   "kind": "short_phrase",
+   "text": "他是我的老朋友。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0103",
+   "kind": "short_phrase",
+   "text": "请先检查一下。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0104",
+   "kind": "short_phrase",
+   "text": "我们在香港见面。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0105",
+   "kind": "short_phrase",
+   "text": "他把房间收拾得很干净。",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0106",
+   "kind": "short_phrase",
+   "text": "她是一位艺术家。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0107",
+   "kind": "short_phrase",
+   "text": "这里的空气很新鲜。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0108",
+   "kind": "short_phrase",
+   "text": "他终于考完试了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0109",
+   "kind": "short_phrase",
+   "text": "昨晚我10点就睡了。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0110",
+   "kind": "short_phrase",
+   "text": "第3页，请翻开。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0111",
+   "kind": "short_phrase",
+   "text": "25元一斤。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0112",
+   "kind": "short_phrase",
+   "text": "降价30%！",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0113",
+   "kind": "short_phrase",
+   "text": "第3页有错字。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0114",
+   "kind": "short_phrase",
+   "text": "促销降价30%。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0115",
+   "kind": "short_phrase",
+   "text": "苹果、香蕉和西瓜都很甜。",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0116",
+   "kind": "short_phrase",
+   "text": "2026年3月5日开会。",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0117",
+   "kind": "short_phrase",
+   "text": "请在3月5日前交作业。",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0118",
+   "kind": "short_phrase",
+   "text": "我仍然相信你。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0119",
+   "kind": "short_phrase",
+   "text": "企业要守法。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0120",
+   "kind": "short_phrase",
+   "text": "休息只有25分钟。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0121",
+   "kind": "short_phrase",
+   "text": "优质服务很重要。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0122",
+   "kind": "short_phrase",
+   "text": "小伙伴们一起玩吧。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0123",
+   "kind": "short_phrase",
+   "text": "这份工作很有意义。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0124",
+   "kind": "short_phrase",
+   "text": "你使用哪种软件？",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0125",
+   "kind": "short_phrase",
+   "text": "供应商明天到货。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0126",
+   "kind": "short_phrase",
+   "text": "8点半、9点见面。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0127",
+   "kind": "short_phrase",
+   "text": "候车室在2号楼。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0128",
+   "kind": "short_phrase",
+   "text": "这个数值超过100吗？",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0129",
+   "kind": "short_phrase",
+   "text": "我今天做了2个蛋糕。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0130",
+   "kind": "short_phrase",
+   "text": "元旦放假3天。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0131",
+   "kind": "short_phrase",
+   "text": "充电器放在哪儿？",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0132",
+   "kind": "short_phrase",
+   "text": "我们要克服困难。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0133",
+   "kind": "short_phrase",
+   "text": "免费门票已经发完。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0134",
+   "kind": "short_phrase",
+   "text": "兰花开了。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0135",
+   "kind": "short_phrase",
+   "text": "典礼很隆重。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0136",
+   "kind": "short_phrase",
+   "text": "春、夏、秋、冬四季都有。",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0137",
+   "kind": "short_phrase",
+   "text": "他击中了目标！",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0138",
+   "kind": "short_phrase",
+   "text": "切菜要小心。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0139",
+   "kind": "short_phrase",
+   "text": "刚出门就下雨了！",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0140",
+   "kind": "short_phrase",
+   "text": "刻字的刀很快。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0141",
+   "kind": "short_phrase",
+   "text": "剧院门口很热闹。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0142",
+   "kind": "short_phrase",
+   "text": "务必准时到达。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0143",
+   "kind": "short_phrase",
+   "text": "形势越来越好。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0144",
+   "kind": "short_phrase",
+   "text": "区域内禁止停车。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0145",
+   "kind": "short_phrase",
+   "text": "医院在东边。",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0146",
+   "kind": "short_phrase",
+   "text": "占座的人很多。",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0147",
+   "kind": "short_phrase",
+   "text": "印章盖好了。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0148",
+   "kind": "short_phrase",
+   "text": "危险，请远离。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0149",
+   "kind": "short_phrase",
+   "text": "厂房很大。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0150",
+   "kind": "short_phrase",
+   "text": "压力太大了。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0151",
+   "kind": "short_phrase",
+   "text": "原来是你。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0152",
+   "kind": "short_phrase",
+   "text": "这个县有3万人。",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0153",
+   "kind": "short_phrase",
+   "text": "及时出发。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0154",
+   "kind": "short_phrase",
+   "text": "古老的城墙。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0155",
+   "kind": "short_phrase",
+   "text": "另外一个人。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0156",
+   "kind": "short_phrase",
+   "text": "各位老师好。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0157",
+   "kind": "short_phrase",
+   "text": "同学们安静。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0158",
+   "kind": "short_phrase",
+   "text": "书包、尺子和笔在桌上。",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0159",
+   "kind": "short_phrase",
+   "text": "牛奶、面包买好了。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0160",
+   "kind": "short_phrase",
+   "text": "呼吸新鲜空气。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0161",
+   "kind": "short_phrase",
+   "text": "品尝这道菜。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0162",
+   "kind": "short_phrase",
+   "text": "团队合作很重要。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0163",
+   "kind": "short_phrase",
+   "text": "困了就睡吧！",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0164",
+   "kind": "short_phrase",
+   "text": "固定好螺丝。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0165",
+   "kind": "short_phrase",
+   "text": "地址写清楚。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0166",
+   "kind": "short_phrase",
+   "text": "均匀地撒盐。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0167",
+   "kind": "short_phrase",
+   "text": "东西坏了。",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0168",
+   "kind": "short_phrase",
+   "text": "坚持下去。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0169",
+   "kind": "short_phrase",
+   "text": "垃圾桶在门口。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0170",
+   "kind": "short_phrase",
+   "text": "早高峰又塞车了！",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0171",
+   "kind": "short_phrase",
+   "text": "境界很高。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0172",
+   "kind": "short_phrase",
+   "text": "央视播出新闻。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0173",
+   "kind": "short_phrase",
+   "text": "妻子在家。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0174",
+   "kind": "short_phrase",
+   "text": "比赛已经开始了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0175",
+   "kind": "short_phrase",
+   "text": "姓名写在上面。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0176",
+   "kind": "short_phrase",
+   "text": "宫殿很大。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0177",
+   "kind": "short_phrase",
+   "text": "容易理解。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0178",
+   "kind": "short_phrase",
+   "text": "票价50元、学生25元。",
+   "len": 12,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0179",
+   "kind": "short_phrase",
+   "text": "导游带路。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0180",
+   "kind": "short_phrase",
+   "text": "小猫很可爱。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0181",
+   "kind": "short_phrase",
+   "text": "少喝冷饮。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0182",
+   "kind": "short_phrase",
+   "text": "层层叠叠。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0183",
+   "kind": "short_phrase",
+   "text": "岸边有船。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0184",
+   "kind": "short_phrase",
+   "text": "四川火锅好吃。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0185",
+   "kind": "short_phrase",
+   "text": "已经结束。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0186",
+   "kind": "short_phrase",
+   "text": "幕布拉开。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0187",
+   "kind": "short_phrase",
+   "text": "干活去吧。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0188",
+   "kind": "short_phrase",
+   "text": "床单换了。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0189",
+   "kind": "short_phrase",
+   "text": "走廊里有风。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0190",
+   "kind": "short_phrase",
+   "text": "延期一周。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0191",
+   "kind": "short_phrase",
+   "text": "建筑很高。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0192",
+   "kind": "short_phrase",
+   "text": "差异很大。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0193",
+   "kind": "short_phrase",
+   "text": "弯路不好走。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0194",
+   "kind": "short_phrase",
+   "text": "弹琴很好听。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0195",
+   "kind": "short_phrase",
+   "text": "彻底解决。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0196",
+   "kind": "short_phrase",
+   "text": "待会儿见。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0197",
+   "kind": "short_phrase",
+   "text": "忘记带钥匙。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0198",
+   "kind": "short_phrase",
+   "text": "悉数归还。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0199",
+   "kind": "short_phrase",
+   "text": "情绪稳定。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0200",
+   "kind": "short_phrase",
+   "text": "戴上手套。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0201",
+   "kind": "short_phrase",
+   "text": "所有人都到了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0202",
+   "kind": "short_phrase",
+   "text": "手套丢了。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0203",
+   "kind": "short_phrase",
+   "text": "抓紧扶手。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0204",
+   "kind": "short_phrase",
+   "text": "报名截止。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0205",
+   "kind": "short_phrase",
+   "text": "抽空看看。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0206",
+   "kind": "short_phrase",
+   "text": "拍照留念。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0207",
+   "kind": "short_phrase",
+   "text": "拥挤的地铁。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0208",
+   "kind": "short_phrase",
+   "text": "择菜做饭。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0209",
+   "kind": "short_phrase",
+   "text": "拳击比赛。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0210",
+   "kind": "short_phrase",
+   "text": "挑选一件。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0211",
+   "kind": "short_phrase",
+   "text": "掌声响起。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0212",
+   "kind": "short_phrase",
+   "text": "探望朋友。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0213",
+   "kind": "short_phrase",
+   "text": "快来帮忙摆桌子！",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0214",
+   "kind": "short_phrase",
+   "text": "播放音乐。",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0215",
+   "kind": "short_phrase",
+   "text": "攻克难题。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0216",
+   "kind": "short_phrase",
+   "text": "明天放假7天。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0217",
+   "kind": "short_phrase",
+   "text": "散步很舒服。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0218",
+   "kind": "short_phrase",
+   "text": "整理房间。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0219",
+   "kind": "short_phrase",
+   "text": "刚才突然断电了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0220",
+   "kind": "short_phrase",
+   "text": "施工很快。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0221",
+   "kind": "short_phrase",
+   "text": "旅游景点。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0222",
+   "kind": "short_phrase",
+   "text": "族人聚餐。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0223",
+   "kind": "short_phrase",
+   "text": "注意！这是易碎品。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0224",
+   "kind": "short_phrase",
+   "text": "晚饭吃什么？",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0225",
+   "kind": "short_phrase",
+   "text": "普通话很标准。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0226",
+   "kind": "short_phrase",
+   "text": "最好的朋友。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0227",
+   "kind": "short_phrase",
+   "text": "期末考试。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0228",
+   "kind": "short_phrase",
+   "text": "他在湖边钓鱼。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0229",
+   "kind": "short_phrase",
+   "text": "猫咪蜷在沙发上。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0230",
+   "kind": "short_phrase",
+   "text": "窗外雨下个不停。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0231",
+   "kind": "short_phrase",
+   "text": "这盆花要浇水了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0232",
+   "kind": "short_phrase",
+   "text": "请把饭盘端来。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0233",
+   "kind": "short_phrase",
+   "text": "他的袖子湿透了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0234",
+   "kind": "short_phrase",
+   "text": "老鼠偷吃了饼干！",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0235",
+   "kind": "short_phrase",
+   "text": "我的腿有点酸。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0236",
+   "kind": "short_phrase",
+   "text": "冷风吹过街角。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0237",
+   "kind": "short_phrase",
+   "text": "他咽下了那口药。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0238",
+   "kind": "short_phrase",
+   "text": "墙上挂着一幅画。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0239",
+   "kind": "short_phrase",
+   "text": "海浪拍打礁石。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0240",
+   "kind": "short_phrase",
+   "text": "这座桥很长。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0241",
+   "kind": "short_phrase",
+   "text": "你怕不怕黑？",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0242",
+   "kind": "short_phrase",
+   "text": "他拿着一把尺子。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0243",
+   "kind": "short_phrase",
+   "text": "小孩子爱玩玉石。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0244",
+   "kind": "short_phrase",
+   "text": "红豆粥很养胃。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0245",
+   "kind": "short_phrase",
+   "text": "这只碗摔碎了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0246",
+   "kind": "short_phrase",
+   "text": "那个人很豪爽。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0247",
+   "kind": "short_phrase",
+   "text": "妈妈在缝扣子。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0248",
+   "kind": "short_phrase",
+   "text": "河里有一条船。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0249",
+   "kind": "short_phrase",
+   "text": "他一脚踢飞了球。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0250",
+   "kind": "short_phrase",
+   "text": "饭后散散步吧。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0251",
+   "kind": "short_phrase",
+   "text": "冰箱里有牛奶、鸡蛋。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0252",
+   "kind": "short_phrase",
+   "text": "孩子们在草地上玩。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0253",
+   "kind": "short_phrase",
+   "text": "请帮我开一下灯。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0254",
+   "kind": "short_phrase",
+   "text": "洗手间在左边。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0255",
+   "kind": "short_phrase",
+   "text": "爷爷在院子里种菜。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0256",
+   "kind": "short_phrase",
+   "text": "他终于跑完了马拉松。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0257",
+   "kind": "short_phrase",
+   "text": "杯子里还有水吗？",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0258",
+   "kind": "short_phrase",
+   "text": "我和你不太熟。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0259",
+   "kind": "short_phrase",
+   "text": "妹妹很怕打针。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0260",
+   "kind": "short_phrase",
+   "text": "天色渐渐暗下来了。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0261",
+   "kind": "short_phrase",
+   "text": "树叶在风里沙沙响。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0262",
+   "kind": "short_phrase",
+   "text": "我们一起去超市吧！",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0263",
+   "kind": "short_phrase",
+   "text": "请你关掉水龙头。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0264",
+   "kind": "short_phrase",
+   "text": "这个路口很危险。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0265",
+   "kind": "short_phrase",
+   "text": "他等了2个钟头。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0266",
+   "kind": "short_phrase",
+   "text": "请给我一张纸。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0267",
+   "kind": "short_phrase",
+   "text": "票价是12元。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0268",
+   "kind": "short_phrase",
+   "text": "厨房里飘来饭香。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0269",
+   "kind": "short_phrase",
+   "text": "大门口停着一辆车。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0270",
+   "kind": "short_phrase",
+   "text": "我想养一只兔子。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0271",
+   "kind": "short_phrase",
+   "text": "气温16度。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0272",
+   "kind": "short_phrase",
+   "text": "秋天的叶子变黄了。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0273",
+   "kind": "short_phrase",
+   "text": "请注意脚下台阶。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0274",
+   "kind": "short_phrase",
+   "text": "请7:30前到校。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0275",
+   "kind": "short_phrase",
+   "text": "他坐在石凳上。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0276",
+   "kind": "short_phrase",
+   "text": "屋顶的瓦片掉了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0277",
+   "kind": "short_phrase",
+   "text": "我的手机没电了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0278",
+   "kind": "short_phrase",
+   "text": "狗狗摇着尾巴。",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0279",
+   "kind": "short_phrase",
+   "text": "鹿在林子里跑。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0280",
+   "kind": "short_phrase",
+   "text": "他喜欢养金鱼。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0281",
+   "kind": "short_phrase",
+   "text": "地铁2号线到了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0282",
+   "kind": "short_phrase",
+   "text": "他送我一束玫瑰。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0283",
+   "kind": "short_phrase",
+   "text": "请问地铁站在哪里？",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0284",
+   "kind": "short_phrase",
+   "text": "我们在树下乘凉。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0285",
+   "kind": "short_phrase",
+   "text": "他身高175厘米。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0286",
+   "kind": "short_phrase",
+   "text": "快把垃圾扔掉！",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0287",
+   "kind": "short_phrase",
+   "text": "这题怎么做？",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0288",
+   "kind": "short_phrase",
+   "text": "他蹲下来系鞋带。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0289",
+   "kind": "short_phrase",
+   "text": "水壶里烧开水。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0290",
+   "kind": "short_phrase",
+   "text": "小卖部有饮料、零食。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0291",
+   "kind": "short_phrase",
+   "text": "我们在河边野餐。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0292",
+   "kind": "short_phrase",
+   "text": "他的眼镜碎了。",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0293",
+   "kind": "short_phrase",
+   "text": "请给他一杯咖啡。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0294",
+   "kind": "short_phrase",
+   "text": "这个箱子很重。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0295",
+   "kind": "short_phrase",
+   "text": "雨伞放在门后。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0296",
+   "kind": "short_phrase",
+   "text": "妹妹在哭，别吓她。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0297",
+   "kind": "short_phrase",
+   "text": "水果摊上有西瓜、葡萄。",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0298",
+   "kind": "short_phrase",
+   "text": "她喜欢听轻音乐。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0299",
+   "kind": "short_phrase",
+   "text": "我想去一趟邮局。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0300",
+   "kind": "short_phrase",
+   "text": "钱包掉在出租车上了。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0301",
+   "kind": "short_phrase",
+   "text": "那片田里种着稻子。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0302",
+   "kind": "short_phrase",
+   "text": "桌布洗得很干净。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0303",
+   "kind": "short_phrase",
+   "text": "他骑车摔了一跤。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0304",
+   "kind": "short_phrase",
+   "text": "我们分享一个蛋糕。",
+   "len": 9,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0305",
+   "kind": "short_phrase",
+   "text": "他讨厌下雨天。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0306",
+   "kind": "short_phrase",
+   "text": "玩具散了一地。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0307",
+   "kind": "short_phrase",
+   "text": "请按时交作业。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0308",
+   "kind": "short_phrase",
+   "text": "大楼前有个喷泉。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0309",
+   "kind": "short_phrase",
+   "text": "第1名是小红。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0310",
+   "kind": "short_phrase",
+   "text": "他的脖子很长。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0311",
+   "kind": "short_phrase",
+   "text": "这是什么牌子？",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0312",
+   "kind": "short_phrase",
+   "text": "爸爸开车带我去看海。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0313",
+   "kind": "short_phrase",
+   "text": "第3页有个错字。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0314",
+   "kind": "short_phrase",
+   "text": "这件衣服打5折。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0315",
+   "kind": "short_phrase",
+   "text": "25元一斤的橘子。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0316",
+   "kind": "short_phrase",
+   "text": "完成率达到30%。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0317",
+   "kind": "short_phrase",
+   "text": "他在码头等船。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0318",
+   "kind": "short_phrase",
+   "text": "锅里炖着排骨。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0319",
+   "kind": "short_phrase",
+   "text": "我的书架快满了。",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0320",
+   "kind": "short_phrase",
+   "text": "她的裙子很漂亮。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0321",
+   "kind": "short_phrase",
+   "text": "门口有只老狼狗。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0322",
+   "kind": "short_phrase",
+   "text": "我昨晚睡得很晚。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0323",
+   "kind": "short_phrase",
+   "text": "他被雨淋湿了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0324",
+   "kind": "short_phrase",
+   "text": "这条路通向山顶。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0325",
+   "kind": "short_phrase",
+   "text": "老奶奶爱听戏、唱歌。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0326",
+   "kind": "short_phrase",
+   "text": "他在烈日下晒黑了。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0327",
+   "kind": "short_phrase",
+   "text": "请别踩草坪。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0328",
+   "kind": "short_phrase",
+   "text": "这张地图很详细。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0329",
+   "kind": "short_phrase",
+   "text": "我们在圆桌旁坐下。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0330",
+   "kind": "short_phrase",
+   "text": "她的声音很温柔。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0331",
+   "kind": "short_phrase",
+   "text": "天冷了，多穿点！",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0332",
+   "kind": "short_phrase",
+   "text": "我洗了个热水澡。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0333",
+   "kind": "short_phrase",
+   "text": "客厅的灯坏了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0334",
+   "kind": "short_phrase",
+   "text": "那只猴子很调皮。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0335",
+   "kind": "short_phrase",
+   "text": "他拆开了快递盒。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0336",
+   "kind": "short_phrase",
+   "text": "他住304室。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0337",
+   "kind": "short_phrase",
+   "text": "他把行李搬上车。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0338",
+   "kind": "short_phrase",
+   "text": "女儿画了一幅风景画。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0339",
+   "kind": "short_phrase",
+   "text": "他在黑板上写字。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0340",
+   "kind": "short_phrase",
+   "text": "我最喜欢吃饺子。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0341",
+   "kind": "short_phrase",
+   "text": "地面有点滑，小心！",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0342",
+   "kind": "short_phrase",
+   "text": "请帮我拿一下伞。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0343",
+   "kind": "short_phrase",
+   "text": "她的手套丢了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0344",
+   "kind": "short_phrase",
+   "text": "灯塔亮起来了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0345",
+   "kind": "short_phrase",
+   "text": "你的头发剪短了吗？",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0346",
+   "kind": "short_phrase",
+   "text": "我今天很忙。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0347",
+   "kind": "short_phrase",
+   "text": "好的，没问题！",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0348",
+   "kind": "short_phrase",
+   "text": "谢谢你的帮助。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0349",
+   "kind": "short_phrase",
+   "text": "第3页在桌上。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0350",
+   "kind": "short_phrase",
+   "text": "这个多少钱？",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0351",
+   "kind": "short_phrase",
+   "text": "他跌倒了。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0352",
+   "kind": "short_phrase",
+   "text": "请把钥匙给我。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0353",
+   "kind": "short_phrase",
+   "text": "厨房里有饼干。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0354",
+   "kind": "short_phrase",
+   "text": "外面很冷，多穿点。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0355",
+   "kind": "short_phrase",
+   "text": "妈妈在煮汤。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0356",
+   "kind": "short_phrase",
+   "text": "小鹿在山丘上。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0357",
+   "kind": "short_phrase",
+   "text": "这杯咖啡很苦。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0358",
+   "kind": "short_phrase",
+   "text": "我想喝奶茶。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0359",
+   "kind": "short_phrase",
+   "text": "辛苦你了！",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0360",
+   "kind": "short_phrase",
+   "text": "哦耶，考试过了！",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0361",
+   "kind": "short_phrase",
+   "text": "他不是故意的。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0362",
+   "kind": "short_phrase",
+   "text": "请注意安全。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0363",
+   "kind": "short_phrase",
+   "text": "电话没人接。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0364",
+   "kind": "short_phrase",
+   "text": "天气预报说会晴。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0365",
+   "kind": "short_phrase",
+   "text": "2026年3月5日开学。",
+   "len": 12,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0366",
+   "kind": "short_phrase",
+   "text": "下班后去超市。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0367",
+   "kind": "short_phrase",
+   "text": "我在等公交车。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0368",
+   "kind": "short_phrase",
+   "text": "窗户没关好。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0369",
+   "kind": "short_phrase",
+   "text": "地上有水渍。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0370",
+   "kind": "short_phrase",
+   "text": "盘子洗干净了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0371",
+   "kind": "short_phrase",
+   "text": "桃子熟了吗？",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0372",
+   "kind": "short_phrase",
+   "text": "蛋糕要凉一下。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0373",
+   "kind": "short_phrase",
+   "text": "他把书放在柜子里。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0374",
+   "kind": "short_phrase",
+   "text": "豆腐要煎一煎。",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0375",
+   "kind": "short_phrase",
+   "text": "我的耳朵很痛。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0376",
+   "kind": "short_phrase",
+   "text": "你记得带伞吗？",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0377",
+   "kind": "short_phrase",
+   "text": "这事我们再商量。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0378",
+   "kind": "short_phrase",
+   "text": "请给我一支笔。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0379",
+   "kind": "short_phrase",
+   "text": "火车准点到站。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0380",
+   "kind": "short_phrase",
+   "text": "空调开得太大了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0381",
+   "kind": "short_phrase",
+   "text": "手机快没电了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0382",
+   "kind": "short_phrase",
+   "text": "你看见我的眼镜了吗？",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0383",
+   "kind": "short_phrase",
+   "text": "他一直在笑。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0384",
+   "kind": "short_phrase",
+   "text": "我们一起去爬山吧。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0385",
+   "kind": "short_phrase",
+   "text": "树叶黄了，秋天到了。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0386",
+   "kind": "short_phrase",
+   "text": "冬天的早晨很安静。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0387",
+   "kind": "short_phrase",
+   "text": "夏天的海边很热闹！",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0388",
+   "kind": "short_phrase",
+   "text": "这是我的朋友。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0389",
+   "kind": "short_phrase",
+   "text": "他会游泳吗？",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0390",
+   "kind": "short_phrase",
+   "text": "请稍等一下。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0391",
+   "kind": "short_phrase",
+   "text": "电梯坏了。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0392",
+   "kind": "short_phrase",
+   "text": "我想换个发型。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0393",
+   "kind": "short_phrase",
+   "text": "孩子们在操场上跑。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0394",
+   "kind": "short_phrase",
+   "text": "地铁几点到？",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0395",
+   "kind": "short_phrase",
+   "text": "请关灯，谢谢。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0396",
+   "kind": "short_phrase",
+   "text": "语文、数学、英语。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0397",
+   "kind": "short_phrase",
+   "text": "我要去银行办事。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0398",
+   "kind": "short_phrase",
+   "text": "会议改到下午。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0399",
+   "kind": "short_phrase",
+   "text": "那只狗很可爱。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0400",
+   "kind": "short_phrase",
+   "text": "鸭子在池塘里游。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0401",
+   "kind": "short_phrase",
+   "text": "放学后去图书馆。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0402",
+   "kind": "short_phrase",
+   "text": "他刚刚起床。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0403",
+   "kind": "short_phrase",
+   "text": "饿了，吃点东西。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0404",
+   "kind": "short_phrase",
+   "text": "我的袜子湿了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0405",
+   "kind": "short_phrase",
+   "text": "猫在沙发上睡觉。",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0406",
+   "kind": "short_phrase",
+   "text": "外卖到了，快下来！",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0407",
+   "kind": "short_phrase",
+   "text": "这件衣服太大了。",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0408",
+   "kind": "short_phrase",
+   "text": "忘记带钱包了。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0409",
+   "kind": "short_phrase",
+   "text": "你的名字怎么写？",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0410",
+   "kind": "short_phrase",
+   "text": "请在这里签名。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0411",
+   "kind": "short_phrase",
+   "text": "大家一起加油！",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0412",
+   "kind": "short_phrase",
+   "text": "地图在哪里？",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0413",
+   "kind": "short_phrase",
+   "text": "星期五下午放假。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0414",
+   "kind": "short_phrase",
+   "text": "车票还没买。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0415",
+   "kind": "short_phrase",
+   "text": "他骑车去上班。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0416",
+   "kind": "short_phrase",
+   "text": "红、黄、蓝、绿。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0417",
+   "kind": "short_phrase",
+   "text": "饭做好了，来吃吧。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0418",
+   "kind": "short_phrase",
+   "text": "小心台阶！",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0419",
+   "kind": "short_phrase",
+   "text": "你怎么又迟到了？",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0420",
+   "kind": "short_phrase",
+   "text": "能借我一下充电器吗？",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0421",
+   "kind": "short_phrase",
+   "text": "桌子上有一张纸。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0422",
+   "kind": "short_phrase",
+   "text": "雨停了，太阳出来了。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0423",
+   "kind": "short_phrase",
+   "text": "我们约在车站见。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0424",
+   "kind": "short_phrase",
+   "text": "请勿吸烟。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0425",
+   "kind": "short_phrase",
+   "text": "买了三斤苹果。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0426",
+   "kind": "short_phrase",
+   "text": "这里禁止停车。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0427",
+   "kind": "short_phrase",
+   "text": "他对我很好。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0428",
+   "kind": "short_phrase",
+   "text": "时间过得真快！",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0429",
+   "kind": "short_phrase",
+   "text": "我住在5号楼。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0430",
+   "kind": "short_phrase",
+   "text": "考试成绩出来了。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0431",
+   "kind": "short_phrase",
+   "text": "米、面、油、盐。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0432",
+   "kind": "short_phrase",
+   "text": "你要喝热水还是冷水？",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0433",
+   "kind": "short_phrase",
+   "text": "小明在操场上踢球。",
+   "len": 9,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0434",
+   "kind": "short_phrase",
+   "text": "他把碗洗了。",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0435",
+   "kind": "short_phrase",
+   "text": "请保持安静。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0436",
+   "kind": "short_phrase",
+   "text": "这片海很蓝。",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0437",
+   "kind": "short_phrase",
+   "text": "乌云慢慢散开。",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "zh_sp_0438",
+   "kind": "short_phrase",
+   "text": "我们去吃火锅吧！",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0439",
+   "kind": "short_phrase",
+   "text": "请勿打扰。",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0440",
+   "kind": "short_phrase",
+   "text": "他拿着一把伞。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0441",
+   "kind": "short_phrase",
+   "text": "厕所在走廊尽头。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0442",
+   "kind": "short_phrase",
+   "text": "早饭吃了两个包子。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0443",
+   "kind": "short_phrase",
+   "text": "这个问题很难。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0444",
+   "kind": "short_phrase",
+   "text": "猫、狗、鸭子都有。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0445",
+   "kind": "short_phrase",
+   "text": "请把窗户关上。",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0446",
+   "kind": "short_phrase",
+   "text": "墙、窗、门都要擦。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0447",
+   "kind": "short_phrase",
+   "text": "我想买一个新书包。",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0448",
+   "kind": "short_phrase",
+   "text": "公园里有很多人。",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0449",
+   "kind": "short_phrase",
+   "text": "这张照片拍得很好看。",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "zh_sp_0450",
+   "kind": "short_phrase",
+   "text": "买了苹果、香蕉和橘子。",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0001",
+   "kind": "long_phrase",
+   "text": "这本书的内容很有意思，我每天都想读一点。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0002",
+   "kind": "long_phrase",
+   "text": "老师说，明天的考试范围是第五章到第七章。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0003",
+   "kind": "long_phrase",
+   "text": "公司的会议改到下周二上午10点半举行。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0004",
+   "kind": "long_phrase",
+   "text": "2026年3月5日我们去博物馆。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0005",
+   "kind": "long_phrase",
+   "text": "他说话的声音不大，但是大家都听得很清楚。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0006",
+   "kind": "long_phrase",
+   "text": "妈妈把汤放在桌子上，让我们趁热喝。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0007",
+   "kind": "long_phrase",
+   "text": "这台机器每天能生产大约500个零件。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0008",
+   "kind": "long_phrase",
+   "text": "他在公园里跑步、散步，然后坐下来休息。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0009",
+   "kind": "long_phrase",
+   "text": "同学们都很努力，成绩也有了明显的进步。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0010",
+   "kind": "long_phrase",
+   "text": "我们应该保护环境，少用一次性塑料袋。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0011",
+   "kind": "long_phrase",
+   "text": "这张画是父亲年轻时画的，颜色有些淡了。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0012",
+   "kind": "long_phrase",
+   "text": "他刚搬到新家，东西还没整理好，怎么办？",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0013",
+   "kind": "long_phrase",
+   "text": "请把你的想法写成一段话，再交给老师。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0014",
+   "kind": "long_phrase",
+   "text": "冬天的早晨特别冷，窗户上都结了冰花。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0015",
+   "kind": "long_phrase",
+   "text": "那个问题讨论了很久，最后决定先试一试。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0016",
+   "kind": "long_phrase",
+   "text": "你们为什么不早一点告诉我呢？",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0017",
+   "kind": "long_phrase",
+   "text": "小区门口新开了一家面包店，味道很香。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0018",
+   "kind": "long_phrase",
+   "text": "星期天早上，我习惯睡到8点半才起床。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0019",
+   "kind": "long_phrase",
+   "text": "我的手机电量只剩30%，得赶紧充电。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0020",
+   "kind": "long_phrase",
+   "text": "请把垃圾分类后放进对应的桶里。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0021",
+   "kind": "long_phrase",
+   "text": "他在台上唱了一首歌，大家都鼓掌。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0022",
+   "kind": "long_phrase",
+   "text": "那个小镇的街道很窄，但是很安静。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0023",
+   "kind": "long_phrase",
+   "text": "只要你肯努力，就一定能做到。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0024",
+   "kind": "long_phrase",
+   "text": "我们在超市买了蔬菜、鸡蛋和牛奶。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0025",
+   "kind": "long_phrase",
+   "text": "这次比赛一共有25名选手参加。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0026",
+   "kind": "long_phrase",
+   "text": "他的脑袋里总是有很多奇怪、有趣的想法。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0027",
+   "kind": "long_phrase",
+   "text": "电影结束以后，大家都沉默了很久。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0028",
+   "kind": "long_phrase",
+   "text": "你要按照说明书的步骤一步一步来。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0029",
+   "kind": "long_phrase",
+   "text": "春节那天，全家人围坐在一起吃年夜饭。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0030",
+   "kind": "long_phrase",
+   "text": "老师让我们把作业交给组长，再由组长收齐。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0031",
+   "kind": "long_phrase",
+   "text": "我们在饭店门口等了20分钟，她怎么还没来？",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0032",
+   "kind": "long_phrase",
+   "text": "天上的云很低，好像随时会下雨。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0033",
+   "kind": "long_phrase",
+   "text": "我的眼镜坏了，只好戴那副旧的，怎么办？",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0034",
+   "kind": "long_phrase",
+   "text": "他读完这本书，觉得心里有很多感触。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0035",
+   "kind": "long_phrase",
+   "text": "那只小狗在草地上追着蝴蝶跑来跑去。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0036",
+   "kind": "long_phrase",
+   "text": "我不太擅长画画，但是很喜欢看别人画画。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0037",
+   "kind": "long_phrase",
+   "text": "请你告诉我，这个字应该怎么念？",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0038",
+   "kind": "long_phrase",
+   "text": "他每个周末都会去图书馆借书，然后回家看。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0039",
+   "kind": "long_phrase",
+   "text": "夏天的晚上，我们常在阳台上乘凉、聊天。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0040",
+   "kind": "long_phrase",
+   "text": "这家餐厅的菜味道好、价格合理。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0041",
+   "kind": "long_phrase",
+   "text": "爷爷每天早上6点都会在院子里打一套太极拳。",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0042",
+   "kind": "long_phrase",
+   "text": "如果你需要帮忙，随时可以给我打电话。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0043",
+   "kind": "long_phrase",
+   "text": "这件事由我来负责，请放心。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0044",
+   "kind": "long_phrase",
+   "text": "我们要立刻改进，大家齐心协力。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0045",
+   "kind": "long_phrase",
+   "text": "每个人都有权利表达意见，别骂人。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0046",
+   "kind": "long_phrase",
+   "text": "请尽快和我们联系，苹果我们一起吃。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0047",
+   "kind": "long_phrase",
+   "text": "规则很简单，大家都懂，别赌气。",
+   "len": 15,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0048",
+   "kind": "long_phrase",
+   "text": "这场篮球比赛的级别真的很高。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0049",
+   "kind": "long_phrase",
+   "text": "这份工作许多人都想辞掉吗？",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0050",
+   "kind": "long_phrase",
+   "text": "同学们都称这道菜酸甜可口。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0051",
+   "kind": "long_phrase",
+   "text": "河水流得很急，船只不要驶近，别踢石头。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0052",
+   "kind": "long_phrase",
+   "text": "英语课上，男生们都很认真。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0053",
+   "kind": "long_phrase",
+   "text": "他慢慢转过身去，把计划贯彻到底。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0054",
+   "kind": "long_phrase",
+   "text": "这个构想很新，小猫一跃就跳上去。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0055",
+   "kind": "long_phrase",
+   "text": "演员们在舞台上都很认真地表演。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0056",
+   "kind": "long_phrase",
+   "text": "大家讨论了很久，谁去遥远的郊外？",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0057",
+   "kind": "long_phrase",
+   "text": "陕西来的同学，这份表格须有本人签字。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0058",
+   "kind": "long_phrase",
+   "text": "这个模型和我们的设计很和谐。",
+   "len": 14,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0059",
+   "kind": "long_phrase",
+   "text": "我们周末一起去王府井和陵园。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0060",
+   "kind": "long_phrase",
+   "text": "他的精神很好，赴约从不迟到。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0061",
+   "kind": "long_phrase",
+   "text": "这个皮革包包很便宜，我有点贪心。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0062",
+   "kind": "long_phrase",
+   "text": "我习惯随身带点饼干，怕饥饿。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0063",
+   "kind": "long_phrase",
+   "text": "老师的要求很严格，我们雇了家教。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0064",
+   "kind": "long_phrase",
+   "text": "这项工作的负担不小，外郭城墙也要修。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0065",
+   "kind": "long_phrase",
+   "text": "派对上大家谈笑风生，邻居也来了。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0066",
+   "kind": "long_phrase",
+   "text": "他的成功率很高，这把刀很锋利。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0067",
+   "kind": "long_phrase",
+   "text": "今天这般好天气，真是难得。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0068",
+   "kind": "long_phrase",
+   "text": "这次台风威力很大，别踩水。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0069",
+   "kind": "long_phrase",
+   "text": "他决定移居到南方的一个小城。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0070",
+   "kind": "long_phrase",
+   "text": "谁都会犯错，这部谍战剧很精彩。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0071",
+   "kind": "long_phrase",
+   "text": "这种药每天要按时吃上两次。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0072",
+   "kind": "long_phrase",
+   "text": "陆地上有许多动物，也有很多植物。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0073",
+   "kind": "long_phrase",
+   "text": "他背着书包去赶航班，还赔了钱。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0074",
+   "kind": "long_phrase",
+   "text": "这批铜锭明天会输送到港口。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0075",
+   "kind": "long_phrase",
+   "text": "公司把多余的人手遣散了，他很难过。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0076",
+   "kind": "long_phrase",
+   "text": "饲养员每天都会给猪喂饲料。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0077",
+   "kind": "long_phrase",
+   "text": "这本书是他多年辑录的私人诗文。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0078",
+   "kind": "long_phrase",
+   "text": "今天烈日当空，一只老鹰飞过。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0079",
+   "kind": "long_phrase",
+   "text": "这块地的土质很良好，适合种苹果。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0080",
+   "kind": "long_phrase",
+   "text": "妈妈拿针线缝好了衣服，天色骤然变暗。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0081",
+   "kind": "long_phrase",
+   "text": "他的脚扭伤了，走路只能慢慢来。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0082",
+   "kind": "long_phrase",
+   "text": "这本霸气的小说已经译成中文了。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0083",
+   "kind": "long_phrase",
+   "text": "我已经订好了票，老天赐予我们晴天。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0084",
+   "kind": "long_phrase",
+   "text": "他鼓起勇气赴约，说出了心里话。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0085",
+   "kind": "long_phrase",
+   "text": "这个魔术太神奇了，真让人佩服！",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0086",
+   "kind": "long_phrase",
+   "text": "两国之间的邦交很稳定，邻国也放心。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0087",
+   "kind": "long_phrase",
+   "text": "夜晚的烟花很美，树叶遮住了月光。",
+   "len": 16,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0088",
+   "kind": "long_phrase",
+   "text": "请在文件末尾署名，并注明筹备日期。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0089",
+   "kind": "long_phrase",
+   "text": "我们一起坐上了一辆公交车，去遥远的郊外。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0090",
+   "kind": "long_phrase",
+   "text": "这家澡堂的水很热，麦田也快黄了。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0091",
+   "kind": "long_phrase",
+   "text": "这件事深深触动了他的心，很感人。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0092",
+   "kind": "long_phrase",
+   "text": "鬼故事太吓人了，我不敢听。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0093",
+   "kind": "long_phrase",
+   "text": "这面镜子擦得很干净，这个阀门也修好了。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0094",
+   "kind": "long_phrase",
+   "text": "这孩子很顽皮，家里不算贫困。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0095",
+   "kind": "long_phrase",
+   "text": "天空湛蓝，海水与天色很和谐。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0096",
+   "kind": "long_phrase",
+   "text": "这把伞的辐条和轴承都断了，他邀我们来修。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0097",
+   "kind": "long_phrase",
+   "text": "做了这份生意以后，他赚了不少钱。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0098",
+   "kind": "long_phrase",
+   "text": "他踏进诊所，说两胁有点疼。",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0099",
+   "kind": "long_phrase",
+   "text": "妈妈在厨房里炖了一锅鲜美的汤。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0100",
+   "kind": "long_phrase",
+   "text": "爸爸下班后喜欢在阳台上浇花。",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0101",
+   "kind": "long_phrase",
+   "text": "这座古老的城堡建在一座陡峭的山崖上。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0102",
+   "kind": "long_phrase",
+   "text": "我们在海边捡到了许多漂亮的贝壳和石子。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0103",
+   "kind": "long_phrase",
+   "text": "夏天的午后，窗外的蝉声吵得人睡不着。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0104",
+   "kind": "long_phrase",
+   "text": "小狗趴在地毯上，尾巴轻轻地摇来摇去。",
+   "len": 18,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0105",
+   "kind": "long_phrase",
+   "text": "那位老爷爷在湖边钓鱼，一坐就是半天。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0106",
+   "kind": "long_phrase",
+   "text": "她把新买的毛衣叠好，放进了衣柜里。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0107",
+   "kind": "long_phrase",
+   "text": "弟弟不小心把牛奶洒在了地板上。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0108",
+   "kind": "long_phrase",
+   "text": "外婆教我用竹子编了一只小篮子。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0109",
+   "kind": "long_phrase",
+   "text": "请在三月二十日前把报名表交给班主任。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0110",
+   "kind": "long_phrase",
+   "text": "医生建议他每天睡足8个小时、少熬夜。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0111",
+   "kind": "long_phrase",
+   "text": "那只猫蜷缩在沙发角落里，眯着眼睛打盹。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0112",
+   "kind": "long_phrase",
+   "text": "这间屋子虽然不大，却布置得很温馨。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0113",
+   "kind": "long_phrase",
+   "text": "雨停以后，天边出现了一道彩虹。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0114",
+   "kind": "long_phrase",
+   "text": "他在泰国待了两个星期，玩得很开心。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0115",
+   "kind": "long_phrase",
+   "text": "这个乌龙面的汤底是用鸡骨熬出来的。",
+   "len": 17,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0116",
+   "kind": "long_phrase",
+   "text": "姐姐在车站等了很久，终于等到了弟弟的电话。",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0117",
+   "kind": "long_phrase",
+   "text": "我们班在运动会上赢得了接力赛的冠军。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0118",
+   "kind": "long_phrase",
+   "text": "奶奶每天早上、傍晚都会去公园里打太极拳。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0119",
+   "kind": "long_phrase",
+   "text": "我想把这张旧沙发搬到客厅的墙角。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0120",
+   "kind": "long_phrase",
+   "text": "春节那天，全家人围坐在一起吃饺子。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0121",
+   "kind": "long_phrase",
+   "text": "老虎在笼子里来回踱步，看起来很烦躁。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0122",
+   "kind": "long_phrase",
+   "text": "这些年轻人组成了一支很有活力的乐队。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0123",
+   "kind": "long_phrase",
+   "text": "他在图书馆里坐了一整个下午，直到天黑。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0124",
+   "kind": "long_phrase",
+   "text": "妹妹把自己的画贴在了墙上，很是得意。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0125",
+   "kind": "long_phrase",
+   "text": "我喜欢在傍晚的时候，沿着河边散步。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0126",
+   "kind": "long_phrase",
+   "text": "请大家注意安全，不要在马路上追逐打闹。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0127",
+   "kind": "long_phrase",
+   "text": "那部电影的结局让我哭了好久，印象很深。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0128",
+   "kind": "long_phrase",
+   "text": "老师让我们把这首诗背下来，然后默写。",
+   "len": 18,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0129",
+   "kind": "long_phrase",
+   "text": "海风吹过，礁石上留下了细小的贝痕。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0130",
+   "kind": "long_phrase",
+   "text": "他把旧纸箱拆开，整理好了书架上的杂物。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0131",
+   "kind": "long_phrase",
+   "text": "这条河的水流很急，游泳时要小心。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0132",
+   "kind": "long_phrase",
+   "text": "我们约好周末去郊外爬山，顺便野餐。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0133",
+   "kind": "long_phrase",
+   "text": "爷爷的老花镜放在茶几上，怎么也找不到。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0134",
+   "kind": "long_phrase",
+   "text": "这家餐厅的烤鸭做得很地道，值得一试。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0135",
+   "kind": "long_phrase",
+   "text": "他刚入职，还不太熟悉公司的流程。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0136",
+   "kind": "long_phrase",
+   "text": "天亮以后，村子里的鸡开始打鸣。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0137",
+   "kind": "long_phrase",
+   "text": "请把洗好的衣服晾在院子的绳子上。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0138",
+   "kind": "long_phrase",
+   "text": "他在铁路边拍了一组火车的照片。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0139",
+   "kind": "long_phrase",
+   "text": "这个游戏的规则很简单，适合全家一起玩。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0140",
+   "kind": "long_phrase",
+   "text": "我的梦想是成为一名优秀的医生。",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0141",
+   "kind": "long_phrase",
+   "text": "那位司机非常耐心，一路上都很安全。",
+   "len": 17,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0142",
+   "kind": "long_phrase",
+   "text": "你知道那家店为什么总是关门吗？",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0143",
+   "kind": "long_phrase",
+   "text": "窗台上的仙人掌开出了一朵红色的小花。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0144",
+   "kind": "long_phrase",
+   "text": "冬天的清晨，湖面上结了一层薄冰。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0145",
+   "kind": "long_phrase",
+   "text": "他拿起毛巾擦干头发，又倒了一杯温水。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0146",
+   "kind": "long_phrase",
+   "text": "这个问题比较复杂，我们要不要再讨论一次？",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0147",
+   "kind": "long_phrase",
+   "text": "小明在操场上奔跑，汗水顺着脸颊流下。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0148",
+   "kind": "long_phrase",
+   "text": "姥姥腌的咸菜、豆腐乳和辣椒，都很下饭！",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0149",
+   "kind": "long_phrase",
+   "text": "那片竹林里常有鸟儿飞来飞去，十分热闹。",
+   "len": 19,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0150",
+   "kind": "long_phrase",
+   "text": "办公室的空调坏了，大家只好开窗透气。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0151",
+   "kind": "long_phrase",
+   "text": "出门前记得带上钥匙、身份证和手机。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0152",
+   "kind": "long_phrase",
+   "text": "他弯腰捡起地上的硬币，放进了口袋。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0153",
+   "kind": "long_phrase",
+   "text": "我们班的同学都很努力，老师也很高兴。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0154",
+   "kind": "long_phrase",
+   "text": "外面下着大雨，地铁站里挤满了人。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0155",
+   "kind": "long_phrase",
+   "text": "他在厨房里煮了一锅粥，香味飘到客厅。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0156",
+   "kind": "long_phrase",
+   "text": "请你把这份文件在周五之前交给我，谢谢。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0157",
+   "kind": "long_phrase",
+   "text": "冬天的夜晚很长，我喜欢窝在沙发里读书。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0158",
+   "kind": "long_phrase",
+   "text": "春天到了，花园里的桃树开满了粉色的花。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0159",
+   "kind": "long_phrase",
+   "text": "他从山坡上跑下来，衣服上沾满了泥土。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0160",
+   "kind": "long_phrase",
+   "text": "海浪一阵一阵地打在岩石上，声音很响。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0161",
+   "kind": "long_phrase",
+   "text": "我想去深圳看看，听说那里的海很漂亮。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0162",
+   "kind": "long_phrase",
+   "text": "小娜的生日在6月18日，大家都要来。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0163",
+   "kind": "long_phrase",
+   "text": "他在邮局寄了一封信，给远方的朋友。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0164",
+   "kind": "long_phrase",
+   "text": "我们在咖啡店聊了整个下午，也聊了很多旧事。",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0165",
+   "kind": "long_phrase",
+   "text": "这座城市的夜景很漂亮，尤其是江边的灯光。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0166",
+   "kind": "long_phrase",
+   "text": "请大家在9点前到会议室集合，不要迟到。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0167",
+   "kind": "long_phrase",
+   "text": "我的鼻子有点痒，可能是花粉过敏。",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0168",
+   "kind": "long_phrase",
+   "text": "饭后我们一起散步，顺便买了些水果回来。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0169",
+   "kind": "long_phrase",
+   "text": "他说话的声音很轻，我差点没听清楚。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0170",
+   "kind": "long_phrase",
+   "text": "雨后的森林里有一股泥土和树叶的味道。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0171",
+   "kind": "long_phrase",
+   "text": "这家店的蛋糕甜而不腻，我每次都想再买一块。",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0172",
+   "kind": "long_phrase",
+   "text": "你别着急，慢慢说，我会一直在这里听你讲。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0173",
+   "kind": "long_phrase",
+   "text": "老师在黑板上写下了三个问题，让我们思考。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0174",
+   "kind": "long_phrase",
+   "text": "我妹妹喜欢画画，她的房间里挂满了作品。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0175",
+   "kind": "long_phrase",
+   "text": "清晨的湖面上升起一层薄雾，非常安静。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0176",
+   "kind": "long_phrase",
+   "text": "我们约好周末去爬山，如果天气好就出发。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0177",
+   "kind": "long_phrase",
+   "text": "他握着我的手，轻声说了一句辛苦了。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0178",
+   "kind": "long_phrase",
+   "text": "她在公园里喂鸭子，孩子们在旁边笑个不停。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0179",
+   "kind": "long_phrase",
+   "text": "冰箱里还有一些牛奶，你渴了可以先喝。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0180",
+   "kind": "long_phrase",
+   "text": "请在8点半之前把表格填好并交到办公室。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0181",
+   "kind": "long_phrase",
+   "text": "这座桥建于1990年，至今还很结实。",
+   "len": 18,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0182",
+   "kind": "long_phrase",
+   "text": "我们在超市买了2斤苹果、3个西瓜。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0183",
+   "kind": "long_phrase",
+   "text": "小猫躲在床底下，怎么叫也不肯出来。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0184",
+   "kind": "long_phrase",
+   "text": "他平时很少说话，但做事非常认真负责。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0185",
+   "kind": "long_phrase",
+   "text": "下雪以后，整个城市都变得白茫茫的。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0186",
+   "kind": "long_phrase",
+   "text": "那个问题我想了很久，还是没有答案。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0187",
+   "kind": "long_phrase",
+   "text": "妹妹把积木一块一块地堆成了一座小城堡。",
+   "len": 19,
+   "split": "eval"
+  },
+  {
+   "id": "zh_lp_0188",
+   "kind": "long_phrase",
+   "text": "她从包里拿出一支红色的笔，在纸上写字。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0189",
+   "kind": "long_phrase",
+   "text": "地上的水渍还没干，小心别滑倒了！",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0190",
+   "kind": "long_phrase",
+   "text": "我们坐了两个小时的火车，才到达目的地。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0191",
+   "kind": "long_phrase",
+   "text": "奶奶做的红烧肉，是我吃过最好吃的菜。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0192",
+   "kind": "long_phrase",
+   "text": "这份报告的数据有误，请在明天中午前修改。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0193",
+   "kind": "long_phrase",
+   "text": "他在窗边读报纸，偶尔抬头看看外面的街道。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0194",
+   "kind": "long_phrase",
+   "text": "电影开始之前，请关闭手机并保持安静。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0195",
+   "kind": "long_phrase",
+   "text": "我们在路口等红灯，车子排成了一条长龙。",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0196",
+   "kind": "long_phrase",
+   "text": "他每天晚上都会练习钢琴，已经坚持了3年。",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0197",
+   "kind": "long_phrase",
+   "text": "我在图书馆找到一本很有意思的旧书。",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0198",
+   "kind": "long_phrase",
+   "text": "一个人在家的时候，我喜欢听广播做饭。",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0199",
+   "kind": "long_phrase",
+   "text": "这次旅行我们去了西安，看了很多古老的城墙。",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "zh_lp_0200",
+   "kind": "long_phrase",
+   "text": "请记得每天喝够8杯水，身体会更有精神。",
+   "len": 19,
+   "split": "train"
+  }
+ ],
+ "eval_anchor": [
+  {
+   "id": "zh_ea_01",
+   "kind": "short_phrase",
+   "text": "他的臂力很强。",
+   "len": 7,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "zh_ea_02",
+   "kind": "short_phrase",
+   "text": "这间教室很宽敞。",
+   "len": 8,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "zh_ea_03",
+   "kind": "short_phrase",
+   "text": "新年快乐！",
+   "len": 5,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "zh_ea_04",
+   "kind": "short_phrase",
+   "text": "农民在田里耕地。",
+   "len": 8,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "zh_ea_05",
+   "kind": "short_phrase",
+   "text": "老师在办公室。",
+   "len": 7,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "zh_ea_06",
+   "kind": "short_phrase",
+   "text": "祝你生日快乐！",
+   "len": 7,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "zh_ea_07",
+   "kind": "short_phrase",
+   "text": "德国车很稳。",
+   "len": 6,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "zh_ea_08",
+   "kind": "short_phrase",
+   "text": "咸鱼配米饭。",
+   "len": 6,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "zh_ea_09",
+   "kind": "short_phrase",
+   "text": "我们要巩固基础。",
+   "len": 8,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "zh_ea_10",
+   "kind": "short_phrase",
+   "text": "我终于考完试了！",
+   "len": 8,
+   "split": "eval_anchor"
+  }
+ ]
+}

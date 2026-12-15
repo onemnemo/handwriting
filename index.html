@@ -436,7 +436,8 @@ const CONFIG = {
   // 3) If neither is reachable, it falls back seamlessly to the embedded starter lists below.
   useSupabasePrompts: false,
   corpusBaseUrl: "./corpus",
-  proceduralRate: 0.12,   // Share of prompts dynamically generated as numbers/dates/times/prices (0 to disable)
+  proceduralRate: 0.12,
+  anchorRate: 0.1,        // Share of prompts taken from the shared eval anchors (each at most once per session)   // Share of prompts dynamically generated as numbers/dates/times/prices (0 to disable)
   minStrokeLengthPx: 14,  // Prevents accidental single-dot submissions
 
   languages: [
@@ -578,11 +579,12 @@ function fallbackPool(l) {
   return {
     word: [...(l.words || [])],
     short_phrase: [...(l.phrases || [])],
-    long_phrase: []
+    long_phrase: [],
+    anchor: []
   };
 }
 function parseCorpusJson(data, l) {
-  const pool = { word: [], short_phrase: [], long_phrase: [] };
+  const pool = { word: [], short_phrase: [], long_phrase: [], anchor: [] };
   if (Array.isArray(data.items)) {
     for (const it of data.items) {
       if (!it || typeof it.text !== "string" || !it.text.trim()) continue;
@@ -594,7 +596,7 @@ function parseCorpusJson(data, l) {
     if (Array.isArray(data.eval_anchor)) {
       for (const a of data.eval_anchor) {
         const t = typeof a === "string" ? a.trim() : (a && a.text ? a.text.trim() : "");
-        if (t) pool.short_phrase.push(t);
+        if (t) pool.anchor.push(t);
       }
     }
   } else {
@@ -648,6 +650,7 @@ function genProcedural(code) {
 }
 
 /* ----- Prompts ----- */
+let anchorsUsed = {};
 let decks = {}, deckLang = null, prompt = "", kind = "word", remoteBuf = [], promptSeq = 0;
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function maxPhraseChars(code) {
@@ -683,6 +686,23 @@ async function nextPrompt() {
 
   let chosenText = "", chosenKind = "word", tagLabel = "";
   const wantKind = kindMode === "mixed" ? (Math.random() < 0.5 ? "phrase" : "word") : kindMode;
+
+  // Eval anchors: the same short phrases for every writer, served now and then, once each per session
+  if (kindMode !== "word") {
+    const pool0 = await loadCorpus(lang);
+    if (seq !== promptSeq) return;
+    const used = anchorsUsed[sessionId + lang.code] || (anchorsUsed[sessionId + lang.code] = new Set());
+    const fresh = pool0.anchor.filter(t => !used.has(t) && t.length <= maxPhraseChars(lang.code));
+    if (fresh.length && Math.random() < CONFIG.anchorRate) {
+      const t = pick(fresh); used.add(t);
+      prompt = t; kind = "phrase";
+      $("#word").classList.toggle("long", true);
+      $("#word").textContent = prompt; $("#word").lang = lang.code;
+      $("#meta").textContent = `${lang.name} · sentence`;
+      strokes = []; history = []; draw(); ui();
+      return;
+    }
+  }
 
   let g = null;
   if (CONFIG.proceduralRate > 0 && Math.random() < CONFIG.proceduralRate) {

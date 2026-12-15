@@ -1,0 +1,8829 @@
+{
+ "lang": "de",
+ "version": "1.0",
+ "label": "Deutsch",
+ "items": [
+  {
+   "id": "de_w_0001",
+   "kind": "word",
+   "text": "kaufen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0002",
+   "kind": "word",
+   "text": "bezahlen",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0003",
+   "kind": "word",
+   "text": "schreiben",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0004",
+   "kind": "word",
+   "text": "warten",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0005",
+   "kind": "word",
+   "text": "kochen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0006",
+   "kind": "word",
+   "text": "backen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0007",
+   "kind": "word",
+   "text": "waschen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0008",
+   "kind": "word",
+   "text": "putzen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0009",
+   "kind": "word",
+   "text": "abholen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0010",
+   "kind": "word",
+   "text": "verschieben",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0011",
+   "kind": "word",
+   "text": "bestätigen",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0012",
+   "kind": "word",
+   "text": "reservieren",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0013",
+   "kind": "word",
+   "text": "vergessen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0014",
+   "kind": "word",
+   "text": "speichern",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0015",
+   "kind": "word",
+   "text": "löschen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0016",
+   "kind": "word",
+   "text": "öffnen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0017",
+   "kind": "word",
+   "text": "schließen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0018",
+   "kind": "word",
+   "text": "drucken",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0019",
+   "kind": "word",
+   "text": "schlafen",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0020",
+   "kind": "word",
+   "text": "joggen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0021",
+   "kind": "word",
+   "text": "schwimmen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0022",
+   "kind": "word",
+   "text": "wandern",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0023",
+   "kind": "word",
+   "text": "zeichnen",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0024",
+   "kind": "word",
+   "text": "spielen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0025",
+   "kind": "word",
+   "text": "gewinnen",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0026",
+   "kind": "word",
+   "text": "verlieren",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0027",
+   "kind": "word",
+   "text": "prüfen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0028",
+   "kind": "word",
+   "text": "korrigieren",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0029",
+   "kind": "word",
+   "text": "unterschreiben",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0030",
+   "kind": "word",
+   "text": "überweisen",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0031",
+   "kind": "word",
+   "text": "einzahlen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0032",
+   "kind": "word",
+   "text": "umziehen",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0033",
+   "kind": "word",
+   "text": "aufräumen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0034",
+   "kind": "word",
+   "text": "einkaufen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0035",
+   "kind": "word",
+   "text": "abmelden",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0036",
+   "kind": "word",
+   "text": "ausdrucken",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0037",
+   "kind": "word",
+   "text": "herunterladen",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0038",
+   "kind": "word",
+   "text": "hochladen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0039",
+   "kind": "word",
+   "text": "kopieren",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0040",
+   "kind": "word",
+   "text": "einfügen",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0041",
+   "kind": "word",
+   "text": "rückgängig",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0042",
+   "kind": "word",
+   "text": "wiederholen",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0043",
+   "kind": "word",
+   "text": "vorbereiten",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0044",
+   "kind": "word",
+   "text": "zurückgeben",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0045",
+   "kind": "word",
+   "text": "wechseln",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0046",
+   "kind": "word",
+   "text": "verpasst",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0047",
+   "kind": "word",
+   "text": "groß",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0048",
+   "kind": "word",
+   "text": "warm",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0049",
+   "kind": "word",
+   "text": "heiß",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0050",
+   "kind": "word",
+   "text": "trocken",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0051",
+   "kind": "word",
+   "text": "dunkel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0052",
+   "kind": "word",
+   "text": "günstig",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0053",
+   "kind": "word",
+   "text": "müde",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0054",
+   "kind": "word",
+   "text": "durstig",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0055",
+   "kind": "word",
+   "text": "glücklich",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0056",
+   "kind": "word",
+   "text": "wichtig",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0057",
+   "kind": "word",
+   "text": "geschlossen",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0058",
+   "kind": "word",
+   "text": "besetzt",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0059",
+   "kind": "word",
+   "text": "voll",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0060",
+   "kind": "word",
+   "text": "kurz",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0061",
+   "kind": "word",
+   "text": "schwer",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0062",
+   "kind": "word",
+   "text": "schmutzig",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0063",
+   "kind": "word",
+   "text": "freundlich",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0064",
+   "kind": "word",
+   "text": "pünktlich",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0065",
+   "kind": "word",
+   "text": "bequem",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0066",
+   "kind": "word",
+   "text": "stylisch",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0067",
+   "kind": "word",
+   "text": "typisch",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0068",
+   "kind": "word",
+   "text": "symbolisch",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0069",
+   "kind": "word",
+   "text": "sympathisch",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0070",
+   "kind": "word",
+   "text": "exakt",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0071",
+   "kind": "word",
+   "text": "extra",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0072",
+   "kind": "word",
+   "text": "quasi",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0073",
+   "kind": "word",
+   "text": "quer",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0074",
+   "kind": "word",
+   "text": "maximal",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0075",
+   "kind": "word",
+   "text": "zusätzlich",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0076",
+   "kind": "word",
+   "text": "weiß",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0077",
+   "kind": "word",
+   "text": "süß",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0078",
+   "kind": "word",
+   "text": "draußen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0079",
+   "kind": "word",
+   "text": "später",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0080",
+   "kind": "word",
+   "text": "jetzt",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0081",
+   "kind": "word",
+   "text": "wieder",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0082",
+   "kind": "word",
+   "text": "vielleicht",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0083",
+   "kind": "word",
+   "text": "weil",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0084",
+   "kind": "word",
+   "text": "vor",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0085",
+   "kind": "word",
+   "text": "zwischen",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0086",
+   "kind": "word",
+   "text": "über",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0087",
+   "kind": "word",
+   "text": "Haus",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0088",
+   "kind": "word",
+   "text": "Schule",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0089",
+   "kind": "word",
+   "text": "Arbeit",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0090",
+   "kind": "word",
+   "text": "Bahnhof",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0091",
+   "kind": "word",
+   "text": "Brot",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0092",
+   "kind": "word",
+   "text": "Milch",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0093",
+   "kind": "word",
+   "text": "Käse",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0094",
+   "kind": "word",
+   "text": "Kaffee",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0095",
+   "kind": "word",
+   "text": "Tee",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0096",
+   "kind": "word",
+   "text": "Wasser",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0097",
+   "kind": "word",
+   "text": "Apfel",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0098",
+   "kind": "word",
+   "text": "Birne",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0099",
+   "kind": "word",
+   "text": "Tomate",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0100",
+   "kind": "word",
+   "text": "Kartoffel",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0101",
+   "kind": "word",
+   "text": "Zwiebel",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0102",
+   "kind": "word",
+   "text": "Gurke",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0103",
+   "kind": "word",
+   "text": "Suppe",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0104",
+   "kind": "word",
+   "text": "Nudeln",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0105",
+   "kind": "word",
+   "text": "Reis",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0106",
+   "kind": "word",
+   "text": "Fleisch",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0107",
+   "kind": "word",
+   "text": "Fisch",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0108",
+   "kind": "word",
+   "text": "Butter",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0109",
+   "kind": "word",
+   "text": "Zucker",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0110",
+   "kind": "word",
+   "text": "Salz",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0111",
+   "kind": "word",
+   "text": "Pfeffer",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0112",
+   "kind": "word",
+   "text": "Essig",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0113",
+   "kind": "word",
+   "text": "Joghurt",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0114",
+   "kind": "word",
+   "text": "Quark",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0115",
+   "kind": "word",
+   "text": "Eier",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0116",
+   "kind": "word",
+   "text": "Mehl",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0117",
+   "kind": "word",
+   "text": "Hafer",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0118",
+   "kind": "word",
+   "text": "Müsli",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0119",
+   "kind": "word",
+   "text": "Honig",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0120",
+   "kind": "word",
+   "text": "Marmelade",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0121",
+   "kind": "word",
+   "text": "Wurst",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0122",
+   "kind": "word",
+   "text": "Schinken",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0123",
+   "kind": "word",
+   "text": "Brötchen",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0124",
+   "kind": "word",
+   "text": "Kuchen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0125",
+   "kind": "word",
+   "text": "Eis",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0126",
+   "kind": "word",
+   "text": "Schokolade",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0127",
+   "kind": "word",
+   "text": "Gemüse",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0128",
+   "kind": "word",
+   "text": "Obst",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0129",
+   "kind": "word",
+   "text": "Erdbeere",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0130",
+   "kind": "word",
+   "text": "Kirsche",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0131",
+   "kind": "word",
+   "text": "Zitrone",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0132",
+   "kind": "word",
+   "text": "Trauben",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0133",
+   "kind": "word",
+   "text": "Pilze",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0134",
+   "kind": "word",
+   "text": "Lauch",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0135",
+   "kind": "word",
+   "text": "Fenster",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0136",
+   "kind": "word",
+   "text": "Tür",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0137",
+   "kind": "word",
+   "text": "Treppe",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0138",
+   "kind": "word",
+   "text": "Keller",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0139",
+   "kind": "word",
+   "text": "Küche",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0140",
+   "kind": "word",
+   "text": "Bad",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0141",
+   "kind": "word",
+   "text": "Zimmer",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0142",
+   "kind": "word",
+   "text": "Sofa",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0143",
+   "kind": "word",
+   "text": "Lampe",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0144",
+   "kind": "word",
+   "text": "Teppich",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0145",
+   "kind": "word",
+   "text": "Kissen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0146",
+   "kind": "word",
+   "text": "Decke",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0147",
+   "kind": "word",
+   "text": "Schlüssel",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0148",
+   "kind": "word",
+   "text": "Rucksack",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0149",
+   "kind": "word",
+   "text": "Jacke",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0150",
+   "kind": "word",
+   "text": "Mütze",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0151",
+   "kind": "word",
+   "text": "Schal",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0152",
+   "kind": "word",
+   "text": "Handschuhe",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0153",
+   "kind": "word",
+   "text": "Stiefel",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0154",
+   "kind": "word",
+   "text": "Socken",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0155",
+   "kind": "word",
+   "text": "Hemd",
+   "len": 4,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0156",
+   "kind": "word",
+   "text": "Hose",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0157",
+   "kind": "word",
+   "text": "Kleid",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0158",
+   "kind": "word",
+   "text": "Gürtel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0159",
+   "kind": "word",
+   "text": "Tasche",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0160",
+   "kind": "word",
+   "text": "Fahrplan",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0161",
+   "kind": "word",
+   "text": "Gleis",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0162",
+   "kind": "word",
+   "text": "Haltestelle",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0163",
+   "kind": "word",
+   "text": "Fahrrad",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0164",
+   "kind": "word",
+   "text": "Parkplatz",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0165",
+   "kind": "word",
+   "text": "Tankstelle",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0166",
+   "kind": "word",
+   "text": "Werkstatt",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0167",
+   "kind": "word",
+   "text": "Briefkasten",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0168",
+   "kind": "word",
+   "text": "Bibliothek",
+   "len": 10,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0169",
+   "kind": "word",
+   "text": "Spielplatz",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0170",
+   "kind": "word",
+   "text": "Garten",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0171",
+   "kind": "word",
+   "text": "Wiese",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0172",
+   "kind": "word",
+   "text": "Wald",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0173",
+   "kind": "word",
+   "text": "Berg",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0174",
+   "kind": "word",
+   "text": "Strand",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0175",
+   "kind": "word",
+   "text": "Regen",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0176",
+   "kind": "word",
+   "text": "Wolke",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0177",
+   "kind": "word",
+   "text": "Wind",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0178",
+   "kind": "word",
+   "text": "Schnee",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0179",
+   "kind": "word",
+   "text": "Nebel",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0180",
+   "kind": "word",
+   "text": "Gewitter",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0181",
+   "kind": "word",
+   "text": "Frost",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0182",
+   "kind": "word",
+   "text": "Sturm",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0183",
+   "kind": "word",
+   "text": "Hitze",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0184",
+   "kind": "word",
+   "text": "Kälte",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0185",
+   "kind": "word",
+   "text": "Übung",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0186",
+   "kind": "word",
+   "text": "Ärger",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0187",
+   "kind": "word",
+   "text": "Öl",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0188",
+   "kind": "word",
+   "text": "Zug",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0189",
+   "kind": "word",
+   "text": "Bus",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0190",
+   "kind": "word",
+   "text": "Flug",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0191",
+   "kind": "word",
+   "text": "Koffer",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0192",
+   "kind": "word",
+   "text": "Hotel",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0193",
+   "kind": "word",
+   "text": "Frühstück",
+   "len": 9,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0194",
+   "kind": "word",
+   "text": "Mittag",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0195",
+   "kind": "word",
+   "text": "Nachtisch",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0196",
+   "kind": "word",
+   "text": "Hausaufgabe",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0197",
+   "kind": "word",
+   "text": "Zeugnis",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0198",
+   "kind": "word",
+   "text": "Lehrer",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0199",
+   "kind": "word",
+   "text": "Rezept",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0200",
+   "kind": "word",
+   "text": "Apotheke",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0201",
+   "kind": "word",
+   "text": "Pflaster",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0202",
+   "kind": "word",
+   "text": "Fieber",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0203",
+   "kind": "word",
+   "text": "Husten",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0204",
+   "kind": "word",
+   "text": "Termin",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0205",
+   "kind": "word",
+   "text": "Wartezimmer",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0206",
+   "kind": "word",
+   "text": "Versicherung",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0207",
+   "kind": "word",
+   "text": "Bargeld",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0208",
+   "kind": "word",
+   "text": "Quittung",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0209",
+   "kind": "word",
+   "text": "Rechnung",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0210",
+   "kind": "word",
+   "text": "Rabatt",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0211",
+   "kind": "word",
+   "text": "Kasse",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0212",
+   "kind": "word",
+   "text": "Einkauf",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0213",
+   "kind": "word",
+   "text": "Liste",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0214",
+   "kind": "word",
+   "text": "Notiz",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0215",
+   "kind": "word",
+   "text": "Erinnerung",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0216",
+   "kind": "word",
+   "text": "Nachricht",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0217",
+   "kind": "word",
+   "text": "Paket",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0218",
+   "kind": "word",
+   "text": "Passwort",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0219",
+   "kind": "word",
+   "text": "Ordner",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0220",
+   "kind": "word",
+   "text": "Bildschirm",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0221",
+   "kind": "word",
+   "text": "Tastatur",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0222",
+   "kind": "word",
+   "text": "Drucker",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0223",
+   "kind": "word",
+   "text": "Akku",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0224",
+   "kind": "word",
+   "text": "Kopfhörer",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0225",
+   "kind": "word",
+   "text": "Internet",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0226",
+   "kind": "word",
+   "text": "Suche",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0227",
+   "kind": "word",
+   "text": "Ladekabel",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0228",
+   "kind": "word",
+   "text": "Laptop",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0229",
+   "kind": "word",
+   "text": "Handy",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0230",
+   "kind": "word",
+   "text": "Ticket",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0231",
+   "kind": "word",
+   "text": "Museum",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0232",
+   "kind": "word",
+   "text": "Kino",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0233",
+   "kind": "word",
+   "text": "Theater",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0234",
+   "kind": "word",
+   "text": "Konzert",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0235",
+   "kind": "word",
+   "text": "Preis",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0236",
+   "kind": "word",
+   "text": "Sendung",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0237",
+   "kind": "word",
+   "text": "Brief",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0238",
+   "kind": "word",
+   "text": "Anruf",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0239",
+   "kind": "word",
+   "text": "Dorf",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0240",
+   "kind": "word",
+   "text": "Markt",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0241",
+   "kind": "word",
+   "text": "Bäckerei",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0242",
+   "kind": "word",
+   "text": "Metzgerei",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0243",
+   "kind": "word",
+   "text": "Supermarkt",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0244",
+   "kind": "word",
+   "text": "Drogerie",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0245",
+   "kind": "word",
+   "text": "Kiosk",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0246",
+   "kind": "word",
+   "text": "Pizzeria",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0247",
+   "kind": "word",
+   "text": "Imbiss",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0248",
+   "kind": "word",
+   "text": "Eingang",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0249",
+   "kind": "word",
+   "text": "Ausgang",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0250",
+   "kind": "word",
+   "text": "Aufzug",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0251",
+   "kind": "word",
+   "text": "Toilette",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0252",
+   "kind": "word",
+   "text": "Fundbüro",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0253",
+   "kind": "word",
+   "text": "Rathaus",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0254",
+   "kind": "word",
+   "text": "Kirche",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0255",
+   "kind": "word",
+   "text": "Schwimmbad",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0256",
+   "kind": "word",
+   "text": "Sporthalle",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0257",
+   "kind": "word",
+   "text": "Kindergarten",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0258",
+   "kind": "word",
+   "text": "Universität",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0259",
+   "kind": "word",
+   "text": "Hörsaal",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0260",
+   "kind": "word",
+   "text": "Mensa",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0261",
+   "kind": "word",
+   "text": "Prüfung",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0262",
+   "kind": "word",
+   "text": "Hausmeister",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0263",
+   "kind": "word",
+   "text": "Klassenzimmer",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0264",
+   "kind": "word",
+   "text": "Öffnungszeiten",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0265",
+   "kind": "word",
+   "text": "Übersicht",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0266",
+   "kind": "word",
+   "text": "Überweisung",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0267",
+   "kind": "word",
+   "text": "Übergang",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0268",
+   "kind": "word",
+   "text": "Übernachtung",
+   "len": 12,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0269",
+   "kind": "word",
+   "text": "Ökostrom",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0270",
+   "kind": "word",
+   "text": "Ärztin",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0271",
+   "kind": "word",
+   "text": "Ärmel",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0272",
+   "kind": "word",
+   "text": "Äpfel",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0273",
+   "kind": "word",
+   "text": "Ölwechsel",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0274",
+   "kind": "word",
+   "text": "Ähnlich",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0275",
+   "kind": "word",
+   "text": "Sprache",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0276",
+   "kind": "word",
+   "text": "Wort",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0277",
+   "kind": "word",
+   "text": "Satz",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0278",
+   "kind": "word",
+   "text": "Frage",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0279",
+   "kind": "word",
+   "text": "Antwort",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0280",
+   "kind": "word",
+   "text": "Adresse",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0281",
+   "kind": "word",
+   "text": "Straße",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0282",
+   "kind": "word",
+   "text": "Hausnummer",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0283",
+   "kind": "word",
+   "text": "Stockwerk",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0284",
+   "kind": "word",
+   "text": "Empfang",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0285",
+   "kind": "word",
+   "text": "Gutschein",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0286",
+   "kind": "word",
+   "text": "Girokonto",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0287",
+   "kind": "word",
+   "text": "Bankkarte",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0288",
+   "kind": "word",
+   "text": "Geburtstag",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0289",
+   "kind": "word",
+   "text": "Feiertag",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0290",
+   "kind": "word",
+   "text": "Ferien",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0291",
+   "kind": "word",
+   "text": "Urlaub",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0292",
+   "kind": "word",
+   "text": "Geschenk",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0293",
+   "kind": "word",
+   "text": "Vorhang",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0294",
+   "kind": "word",
+   "text": "Spiegel",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0295",
+   "kind": "word",
+   "text": "Regal",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0296",
+   "kind": "word",
+   "text": "Schrank",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0297",
+   "kind": "word",
+   "text": "Waschbecken",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0298",
+   "kind": "word",
+   "text": "Dusche",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0299",
+   "kind": "word",
+   "text": "Shampoo",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0300",
+   "kind": "word",
+   "text": "Zahnbürste",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0301",
+   "kind": "word",
+   "text": "Arztpraxis",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0302",
+   "kind": "word",
+   "text": "Sprechstunde",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0303",
+   "kind": "word",
+   "text": "Untersuchung",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0304",
+   "kind": "word",
+   "text": "Blutdruck",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0305",
+   "kind": "word",
+   "text": "Gesundheit",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0306",
+   "kind": "word",
+   "text": "Vitamin",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0307",
+   "kind": "word",
+   "text": "Training",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0308",
+   "kind": "word",
+   "text": "Fußball",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0309",
+   "kind": "word",
+   "text": "Handball",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0310",
+   "kind": "word",
+   "text": "Tor",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0311",
+   "kind": "word",
+   "text": "Mannschaft",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0312",
+   "kind": "word",
+   "text": "Ergebnis",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0313",
+   "kind": "word",
+   "text": "Großeltern",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0314",
+   "kind": "word",
+   "text": "Schlafzimmer",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0315",
+   "kind": "word",
+   "text": "Gymnastik",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0316",
+   "kind": "word",
+   "text": "Yoga",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0317",
+   "kind": "word",
+   "text": "Montag",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0318",
+   "kind": "word",
+   "text": "Dienstag",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0319",
+   "kind": "word",
+   "text": "Mittwoch",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0320",
+   "kind": "word",
+   "text": "Donnerstag",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0321",
+   "kind": "word",
+   "text": "Freitag",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0322",
+   "kind": "word",
+   "text": "Samstag",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0323",
+   "kind": "word",
+   "text": "Sonntag",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0324",
+   "kind": "word",
+   "text": "Januar",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0325",
+   "kind": "word",
+   "text": "Februar",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0326",
+   "kind": "word",
+   "text": "März",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0327",
+   "kind": "word",
+   "text": "April",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0328",
+   "kind": "word",
+   "text": "Mai",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0329",
+   "kind": "word",
+   "text": "Juni",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0330",
+   "kind": "word",
+   "text": "Juli",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0331",
+   "kind": "word",
+   "text": "August",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0332",
+   "kind": "word",
+   "text": "September",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0333",
+   "kind": "word",
+   "text": "Oktober",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0334",
+   "kind": "word",
+   "text": "November",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0335",
+   "kind": "word",
+   "text": "Dezember",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0336",
+   "kind": "word",
+   "text": "Berlin",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0337",
+   "kind": "word",
+   "text": "Hamburg",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0338",
+   "kind": "word",
+   "text": "München",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0339",
+   "kind": "word",
+   "text": "Köln",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0340",
+   "kind": "word",
+   "text": "Frankfurt",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0341",
+   "kind": "word",
+   "text": "Dresden",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0342",
+   "kind": "word",
+   "text": "Leipzig",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0343",
+   "kind": "word",
+   "text": "Bremen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0344",
+   "kind": "word",
+   "text": "Hannover",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0345",
+   "kind": "word",
+   "text": "Nürnberg",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0346",
+   "kind": "word",
+   "text": "Stuttgart",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0347",
+   "kind": "word",
+   "text": "Düsseldorf",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0348",
+   "kind": "word",
+   "text": "Dortmund",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0349",
+   "kind": "word",
+   "text": "Tübingen",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0350",
+   "kind": "word",
+   "text": "Bonn",
+   "len": 4,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0351",
+   "kind": "word",
+   "text": "Wien",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0352",
+   "kind": "word",
+   "text": "Graz",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0353",
+   "kind": "word",
+   "text": "Salzburg",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0354",
+   "kind": "word",
+   "text": "Innsbruck",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0355",
+   "kind": "word",
+   "text": "Zürich",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0356",
+   "kind": "word",
+   "text": "Basel",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0357",
+   "kind": "word",
+   "text": "Luzern",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0358",
+   "kind": "word",
+   "text": "Rostock",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0359",
+   "kind": "word",
+   "text": "Lübeck",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0360",
+   "kind": "word",
+   "text": "Potsdam",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0361",
+   "kind": "word",
+   "text": "Jena",
+   "len": 4,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0362",
+   "kind": "word",
+   "text": "Erfurt",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0363",
+   "kind": "word",
+   "text": "Magdeburg",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0364",
+   "kind": "word",
+   "text": "Kiel",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0365",
+   "kind": "word",
+   "text": "Mainz",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0366",
+   "kind": "word",
+   "text": "Saarbrücken",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0367",
+   "kind": "word",
+   "text": "Würzburg",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0368",
+   "kind": "word",
+   "text": "Ulm",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0369",
+   "kind": "word",
+   "text": "Aachen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0370",
+   "kind": "word",
+   "text": "Freiburg",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0371",
+   "kind": "word",
+   "text": "Heidelberg",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0372",
+   "kind": "word",
+   "text": "Passau",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0373",
+   "kind": "word",
+   "text": "Görlitz",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0374",
+   "kind": "word",
+   "text": "Oldenburg",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0375",
+   "kind": "word",
+   "text": "Osnabrück",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0376",
+   "kind": "word",
+   "text": "Wolfsburg",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0377",
+   "kind": "word",
+   "text": "Regensburg",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0378",
+   "kind": "word",
+   "text": "Bayreuth",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0379",
+   "kind": "word",
+   "text": "Lüneburg",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0380",
+   "kind": "word",
+   "text": "Flensburg",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0381",
+   "kind": "word",
+   "text": "Greifswald",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0382",
+   "kind": "word",
+   "text": "Schwerin",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0383",
+   "kind": "word",
+   "text": "Chemnitz",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0384",
+   "kind": "word",
+   "text": "Weimar",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0385",
+   "kind": "word",
+   "text": "Cottbus",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0386",
+   "kind": "word",
+   "text": "Husum",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0387",
+   "kind": "word",
+   "text": "Sylt",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0388",
+   "kind": "word",
+   "text": "Rügen",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0389",
+   "kind": "word",
+   "text": "Usedom",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0390",
+   "kind": "word",
+   "text": "Donau",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0391",
+   "kind": "word",
+   "text": "Rhein",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0392",
+   "kind": "word",
+   "text": "Elbe",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0393",
+   "kind": "word",
+   "text": "Mosel",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0394",
+   "kind": "word",
+   "text": "Ruhr",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0395",
+   "kind": "word",
+   "text": "Spree",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0396",
+   "kind": "word",
+   "text": "Neckar",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0397",
+   "kind": "word",
+   "text": "Alpen",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0398",
+   "kind": "word",
+   "text": "Zugspitze",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0399",
+   "kind": "word",
+   "text": "Schwarzwald",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0400",
+   "kind": "word",
+   "text": "Harz",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0401",
+   "kind": "word",
+   "text": "Eifel",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0402",
+   "kind": "word",
+   "text": "Bodensee",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0403",
+   "kind": "word",
+   "text": "Sachsen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0404",
+   "kind": "word",
+   "text": "Bayern",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0405",
+   "kind": "word",
+   "text": "Hessen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0406",
+   "kind": "word",
+   "text": "Thüringen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0407",
+   "kind": "word",
+   "text": "Brandenburg",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0408",
+   "kind": "word",
+   "text": "Niedersachsen",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0409",
+   "kind": "word",
+   "text": "Kärnten",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0410",
+   "kind": "word",
+   "text": "Tirol",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0411",
+   "kind": "word",
+   "text": "Xanten",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0412",
+   "kind": "word",
+   "text": "Quedlinburg",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0413",
+   "kind": "word",
+   "text": "Ybbs",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0414",
+   "kind": "word",
+   "text": "Zwickau",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0415",
+   "kind": "word",
+   "text": "Gütersloh",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0416",
+   "kind": "word",
+   "text": "Ingolstadt",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0417",
+   "kind": "word",
+   "text": "Coburg",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0418",
+   "kind": "word",
+   "text": "Hildesheim",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0419",
+   "kind": "word",
+   "text": "Paderborn",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0420",
+   "kind": "word",
+   "text": "Kassel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0421",
+   "kind": "word",
+   "text": "Göttingen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0422",
+   "kind": "word",
+   "text": "Marburg",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0423",
+   "kind": "word",
+   "text": "Gießen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0424",
+   "kind": "word",
+   "text": "Trier",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0425",
+   "kind": "word",
+   "text": "Koblenz",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0426",
+   "kind": "word",
+   "text": "Speyer",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0427",
+   "kind": "word",
+   "text": "Worms",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0428",
+   "kind": "word",
+   "text": "Fulda",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0429",
+   "kind": "word",
+   "text": "Dessau",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0430",
+   "kind": "word",
+   "text": "Halle",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0431",
+   "kind": "word",
+   "text": "Stralsund",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0432",
+   "kind": "word",
+   "text": "Emden",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0433",
+   "kind": "word",
+   "text": "Bielefeld",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0434",
+   "kind": "word",
+   "text": "Münster",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0435",
+   "kind": "word",
+   "text": "Anna",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0436",
+   "kind": "word",
+   "text": "Lukas",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0437",
+   "kind": "word",
+   "text": "Mia",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0438",
+   "kind": "word",
+   "text": "Paul",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0439",
+   "kind": "word",
+   "text": "Jonas",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0440",
+   "kind": "word",
+   "text": "Lea",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0441",
+   "kind": "word",
+   "text": "Emma",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0442",
+   "kind": "word",
+   "text": "Felix",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0443",
+   "kind": "word",
+   "text": "Sophie",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0444",
+   "kind": "word",
+   "text": "Max",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0445",
+   "kind": "word",
+   "text": "Julia",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0446",
+   "kind": "word",
+   "text": "Tim",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0447",
+   "kind": "word",
+   "text": "Laura",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0448",
+   "kind": "word",
+   "text": "Hanna",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0449",
+   "kind": "word",
+   "text": "Jan",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0450",
+   "kind": "word",
+   "text": "Clara",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0451",
+   "kind": "word",
+   "text": "Leon",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0452",
+   "kind": "word",
+   "text": "Nina",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0453",
+   "kind": "word",
+   "text": "Tobias",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0454",
+   "kind": "word",
+   "text": "Katharina",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0455",
+   "kind": "word",
+   "text": "Jana",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0456",
+   "kind": "word",
+   "text": "Zoe",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0457",
+   "kind": "word",
+   "text": "Jakob",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0458",
+   "kind": "word",
+   "text": "Ulrike",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0459",
+   "kind": "word",
+   "text": "Ömer",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0460",
+   "kind": "word",
+   "text": "Özlem",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0461",
+   "kind": "word",
+   "text": "Yannik",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0462",
+   "kind": "word",
+   "text": "Quentin",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0463",
+   "kind": "word",
+   "text": "Xaver",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0464",
+   "kind": "word",
+   "text": "Jürgen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0465",
+   "kind": "word",
+   "text": "Günther",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0466",
+   "kind": "word",
+   "text": "Bärbel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0467",
+   "kind": "word",
+   "text": "Ilse",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0468",
+   "kind": "word",
+   "text": "Kurt",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0469",
+   "kind": "word",
+   "text": "Ruth",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0470",
+   "kind": "word",
+   "text": "PDF",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0471",
+   "kind": "word",
+   "text": "URL",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0472",
+   "kind": "word",
+   "text": "TODO",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0473",
+   "kind": "word",
+   "text": "USB",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0474",
+   "kind": "word",
+   "text": "WLAN",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0475",
+   "kind": "word",
+   "text": "GPS",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0476",
+   "kind": "word",
+   "text": "PIN",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0477",
+   "kind": "word",
+   "text": "IBAN",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0478",
+   "kind": "word",
+   "text": "ICE",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0479",
+   "kind": "word",
+   "text": "BVG",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0480",
+   "kind": "word",
+   "text": "ÖPNV",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0481",
+   "kind": "word",
+   "text": "MwSt",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0482",
+   "kind": "word",
+   "text": "z.B.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0483",
+   "kind": "word",
+   "text": "usw.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0484",
+   "kind": "word",
+   "text": "bzw.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0485",
+   "kind": "word",
+   "text": "Kfz",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0486",
+   "kind": "word",
+   "text": "TÜV",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0487",
+   "kind": "word",
+   "text": "GmbH",
+   "len": 4,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0488",
+   "kind": "word",
+   "text": "e.V.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0489",
+   "kind": "word",
+   "text": "Nr.",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0490",
+   "kind": "word",
+   "text": "Str.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0491",
+   "kind": "word",
+   "text": "Dr.",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0492",
+   "kind": "word",
+   "text": "Tel.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0493",
+   "kind": "word",
+   "text": "Std.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0494",
+   "kind": "word",
+   "text": "km/h",
+   "len": 4,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0495",
+   "kind": "word",
+   "text": "R&D",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0496",
+   "kind": "word",
+   "text": "FAQ",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0497",
+   "kind": "word",
+   "text": "QR",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0498",
+   "kind": "word",
+   "text": "XL",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0499",
+   "kind": "word",
+   "text": "XXL",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0500",
+   "kind": "word",
+   "text": "PLZ",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0501",
+   "kind": "word",
+   "text": "DHL",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0502",
+   "kind": "word",
+   "text": "ABS",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0503",
+   "kind": "word",
+   "text": "AGB",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0504",
+   "kind": "word",
+   "text": "SIM",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0505",
+   "kind": "word",
+   "text": "LKW",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0506",
+   "kind": "word",
+   "text": "EU",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0507",
+   "kind": "word",
+   "text": "USA",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0508",
+   "kind": "word",
+   "text": "ZDF",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0509",
+   "kind": "word",
+   "text": "ADAC",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0510",
+   "kind": "word",
+   "text": "DIN",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0511",
+   "kind": "word",
+   "text": "BAföG",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0512",
+   "kind": "word",
+   "text": "AOK",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0513",
+   "kind": "word",
+   "text": "Q&A",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0514",
+   "kind": "word",
+   "text": "Bus-Haltestelle",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0515",
+   "kind": "word",
+   "text": "Fahrrad-Helm",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0516",
+   "kind": "word",
+   "text": "S-Bahn",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0517",
+   "kind": "word",
+   "text": "U-Bahn",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0518",
+   "kind": "word",
+   "text": "Kopf-Schmerz",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0519",
+   "kind": "word",
+   "text": "Hals-Schmerzen",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0520",
+   "kind": "word",
+   "text": "Grill-Party",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0521",
+   "kind": "word",
+   "text": "Wetter-Bericht",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0522",
+   "kind": "word",
+   "text": "Sonnen-Creme",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0523",
+   "kind": "word",
+   "text": "Zahn-Arzt",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0524",
+   "kind": "word",
+   "text": "Ski-Hütte",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0525",
+   "kind": "word",
+   "text": "Apfel-Kuchen",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0526",
+   "kind": "word",
+   "text": "Halb-Zeit",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0527",
+   "kind": "word",
+   "text": "Kurz-Urlaub",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0528",
+   "kind": "word",
+   "text": "E-Mail",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0529",
+   "kind": "word",
+   "text": "Wohn-Zimmer",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0530",
+   "kind": "word",
+   "text": "Post-Karte",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0531",
+   "kind": "word",
+   "text": "Hand-Tuch",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0532",
+   "kind": "word",
+   "text": "Ab-Fahrt",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0533",
+   "kind": "word",
+   "text": "Frei-Zeit",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0534",
+   "kind": "word",
+   "text": "Nacht-Schicht",
+   "len": 13,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0535",
+   "kind": "word",
+   "text": "Müll-Tonne",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0536",
+   "kind": "word",
+   "text": "Wasser-Flasche",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0537",
+   "kind": "word",
+   "text": "Tages-Plan",
+   "len": 10,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0538",
+   "kind": "word",
+   "text": "Ski-Lift",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0539",
+   "kind": "word",
+   "text": "Kinder-Wagen",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0540",
+   "kind": "word",
+   "text": "Tee-Beutel",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0541",
+   "kind": "word",
+   "text": "Hand-Creme",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0542",
+   "kind": "word",
+   "text": "Ost-Bahnhof",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0543",
+   "kind": "word",
+   "text": "Nord-Seite",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0544",
+   "kind": "word",
+   "text": "Bio-Laden",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0545",
+   "kind": "word",
+   "text": "Süd-Ausgang",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0546",
+   "kind": "word",
+   "text": "gibt's",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0547",
+   "kind": "word",
+   "text": "geht's",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0548",
+   "kind": "word",
+   "text": "hab's",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0549",
+   "kind": "word",
+   "text": "wär's",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0550",
+   "kind": "word",
+   "text": "mach's",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0551",
+   "kind": "word",
+   "text": "ist's",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0552",
+   "kind": "word",
+   "text": "lass's",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0553",
+   "kind": "word",
+   "text": "find's",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0554",
+   "kind": "word",
+   "text": "07:45",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0555",
+   "kind": "word",
+   "text": "09:00",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0556",
+   "kind": "word",
+   "text": "17:30",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0557",
+   "kind": "word",
+   "text": "12:15",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0558",
+   "kind": "word",
+   "text": "06:30",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0559",
+   "kind": "word",
+   "text": "19:00",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0560",
+   "kind": "word",
+   "text": "23:59",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0561",
+   "kind": "word",
+   "text": "10:00",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0562",
+   "kind": "word",
+   "text": "50%",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0563",
+   "kind": "word",
+   "text": "20%",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0564",
+   "kind": "word",
+   "text": "12%",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0565",
+   "kind": "word",
+   "text": "3,5",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "de_w_0566",
+   "kind": "word",
+   "text": "1,99",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0567",
+   "kind": "word",
+   "text": "9,99€",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0568",
+   "kind": "word",
+   "text": "4,50€",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0569",
+   "kind": "word",
+   "text": "19,99€",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0570",
+   "kind": "word",
+   "text": "2,50€",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0571",
+   "kind": "word",
+   "text": "100",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0572",
+   "kind": "word",
+   "text": "250",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0573",
+   "kind": "word",
+   "text": "1000",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0574",
+   "kind": "word",
+   "text": "42",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0575",
+   "kind": "word",
+   "text": "7",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0576",
+   "kind": "word",
+   "text": "1.",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0577",
+   "kind": "word",
+   "text": "2.",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0578",
+   "kind": "word",
+   "text": "0",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0579",
+   "kind": "word",
+   "text": "99",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0580",
+   "kind": "word",
+   "text": "365",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0581",
+   "kind": "word",
+   "text": "14",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0582",
+   "kind": "word",
+   "text": "8",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0583",
+   "kind": "word",
+   "text": "1/2",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0584",
+   "kind": "word",
+   "text": "3/4",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0585",
+   "kind": "word",
+   "text": "24/7",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0586",
+   "kind": "word",
+   "text": "A/B",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0587",
+   "kind": "word",
+   "text": "(siehe)",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0588",
+   "kind": "word",
+   "text": "(Seite)",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0589",
+   "kind": "word",
+   "text": "(1)",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0590",
+   "kind": "word",
+   "text": "(a)",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0591",
+   "kind": "word",
+   "text": "+49",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0592",
+   "kind": "word",
+   "text": "1+1=2",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0593",
+   "kind": "word",
+   "text": "#1",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0594",
+   "kind": "word",
+   "text": "Pflichtfeld*",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0595",
+   "kind": "word",
+   "text": "info@example.de",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0596",
+   "kind": "word",
+   "text": "09:00-17:00",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0597",
+   "kind": "word",
+   "text": "8:15",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0598",
+   "kind": "word",
+   "text": "16:45",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0599",
+   "kind": "word",
+   "text": "5€",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "de_w_0600",
+   "kind": "word",
+   "text": "30€",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0001",
+   "kind": "short_phrase",
+   "text": "Schlüssel liegt im Flur",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0002",
+   "kind": "short_phrase",
+   "text": "Milch nicht vergessen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0003",
+   "kind": "short_phrase",
+   "text": "Fenster bitte schließen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0004",
+   "kind": "short_phrase",
+   "text": "Pflanzen gießen, bitte",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0005",
+   "kind": "short_phrase",
+   "text": "Heizung auf 21 Grad",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0006",
+   "kind": "short_phrase",
+   "text": "Bettwäsche wechseln",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0007",
+   "kind": "short_phrase",
+   "text": "Kühlschrank aufräumen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0008",
+   "kind": "short_phrase",
+   "text": "Blumen am Balkon gießen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0009",
+   "kind": "short_phrase",
+   "text": "Licht im Bad anlassen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0010",
+   "kind": "short_phrase",
+   "text": "Ladekabel nicht vergessen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0011",
+   "kind": "short_phrase",
+   "text": "Frühstück um 7 Uhr",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0012",
+   "kind": "short_phrase",
+   "text": "Mülltonne steht draußen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0013",
+   "kind": "short_phrase",
+   "text": "Putzplan für Freitag",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0014",
+   "kind": "short_phrase",
+   "text": "Rechnung ist bezahlt",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0015",
+   "kind": "short_phrase",
+   "text": "Zimmer 3B ist frei",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0016",
+   "kind": "short_phrase",
+   "text": "Haustür abschließen!",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0017",
+   "kind": "short_phrase",
+   "text": "Wäsche im Trockner",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0018",
+   "kind": "short_phrase",
+   "text": "Packliste für Sonntag",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0019",
+   "kind": "short_phrase",
+   "text": "Nachbarn grüßen",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0020",
+   "kind": "short_phrase",
+   "text": "Bitte Licht ausmachen!",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0021",
+   "kind": "short_phrase",
+   "text": "Brief an Oma schreiben",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0022",
+   "kind": "short_phrase",
+   "text": "Geschenk für Mama",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0023",
+   "kind": "short_phrase",
+   "text": "Einkaufsliste: Eier, Mehl",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0024",
+   "kind": "short_phrase",
+   "text": "Heizkörper entlüften",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0025",
+   "kind": "short_phrase",
+   "text": "Deckel vom Topf",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0026",
+   "kind": "short_phrase",
+   "text": "Zahnbürste neu kaufen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0027",
+   "kind": "short_phrase",
+   "text": "Papiertücher fehlen",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0028",
+   "kind": "short_phrase",
+   "text": "Regal an die Wand",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0029",
+   "kind": "short_phrase",
+   "text": "Glühbirne wechseln",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0030",
+   "kind": "short_phrase",
+   "text": "Batterien für die Uhr",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0031",
+   "kind": "short_phrase",
+   "text": "Schuhe vor die Tür",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0032",
+   "kind": "short_phrase",
+   "text": "Dachboden ausräumen",
+   "len": 19,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0033",
+   "kind": "short_phrase",
+   "text": "Wasser sparen!",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0034",
+   "kind": "short_phrase",
+   "text": "Kalender für 2027",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0035",
+   "kind": "short_phrase",
+   "text": "Notiz an Mitbewohner",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0036",
+   "kind": "short_phrase",
+   "text": "Bitte nicht stören",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0037",
+   "kind": "short_phrase",
+   "text": "Paket bei Nachbarn",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0038",
+   "kind": "short_phrase",
+   "text": "Hausschlüssel verloren",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0039",
+   "kind": "short_phrase",
+   "text": "Müll trennen: Papier",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0040",
+   "kind": "short_phrase",
+   "text": "Kerzen für den Abend",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0041",
+   "kind": "short_phrase",
+   "text": "Blumenvase ist kaputt",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0042",
+   "kind": "short_phrase",
+   "text": "Fenster putzen (Küche)",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0043",
+   "kind": "short_phrase",
+   "text": "Hausaufgaben bis Montag",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0044",
+   "kind": "short_phrase",
+   "text": "Vokabeln für Englisch",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0045",
+   "kind": "short_phrase",
+   "text": "Klausur am 14. März",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0046",
+   "kind": "short_phrase",
+   "text": "Referat über Berlin",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0047",
+   "kind": "short_phrase",
+   "text": "Mathe-Heft nicht vergessen",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0048",
+   "kind": "short_phrase",
+   "text": "Zeugnis gibt es am Freitag",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0049",
+   "kind": "short_phrase",
+   "text": "Stundenplan für Klasse 10",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0050",
+   "kind": "short_phrase",
+   "text": "Physik: Kraft und Masse",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0051",
+   "kind": "short_phrase",
+   "text": "Biologie-Test morgen früh",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0052",
+   "kind": "short_phrase",
+   "text": "Chemie 2. Stunde verschoben",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0053",
+   "kind": "short_phrase",
+   "text": "Deutsch-Aufsatz abgeben",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0054",
+   "kind": "short_phrase",
+   "text": "Geschichte: 1989 und 1990",
+   "len": 25,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0055",
+   "kind": "short_phrase",
+   "text": "Latein lernen ist schwer",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0056",
+   "kind": "short_phrase",
+   "text": "Bibliothek bis 18 Uhr offen",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0057",
+   "kind": "short_phrase",
+   "text": "Projektarbeit mit Lena",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0058",
+   "kind": "short_phrase",
+   "text": "Prüfung um 09:00 Uhr",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0059",
+   "kind": "short_phrase",
+   "text": "Anmeldung bis 30.09.",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0060",
+   "kind": "short_phrase",
+   "text": "Wer hat das Lineal?",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0061",
+   "kind": "short_phrase",
+   "text": "Stifte und Radiergummi",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0062",
+   "kind": "short_phrase",
+   "text": "Taschenrechner nicht vergessen",
+   "len": 30,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0063",
+   "kind": "short_phrase",
+   "text": "Abitur-Termine im Kalender",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0064",
+   "kind": "short_phrase",
+   "text": "Mensa-Essen ist lecker",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0065",
+   "kind": "short_phrase",
+   "text": "Hausaufgabe: Seite 42",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0066",
+   "kind": "short_phrase",
+   "text": "Gruppenarbeit im Klassenzimmer",
+   "len": 30,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0067",
+   "kind": "short_phrase",
+   "text": "Schulbus fährt um 7:10",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0068",
+   "kind": "short_phrase",
+   "text": "Elternabend am Donnerstag",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0069",
+   "kind": "short_phrase",
+   "text": "Fehlzeit entschuldigen lassen",
+   "len": 29,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0070",
+   "kind": "short_phrase",
+   "text": "Musikunterricht fällt aus",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0071",
+   "kind": "short_phrase",
+   "text": "Kunstmappe nicht vergessen",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0072",
+   "kind": "short_phrase",
+   "text": "Sprachkurs für Anfänger",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0073",
+   "kind": "short_phrase",
+   "text": "Quiz am Ende der Stunde",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0074",
+   "kind": "short_phrase",
+   "text": "Zeugnisnoten: 1,7 und 2,3",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0075",
+   "kind": "short_phrase",
+   "text": "Tafel bitte sauber machen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0076",
+   "kind": "short_phrase",
+   "text": "Gymnasium oder Realschule?",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0077",
+   "kind": "short_phrase",
+   "text": "Hörsaal 3, Raum 214",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0078",
+   "kind": "short_phrase",
+   "text": "Übungsblatt 5 abgeben",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0079",
+   "kind": "short_phrase",
+   "text": "Seminararbeit: 12 Seiten",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0080",
+   "kind": "short_phrase",
+   "text": "Mathematik: Bruchrechnung üben",
+   "len": 30,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0081",
+   "kind": "short_phrase",
+   "text": "Lernkarten für Vokabeln",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0082",
+   "kind": "short_phrase",
+   "text": "Pausenzeichen um 9:45",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0083",
+   "kind": "short_phrase",
+   "text": "Klassenfahrt nach Wien",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0084",
+   "kind": "short_phrase",
+   "text": "Schwimmkurs anmelden",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0085",
+   "kind": "short_phrase",
+   "text": "Sporttag am 12. Mai",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0086",
+   "kind": "short_phrase",
+   "text": "Kopfrechnen mit Max",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0087",
+   "kind": "short_phrase",
+   "text": "Fremdsprache: Spanisch",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0088",
+   "kind": "short_phrase",
+   "text": "Referat: Yoga im Alltag",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0089",
+   "kind": "short_phrase",
+   "text": "Quittung für Lernmittel",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0090",
+   "kind": "short_phrase",
+   "text": "Noten: 1; 2; 3",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0091",
+   "kind": "short_phrase",
+   "text": "Meeting um 10:30 Uhr",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0092",
+   "kind": "short_phrase",
+   "text": "Bericht bis Freitag senden",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0093",
+   "kind": "short_phrase",
+   "text": "E-Mail an support@example.de",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0094",
+   "kind": "short_phrase",
+   "text": "Präsentation überarbeiten",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0095",
+   "kind": "short_phrase",
+   "text": "Kunde wartet am Telefon",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0096",
+   "kind": "short_phrase",
+   "text": "Bitte Protokoll schicken",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0097",
+   "kind": "short_phrase",
+   "text": "Teamsitzung im Raum B",
+   "len": 21,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0098",
+   "kind": "short_phrase",
+   "text": "Kaffeemaschine ist kaputt",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0099",
+   "kind": "short_phrase",
+   "text": "Termin mit Chefin verschieben",
+   "len": 29,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0100",
+   "kind": "short_phrase",
+   "text": "Urlaub beantragen bis 15.07.",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0101",
+   "kind": "short_phrase",
+   "text": "Überstunden: 12,5 Stunden",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0102",
+   "kind": "short_phrase",
+   "text": "Gehalt kommt am 28.",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0103",
+   "kind": "short_phrase",
+   "text": "Projekt bis Ende Juni",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0104",
+   "kind": "short_phrase",
+   "text": "Feedback zum Entwurf",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0105",
+   "kind": "short_phrase",
+   "text": "Rechnung Nr. 2024-118",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0106",
+   "kind": "short_phrase",
+   "text": "Lieferung kommt am Dienstag",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0107",
+   "kind": "short_phrase",
+   "text": "Vertrag unterschreiben",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0108",
+   "kind": "short_phrase",
+   "text": "Passwort zurücksetzen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0109",
+   "kind": "short_phrase",
+   "text": "Kollegen zum Essen fragen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0110",
+   "kind": "short_phrase",
+   "text": "Neue Software installieren",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0111",
+   "kind": "short_phrase",
+   "text": "Arbeitszeit: 08:00 bis 16:30",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0112",
+   "kind": "short_phrase",
+   "text": "Ordner im Netzwerk suchen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0113",
+   "kind": "short_phrase",
+   "text": "Server ist wieder online",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0114",
+   "kind": "short_phrase",
+   "text": "Budget um 5% erhöhen",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0115",
+   "kind": "short_phrase",
+   "text": "Konferenz in Hannover",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0116",
+   "kind": "short_phrase",
+   "text": "Bewerbung abschicken",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0117",
+   "kind": "short_phrase",
+   "text": "Lebenslauf aktualisieren",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0118",
+   "kind": "short_phrase",
+   "text": "Probezeit endet im März",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0119",
+   "kind": "short_phrase",
+   "text": "Kündigungsfrist: 3 Monate",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0120",
+   "kind": "short_phrase",
+   "text": "Mitarbeitergespräch am Montag",
+   "len": 29,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0121",
+   "kind": "short_phrase",
+   "text": "Zugangskarte vergessen",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0122",
+   "kind": "short_phrase",
+   "text": "Drucker im Flur defekt",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0123",
+   "kind": "short_phrase",
+   "text": "Stempel liegt im Büro",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0124",
+   "kind": "short_phrase",
+   "text": "Umsatz steigt um 8%",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0125",
+   "kind": "short_phrase",
+   "text": "Lagerbestand prüfen",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0126",
+   "kind": "short_phrase",
+   "text": "Meeting-Notizen ablegen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0127",
+   "kind": "short_phrase",
+   "text": "Fehler im Code finden",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0128",
+   "kind": "short_phrase",
+   "text": "Release am Freitag um 16",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0129",
+   "kind": "short_phrase",
+   "text": "Feiertag am 3. Oktober",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0130",
+   "kind": "short_phrase",
+   "text": "Dienstreise nach Zürich",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0131",
+   "kind": "short_phrase",
+   "text": "Hotelbuchung bestätigen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0132",
+   "kind": "short_phrase",
+   "text": "Bürogebäude ist geschlossen",
+   "len": 27,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0133",
+   "kind": "short_phrase",
+   "text": "Kaffeepause um 15:15",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0134",
+   "kind": "short_phrase",
+   "text": "Nachtschicht am Samstag",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0135",
+   "kind": "short_phrase",
+   "text": "Zug nach Basel um 9:12",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0136",
+   "kind": "short_phrase",
+   "text": "Gleis 7, Abfahrt 14:05",
+   "len": 22,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0137",
+   "kind": "short_phrase",
+   "text": "Fahrkarte am Automaten",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0138",
+   "kind": "short_phrase",
+   "text": "Koffer ist zu schwer",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0139",
+   "kind": "short_phrase",
+   "text": "Flug LH 402 verspätet",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0140",
+   "kind": "short_phrase",
+   "text": "Gepäckausgabe Band 3",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0141",
+   "kind": "short_phrase",
+   "text": "Reisepass nicht vergessen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0142",
+   "kind": "short_phrase",
+   "text": "Hotel mit Frühstück",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0143",
+   "kind": "short_phrase",
+   "text": "Check-out bis 11 Uhr",
+   "len": 20,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0144",
+   "kind": "short_phrase",
+   "text": "Stadtplan an der Rezeption",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0145",
+   "kind": "short_phrase",
+   "text": "Museum öffnet um 10 Uhr",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0146",
+   "kind": "short_phrase",
+   "text": "Eintritt: 12 € für Erwachsene",
+   "len": 29,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0147",
+   "kind": "short_phrase",
+   "text": "Ticket für Familie",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0148",
+   "kind": "short_phrase",
+   "text": "Fähre nach Sylt",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0149",
+   "kind": "short_phrase",
+   "text": "Campingplatz am See",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0150",
+   "kind": "short_phrase",
+   "text": "Zelt im Rucksack",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0151",
+   "kind": "short_phrase",
+   "text": "Wanderweg bis zum Gipfel",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0152",
+   "kind": "short_phrase",
+   "text": "Aussicht vom Berg",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0153",
+   "kind": "short_phrase",
+   "text": "Sonnencreme nicht vergessen",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0154",
+   "kind": "short_phrase",
+   "text": "Route über die Autobahn",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0155",
+   "kind": "short_phrase",
+   "text": "Tankstelle in 20 km",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0156",
+   "kind": "short_phrase",
+   "text": "Parkhaus Nord, Ebene 2",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0157",
+   "kind": "short_phrase",
+   "text": "Parkgebühr: 2,50 €",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0158",
+   "kind": "short_phrase",
+   "text": "Stau auf der A7",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0159",
+   "kind": "short_phrase",
+   "text": "Ausfahrt Hamburg-Nord",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0160",
+   "kind": "short_phrase",
+   "text": "Radweg an der Elbe",
+   "len": 18,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0161",
+   "kind": "short_phrase",
+   "text": "Umleitung über Land",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0162",
+   "kind": "short_phrase",
+   "text": "Ankunft um 18:40 Uhr",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0163",
+   "kind": "short_phrase",
+   "text": "Anschlusszug verpasst",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0164",
+   "kind": "short_phrase",
+   "text": "Gepäckfach im Bahnhof",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0165",
+   "kind": "short_phrase",
+   "text": "Schlafwagen nach Wien",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0166",
+   "kind": "short_phrase",
+   "text": "Stadtführung um 15 Uhr",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0167",
+   "kind": "short_phrase",
+   "text": "Restaurant am Hafen",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0168",
+   "kind": "short_phrase",
+   "text": "Strandkorb für zwei",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0169",
+   "kind": "short_phrase",
+   "text": "Urlaub im Schwarzwald",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0170",
+   "kind": "short_phrase",
+   "text": "Wohnmobil auf dem Platz",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0171",
+   "kind": "short_phrase",
+   "text": "Kurzurlaub in Tirol",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0172",
+   "kind": "short_phrase",
+   "text": "Reiseführer auf Deutsch",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0173",
+   "kind": "short_phrase",
+   "text": "Pass und Visum prüfen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0174",
+   "kind": "short_phrase",
+   "text": "Adapter für Steckdose",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0175",
+   "kind": "short_phrase",
+   "text": "Geld am Automaten holen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0176",
+   "kind": "short_phrase",
+   "text": "Miete per Überweisung",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0177",
+   "kind": "short_phrase",
+   "text": "Tourist-Information geöffnet",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0178",
+   "kind": "short_phrase",
+   "text": "Stadtplan & Karte kaufen",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0179",
+   "kind": "short_phrase",
+   "text": "Ausweis bitte am 3.10.",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0180",
+   "kind": "short_phrase",
+   "text": "Nudeln mit Tomatensauce",
+   "len": 23,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0181",
+   "kind": "short_phrase",
+   "text": "Kartoffelsalat für Samstag",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0182",
+   "kind": "short_phrase",
+   "text": "Brötchen vom Bäcker holen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0183",
+   "kind": "short_phrase",
+   "text": "Apfelkuchen mit Sahne",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0184",
+   "kind": "short_phrase",
+   "text": "Käse und Schinken",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0185",
+   "kind": "short_phrase",
+   "text": "Müsli mit Joghurt und Obst",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0186",
+   "kind": "short_phrase",
+   "text": "Zwiebeln anbraten",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0187",
+   "kind": "short_phrase",
+   "text": "Salz und Pfeffer nachwürzen",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0188",
+   "kind": "short_phrase",
+   "text": "Eier für den Teig",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0189",
+   "kind": "short_phrase",
+   "text": "Mehl und Zucker abwiegen",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0190",
+   "kind": "short_phrase",
+   "text": "Ofen auf 180 Grad",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0191",
+   "kind": "short_phrase",
+   "text": "Kuchen 40 Minuten backen",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0192",
+   "kind": "short_phrase",
+   "text": "Rezept für Pfannkuchen",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0193",
+   "kind": "short_phrase",
+   "text": "Schokoladenkuchen mit Nüssen",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0194",
+   "kind": "short_phrase",
+   "text": "Haferflocken im Schrank",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0195",
+   "kind": "short_phrase",
+   "text": "Honig für den Tee",
+   "len": 17,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0196",
+   "kind": "short_phrase",
+   "text": "Pizza mit extra Käse",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0197",
+   "kind": "short_phrase",
+   "text": "Döner ohne Zwiebeln",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0198",
+   "kind": "short_phrase",
+   "text": "Currywurst mit Pommes",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0199",
+   "kind": "short_phrase",
+   "text": "Bratwurst vom Grill",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0200",
+   "kind": "short_phrase",
+   "text": "Lachs mit Zitrone",
+   "len": 17,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0201",
+   "kind": "short_phrase",
+   "text": "Hähnchen im Ofen",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0202",
+   "kind": "short_phrase",
+   "text": "Kräuter vom Balkon",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0203",
+   "kind": "short_phrase",
+   "text": "Gemüsesuppe mit Lauch",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0204",
+   "kind": "short_phrase",
+   "text": "Fenchel und Karotte",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0205",
+   "kind": "short_phrase",
+   "text": "Reis für 4 Personen",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0206",
+   "kind": "short_phrase",
+   "text": "Frühstück: Brot und Ei",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0207",
+   "kind": "short_phrase",
+   "text": "Mittagessen um 12:30",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0208",
+   "kind": "short_phrase",
+   "text": "Abendbrot um 19:00",
+   "len": 18,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0209",
+   "kind": "short_phrase",
+   "text": "Kaffee mit Milch, bitte",
+   "len": 23,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0210",
+   "kind": "short_phrase",
+   "text": "Tee mit Zitrone",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0211",
+   "kind": "short_phrase",
+   "text": "Orangensaft ist alle",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0212",
+   "kind": "short_phrase",
+   "text": "Bier aus Bayern",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0213",
+   "kind": "short_phrase",
+   "text": "Rotwein zum Käse",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0214",
+   "kind": "short_phrase",
+   "text": "Sekt für den Abend",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0215",
+   "kind": "short_phrase",
+   "text": "Tisch für 2 Personen",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0216",
+   "kind": "short_phrase",
+   "text": "Speisekarte auf Deutsch",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0217",
+   "kind": "short_phrase",
+   "text": "Rechnung bitte!",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0218",
+   "kind": "short_phrase",
+   "text": "Trinkgeld: 10%",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0219",
+   "kind": "short_phrase",
+   "text": "Pommes ohne Salz",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0220",
+   "kind": "short_phrase",
+   "text": "Vegetarisch oder vegan?",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0221",
+   "kind": "short_phrase",
+   "text": "Allergie: Nüsse & Milch",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0222",
+   "kind": "short_phrase",
+   "text": "Zutaten: Mehl, Ei, Milch",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0223",
+   "kind": "short_phrase",
+   "text": "Eis am Stiel, 1 Euro",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0224",
+   "kind": "short_phrase",
+   "text": "Schnitzel mit Kartoffeln",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0225",
+   "kind": "short_phrase",
+   "text": "Gulasch braucht Zeit",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0226",
+   "kind": "short_phrase",
+   "text": "Kürbissuppe im Herbst",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0227",
+   "kind": "short_phrase",
+   "text": "Wurstbrot zum Frühstück",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0228",
+   "kind": "short_phrase",
+   "text": "Bäckerei öffnet um 6:30",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0229",
+   "kind": "short_phrase",
+   "text": "Kantine: Gemüse-Eintopf",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0230",
+   "kind": "short_phrase",
+   "text": "Lecker, danke!",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0231",
+   "kind": "short_phrase",
+   "text": "Gewürze: Paprika, Kümmel",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0232",
+   "kind": "short_phrase",
+   "text": "Gesamt 8+12 = 20 €",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0233",
+   "kind": "short_phrase",
+   "text": "Sonne am Nachmittag",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0234",
+   "kind": "short_phrase",
+   "text": "Schneefall ab 18 Uhr",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0235",
+   "kind": "short_phrase",
+   "text": "Glatteis auf der Straße",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0236",
+   "kind": "short_phrase",
+   "text": "Wind aus Nordwest",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0237",
+   "kind": "short_phrase",
+   "text": "Gewitter am Abend",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0238",
+   "kind": "short_phrase",
+   "text": "Nebel am Morgen",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0239",
+   "kind": "short_phrase",
+   "text": "Frost in der Nacht",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0240",
+   "kind": "short_phrase",
+   "text": "Bis zu 30 Grad heute",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0241",
+   "kind": "short_phrase",
+   "text": "Regenschirm mitnehmen!",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0242",
+   "kind": "short_phrase",
+   "text": "UV-Index ist hoch",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0243",
+   "kind": "short_phrase",
+   "text": "Luftfeuchtigkeit 80%",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0244",
+   "kind": "short_phrase",
+   "text": "Hitzewelle nächste Woche",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0245",
+   "kind": "short_phrase",
+   "text": "Sturm mit 90 km/h",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0246",
+   "kind": "short_phrase",
+   "text": "Wolken ziehen auf",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0247",
+   "kind": "short_phrase",
+   "text": "Frühling im April",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0248",
+   "kind": "short_phrase",
+   "text": "Tief über Norddeutschland",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0249",
+   "kind": "short_phrase",
+   "text": "Eisregen am Donnerstag",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0250",
+   "kind": "short_phrase",
+   "text": "Sonnenaufgang um 6:12",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0251",
+   "kind": "short_phrase",
+   "text": "Sonnenuntergang 20:47",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0252",
+   "kind": "short_phrase",
+   "text": "Schneeketten nicht vergessen",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0253",
+   "kind": "short_phrase",
+   "text": "Hagel auf dem Dach",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0254",
+   "kind": "short_phrase",
+   "text": "Wärmer ab Mittwoch",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0255",
+   "kind": "short_phrase",
+   "text": "Regenmenge: 14 mm",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0256",
+   "kind": "short_phrase",
+   "text": "Schauer am Nachmittag",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0257",
+   "kind": "short_phrase",
+   "text": "Gefühlt wie 5 Grad",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0258",
+   "kind": "short_phrase",
+   "text": "Trockene Luft im Büro",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0259",
+   "kind": "short_phrase",
+   "text": "Erdbeerwetter am Samstag",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0260",
+   "kind": "short_phrase",
+   "text": "Kühl und windig",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0261",
+   "kind": "short_phrase",
+   "text": "Schwül im August",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0262",
+   "kind": "short_phrase",
+   "text": "Zwischensumme = 45 €",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0263",
+   "kind": "short_phrase",
+   "text": "Gutschein für Drogerie",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0264",
+   "kind": "short_phrase",
+   "text": "Rabatt von 20%",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0265",
+   "kind": "short_phrase",
+   "text": "Preis: 4,99 €",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0266",
+   "kind": "short_phrase",
+   "text": "Bio-Eier aus Bayern",
+   "len": 19,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0267",
+   "kind": "short_phrase",
+   "text": "Schuhe in Größe 42",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0268",
+   "kind": "short_phrase",
+   "text": "Hose 32/34 reduziert",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0269",
+   "kind": "short_phrase",
+   "text": "Jacke im Schlussverkauf",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0270",
+   "kind": "short_phrase",
+   "text": "Umtausch nur mit Bon",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0271",
+   "kind": "short_phrase",
+   "text": "Bon nicht vergessen",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0272",
+   "kind": "short_phrase",
+   "text": "Kasse 3 geöffnet",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0273",
+   "kind": "short_phrase",
+   "text": "Pfand für Flasche",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0274",
+   "kind": "short_phrase",
+   "text": "Tüte kostet 10 Cent",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0275",
+   "kind": "short_phrase",
+   "text": "Angebot gilt bis Samstag",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0276",
+   "kind": "short_phrase",
+   "text": "Zahlung mit Karte",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0277",
+   "kind": "short_phrase",
+   "text": "Bar oder Karte?",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0278",
+   "kind": "short_phrase",
+   "text": "Gutschein über 25 €",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0279",
+   "kind": "short_phrase",
+   "text": "Tasche für 19,90 €",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0280",
+   "kind": "short_phrase",
+   "text": "Kopfhörer im Angebot",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0281",
+   "kind": "short_phrase",
+   "text": "Lieferung ab 3 Werktagen",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0282",
+   "kind": "short_phrase",
+   "text": "Versand kostenlos ab 50 €",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0283",
+   "kind": "short_phrase",
+   "text": "Retoure bis 14 Tage",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0284",
+   "kind": "short_phrase",
+   "text": "Artikel nicht verfügbar",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0285",
+   "kind": "short_phrase",
+   "text": "Warenkorb: 3 Artikel",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0286",
+   "kind": "short_phrase",
+   "text": "Passende Größe finden",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0287",
+   "kind": "short_phrase",
+   "text": "Farbe: Dunkelblau",
+   "len": 17,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0288",
+   "kind": "short_phrase",
+   "text": "Kleidung ist Größe M",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0289",
+   "kind": "short_phrase",
+   "text": "Lebensmittel für 2 Tage",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0290",
+   "kind": "short_phrase",
+   "text": "Milch im Angebot",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0291",
+   "kind": "short_phrase",
+   "text": "Tiefkühlpizza kaufen",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0292",
+   "kind": "short_phrase",
+   "text": "Klopapier; Seife; Salz",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0293",
+   "kind": "short_phrase",
+   "text": "Haushaltsrolle nachkaufen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0294",
+   "kind": "short_phrase",
+   "text": "Geschenkkarte für Mia",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0295",
+   "kind": "short_phrase",
+   "text": "Schnäppchen im Keller",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0296",
+   "kind": "short_phrase",
+   "text": "Geschäft schließt um 20:00",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0297",
+   "kind": "short_phrase",
+   "text": "Öffnungszeiten: Mo-Sa",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0298",
+   "kind": "short_phrase",
+   "text": "Parkplatz vor dem Laden",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0299",
+   "kind": "short_phrase",
+   "text": "Einkaufswagen zurückbringen",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0300",
+   "kind": "short_phrase",
+   "text": "Quittung für Steuer",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0301",
+   "kind": "short_phrase",
+   "text": "Pizza 2+1 Aktion",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0302",
+   "kind": "short_phrase",
+   "text": "Ergebnis: 2+2=4",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0303",
+   "kind": "short_phrase",
+   "text": "Termin beim Zahnarzt",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0304",
+   "kind": "short_phrase",
+   "text": "Blutdruck messen am Morgen",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0305",
+   "kind": "short_phrase",
+   "text": "Medikament nach dem Essen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0306",
+   "kind": "short_phrase",
+   "text": "Rezept in der Apotheke",
+   "len": 22,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0307",
+   "kind": "short_phrase",
+   "text": "Fieber über 38,5 Grad",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0308",
+   "kind": "short_phrase",
+   "text": "Kopfschmerzen seit Dienstag",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0309",
+   "kind": "short_phrase",
+   "text": "Husten seit zwei Wochen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0310",
+   "kind": "short_phrase",
+   "text": "Arzt anrufen wegen Termin",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0311",
+   "kind": "short_phrase",
+   "text": "Wartezimmer ist voll",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0312",
+   "kind": "short_phrase",
+   "text": "Versichertenkarte mitnehmen",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0313",
+   "kind": "short_phrase",
+   "text": "Impfung gegen Grippe",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0314",
+   "kind": "short_phrase",
+   "text": "Vitamin D nehmen",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0315",
+   "kind": "short_phrase",
+   "text": "Wasser trinken, bitte",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0316",
+   "kind": "short_phrase",
+   "text": "Schlaf mindestens 7 Stunden",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0317",
+   "kind": "short_phrase",
+   "text": "Pflaster auf den Finger",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0318",
+   "kind": "short_phrase",
+   "text": "Verband wechseln",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0319",
+   "kind": "short_phrase",
+   "text": "Physiotherapie am Freitag",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0320",
+   "kind": "short_phrase",
+   "text": "Rücken tut weh",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0321",
+   "kind": "short_phrase",
+   "text": "Blutwerte sind okay",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0322",
+   "kind": "short_phrase",
+   "text": "Sport dreimal pro Woche",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0323",
+   "kind": "short_phrase",
+   "text": "Zahnseide nicht vergessen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0324",
+   "kind": "short_phrase",
+   "text": "Brille beim Optiker abholen",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0325",
+   "kind": "short_phrase",
+   "text": "Hörgerät einstellen",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0326",
+   "kind": "short_phrase",
+   "text": "Krankmeldung bis Montag",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0327",
+   "kind": "short_phrase",
+   "text": "Gesundheitscheck um 10:15",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0328",
+   "kind": "short_phrase",
+   "text": "Notaufnahme im Krankenhaus",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0329",
+   "kind": "short_phrase",
+   "text": "Notruf ist die 112",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0330",
+   "kind": "short_phrase",
+   "text": "Blutspende am Dienstag",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0331",
+   "kind": "short_phrase",
+   "text": "Arztbrief abholen",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0332",
+   "kind": "short_phrase",
+   "text": "Hautcreme für Hände",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0333",
+   "kind": "short_phrase",
+   "text": "Diät mit 1200 kcal",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0334",
+   "kind": "short_phrase",
+   "text": "Spaziergang an der Luft",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0335",
+   "kind": "short_phrase",
+   "text": "Meditation: 10 Minuten",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0336",
+   "kind": "short_phrase",
+   "text": "Wärmflasche bei Bauchweh",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0337",
+   "kind": "short_phrase",
+   "text": "Tee gegen Halsschmerzen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0338",
+   "kind": "short_phrase",
+   "text": "Unterschrift auf dem Formular",
+   "len": 29,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0339",
+   "kind": "short_phrase",
+   "text": "Beitrag: 45,20 € monatlich",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0340",
+   "kind": "short_phrase",
+   "text": "Cholesterin ist zu hoch",
+   "len": 23,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0341",
+   "kind": "short_phrase",
+   "text": "Ruhetag ist Mittwoch",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0342",
+   "kind": "short_phrase",
+   "text": "Training um 18:00 Uhr",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0343",
+   "kind": "short_phrase",
+   "text": "Fußball am Samstag",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0344",
+   "kind": "short_phrase",
+   "text": "Tor im letzten Spiel",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0345",
+   "kind": "short_phrase",
+   "text": "Tennis am Wochenende",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0346",
+   "kind": "short_phrase",
+   "text": "Laufen im Park",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0347",
+   "kind": "short_phrase",
+   "text": "Joggen bei Regen",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0348",
+   "kind": "short_phrase",
+   "text": "Rad fahren mit Freunden",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0349",
+   "kind": "short_phrase",
+   "text": "Schwimmbad öffnet um 7",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0350",
+   "kind": "short_phrase",
+   "text": "Liegestütze: 3 x 10",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0351",
+   "kind": "short_phrase",
+   "text": "Sieg mit 3:1 gewonnen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0352",
+   "kind": "short_phrase",
+   "text": "Halbzeit steht 1:0",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0353",
+   "kind": "short_phrase",
+   "text": "Ergebnis: 2:2 unentschieden",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0354",
+   "kind": "short_phrase",
+   "text": "Fitnessstudio kündigen",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0355",
+   "kind": "short_phrase",
+   "text": "Kraftraum ist voll",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0356",
+   "kind": "short_phrase",
+   "text": "Trainingsplan für Woche 2",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0357",
+   "kind": "short_phrase",
+   "text": "Mannschaft um 17 Uhr",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0358",
+   "kind": "short_phrase",
+   "text": "Ball ins Aus geschossen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0359",
+   "kind": "short_phrase",
+   "text": "Eintrittskarte für Spiel",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0360",
+   "kind": "short_phrase",
+   "text": "Skifahren in Garmisch",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0361",
+   "kind": "short_phrase",
+   "text": "Wandern am Rhein",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0362",
+   "kind": "short_phrase",
+   "text": "Radtour: 45 km",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0363",
+   "kind": "short_phrase",
+   "text": "Pulsmesser am Handgelenk",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0364",
+   "kind": "short_phrase",
+   "text": "Kilometer: 5,2 in 28 min",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0365",
+   "kind": "short_phrase",
+   "text": "Yoga am Morgen",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0366",
+   "kind": "short_phrase",
+   "text": "Pilates-Kurs ist neu",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0367",
+   "kind": "short_phrase",
+   "text": "Trinkpause nicht vergessen",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0368",
+   "kind": "short_phrase",
+   "text": "Stretching nach dem Lauf",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0369",
+   "kind": "short_phrase",
+   "text": "Marathon im Herbst",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0370",
+   "kind": "short_phrase",
+   "text": "Halbmarathon in Köln",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0371",
+   "kind": "short_phrase",
+   "text": "Vereinsbeitrag bezahlt",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0372",
+   "kind": "short_phrase",
+   "text": "Gewinner: Team A",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0373",
+   "kind": "short_phrase",
+   "text": "Fußballschuhe wasserdicht",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0374",
+   "kind": "short_phrase",
+   "text": "WLAN-Passwort ist falsch",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0375",
+   "kind": "short_phrase",
+   "text": "Update wird installiert",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0376",
+   "kind": "short_phrase",
+   "text": "Neustart erforderlich!",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0377",
+   "kind": "short_phrase",
+   "text": "Datei im Ordner speichern",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0378",
+   "kind": "short_phrase",
+   "text": "Bildschirm ist schwarz",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0379",
+   "kind": "short_phrase",
+   "text": "USB-Stick formatieren",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0380",
+   "kind": "short_phrase",
+   "text": "Drucker hat Papierstau",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0381",
+   "kind": "short_phrase",
+   "text": "Tastatur auf Deutsch stellen",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0382",
+   "kind": "short_phrase",
+   "text": "Dateiname: bericht-v2.pdf",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0383",
+   "kind": "short_phrase",
+   "text": "Speicher ist voll: 95%",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0384",
+   "kind": "short_phrase",
+   "text": "Backup auf externer Festplatte",
+   "len": 30,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0385",
+   "kind": "short_phrase",
+   "text": "Cloud-Speicher läuft ab",
+   "len": 23,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0386",
+   "kind": "short_phrase",
+   "text": "Handy-Akku bei 15%",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0387",
+   "kind": "short_phrase",
+   "text": "Bluetooth-Kopfhörer koppeln",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0388",
+   "kind": "short_phrase",
+   "text": "Lautstärke auf 30%",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0389",
+   "kind": "short_phrase",
+   "text": "Fehler 404: Seite fehlt",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0390",
+   "kind": "short_phrase",
+   "text": "Link in die Zwischenablage",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0391",
+   "kind": "short_phrase",
+   "text": "Browser-Verlauf löschen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0392",
+   "kind": "short_phrase",
+   "text": "Cookies akzeptieren",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0393",
+   "kind": "short_phrase",
+   "text": "Kontakt: lena@example.de",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0394",
+   "kind": "short_phrase",
+   "text": "Benutzername: max@example.de",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0395",
+   "kind": "short_phrase",
+   "text": "Zwei-Faktor-Code eingeben",
+   "len": 25,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0396",
+   "kind": "short_phrase",
+   "text": "Software-Lizenz aktivieren",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0397",
+   "kind": "short_phrase",
+   "text": "Code lautet 4711",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0398",
+   "kind": "short_phrase",
+   "text": "Dokument als PDF exportieren",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0399",
+   "kind": "short_phrase",
+   "text": "Einstellungen öffnen",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0400",
+   "kind": "short_phrase",
+   "text": "App-Store aktualisieren",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0401",
+   "kind": "short_phrase",
+   "text": "Speicherplatz freigeben",
+   "len": 23,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0402",
+   "kind": "short_phrase",
+   "text": "Tabelle: =A1+B1",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0403",
+   "kind": "short_phrase",
+   "text": "Ordner Dokumente öffnen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0404",
+   "kind": "short_phrase",
+   "text": "Offline-Modus aktiv",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0405",
+   "kind": "short_phrase",
+   "text": "Eingabe bitte prüfen",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0406",
+   "kind": "short_phrase",
+   "text": "Sicherung um 02:00",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0407",
+   "kind": "short_phrase",
+   "text": "Netzwerk nicht gefunden",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0408",
+   "kind": "short_phrase",
+   "text": "Zugangsdaten & Hinweise",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0409",
+   "kind": "short_phrase",
+   "text": "Bin gleich da!",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0410",
+   "kind": "short_phrase",
+   "text": "Kannst du mich anrufen?",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0411",
+   "kind": "short_phrase",
+   "text": "Bis später, bis bald!",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0412",
+   "kind": "short_phrase",
+   "text": "Gute Besserung!",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0413",
+   "kind": "short_phrase",
+   "text": "Alles Gute zum Geburtstag",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0414",
+   "kind": "short_phrase",
+   "text": "Herzlichen Glückwunsch!",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0415",
+   "kind": "short_phrase",
+   "text": "Viel Spaß im Urlaub",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0416",
+   "kind": "short_phrase",
+   "text": "Danke für alles!",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0417",
+   "kind": "short_phrase",
+   "text": "Komm bitte heute vorbei",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0418",
+   "kind": "short_phrase",
+   "text": "Ich komme 10 Minuten später",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0419",
+   "kind": "short_phrase",
+   "text": "Sorry, bin im Stau",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0420",
+   "kind": "short_phrase",
+   "text": "Treffen wir uns am Bahnhof?",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0421",
+   "kind": "short_phrase",
+   "text": "Hast du Lust auf Kino?",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0422",
+   "kind": "short_phrase",
+   "text": "Pizza um 20 Uhr?",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0423",
+   "kind": "short_phrase",
+   "text": "Ich schicke dir die Adresse",
+   "len": 27,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0424",
+   "kind": "short_phrase",
+   "text": "Wann fährt dein Zug?",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0425",
+   "kind": "short_phrase",
+   "text": "Schönes Wochenende!",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0426",
+   "kind": "short_phrase",
+   "text": "Nimm bitte Brot mit",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0427",
+   "kind": "short_phrase",
+   "text": "Ruf mich zurück, bitte",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0428",
+   "kind": "short_phrase",
+   "text": "Hab's vergessen",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0429",
+   "kind": "short_phrase",
+   "text": "Mach dir keine Sorgen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0430",
+   "kind": "short_phrase",
+   "text": "Ich bin auf dem Weg",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0431",
+   "kind": "short_phrase",
+   "text": "Kannst du das übernehmen?",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0432",
+   "kind": "short_phrase",
+   "text": "Bitte kurz Bescheid geben",
+   "len": 25,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0433",
+   "kind": "short_phrase",
+   "text": "Danke, passt perfekt!",
+   "len": 21,
+   "split": "eval"
+  },
+  {
+   "id": "de_sp_0434",
+   "kind": "short_phrase",
+   "text": "Ist das noch frei?",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0435",
+   "kind": "short_phrase",
+   "text": "Gerne, bis dann!",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0436",
+   "kind": "short_phrase",
+   "text": "Wie geht's dir?",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0437",
+   "kind": "short_phrase",
+   "text": "Ich vermisse dich",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0438",
+   "kind": "short_phrase",
+   "text": "Lass uns mal telefonieren",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0439",
+   "kind": "short_phrase",
+   "text": "Viel Erfolg bei der Prüfung!",
+   "len": 28,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0440",
+   "kind": "short_phrase",
+   "text": "Schick mir ein Foto",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0441",
+   "kind": "short_phrase",
+   "text": "Ich warte vor dem Haus",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0442",
+   "kind": "short_phrase",
+   "text": "Alles klar, bis gleich!",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0443",
+   "kind": "short_phrase",
+   "text": "Nicht vergessen: Geschenk",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0444",
+   "kind": "short_phrase",
+   "text": "Eingang nur über Hof",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0445",
+   "kind": "short_phrase",
+   "text": "Ausgang freihalten!",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0446",
+   "kind": "short_phrase",
+   "text": "Taschen am Eingang abgeben",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0447",
+   "kind": "short_phrase",
+   "text": "Mo-Fr 9-18 Uhr",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0448",
+   "kind": "short_phrase",
+   "text": "Platz der Einheit 1",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0449",
+   "kind": "short_phrase",
+   "text": "Tel. 0301 234567",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "de_sp_0450",
+   "kind": "short_phrase",
+   "text": "E-Mail: info@example.de",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0001",
+   "kind": "long_phrase",
+   "text": "Der Zug nach Hamburg hat zehn Minuten Verspätung.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0002",
+   "kind": "long_phrase",
+   "text": "Ich schreibe morgen die Mail an den Vermieter.",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0003",
+   "kind": "long_phrase",
+   "text": "Bitte denk daran, den Schlüssel mitzunehmen!",
+   "len": 44,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0004",
+   "kind": "long_phrase",
+   "text": "Die Wohnung hat 62 qm und liegt im dritten Stock.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0005",
+   "kind": "long_phrase",
+   "text": "Wir treffen uns um 18:30 Uhr vor dem Kino am Markt.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0006",
+   "kind": "long_phrase",
+   "text": "Der Eintritt kostet 12,50 € pro Person.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0007",
+   "kind": "long_phrase",
+   "text": "Heute gibt es Nudeln mit Tomatensauce und Parmesan.",
+   "len": 51,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0008",
+   "kind": "long_phrase",
+   "text": "Kannst du bitte das Fenster schließen, es ist kalt?",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0009",
+   "kind": "long_phrase",
+   "text": "Die Klausur findet am Montag um 8:00 Uhr statt.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0010",
+   "kind": "long_phrase",
+   "text": "Gestern habe ich 45 Minuten Sport gemacht und war müde.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0011",
+   "kind": "long_phrase",
+   "text": "Der Akku hält bei normaler Nutzung etwa 10 Stunden.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0012",
+   "kind": "long_phrase",
+   "text": "Bitte überweise den Betrag bis zum 15. Juni 2027.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0013",
+   "kind": "long_phrase",
+   "text": "Morgen wird es sonnig, später ziehen Wolken auf.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0014",
+   "kind": "long_phrase",
+   "text": "Die Bäckerei hat samstags bis 13 Uhr offen.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0015",
+   "kind": "long_phrase",
+   "text": "Der Lehrer sagt, die Prüfung ist schwer.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0016",
+   "kind": "long_phrase",
+   "text": "Mein Handy ist fast leer; ich lade es jetzt.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0017",
+   "kind": "long_phrase",
+   "text": "Die Heizung geht um 19 Uhr an, dann ist es warm.",
+   "len": 48,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0018",
+   "kind": "long_phrase",
+   "text": "Quer über den Platz steht ein extra Zelt.",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0019",
+   "kind": "long_phrase",
+   "text": "Das Konzert beginnt pünktlich, die Halle öffnet früher.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0020",
+   "kind": "long_phrase",
+   "text": "Die Ärztin hat den Termin verschoben.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0021",
+   "kind": "long_phrase",
+   "text": "Bitte bring Zelt, Schlafsack und Taschenlampe mit.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0022",
+   "kind": "long_phrase",
+   "text": "Der Preis liegt bei 19,99 € (inkl. Versand).",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0023",
+   "kind": "long_phrase",
+   "text": "Zum Frühstück gibt es Brötchen und Marmelade.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0024",
+   "kind": "long_phrase",
+   "text": "Das Wetter in Österreich bleibt mild.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0025",
+   "kind": "long_phrase",
+   "text": "Mein Bruder wohnt schon lange in Düsseldorf.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0026",
+   "kind": "long_phrase",
+   "text": "Die Übersicht zeigt alle Termine.",
+   "len": 33,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0027",
+   "kind": "long_phrase",
+   "text": "Schreib mir kurz, wenn du heute Zeit hast.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0028",
+   "kind": "long_phrase",
+   "text": "Der Eingang ist zwischen Gleis 3 und 4.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0029",
+   "kind": "long_phrase",
+   "text": "Quedlinburg hat eine schöne Altstadt.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0030",
+   "kind": "long_phrase",
+   "text": "Xaver hat seine Prüfung bestanden.",
+   "len": 34,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0031",
+   "kind": "long_phrase",
+   "text": "Yoga am Morgen tut mir gerade richtig gut.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0032",
+   "kind": "long_phrase",
+   "text": "Ich bin um 17:45 Uhr am Hauptbahnhof.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0033",
+   "kind": "long_phrase",
+   "text": "Der Kaffee kostet 2,80 € (Stand: heute).",
+   "len": 40,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0034",
+   "kind": "long_phrase",
+   "text": "Bitte achte darauf, dass die Tür zu bleibt.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0035",
+   "kind": "long_phrase",
+   "text": "Im Kühlschrank liegen noch Eier und Butter.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0036",
+   "kind": "long_phrase",
+   "text": "Die Straße ist bis Ende Mai gesperrt.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0037",
+   "kind": "long_phrase",
+   "text": "Unser Team hat 3:1 gewonnen und feiert.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0038",
+   "kind": "long_phrase",
+   "text": "Gib mir bitte Bescheid, ob es passt?",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0039",
+   "kind": "long_phrase",
+   "text": "Der Vertrag muss bis zum 31.12. unterschrieben sein.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0040",
+   "kind": "long_phrase",
+   "text": "Mit 80 km/h sind wir zu schnell gefahren.",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0041",
+   "kind": "long_phrase",
+   "text": "Die Ferien beginnen am 20.07. im Sommer.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0042",
+   "kind": "long_phrase",
+   "text": "Der Film war lang, aber sehr spannend.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0043",
+   "kind": "long_phrase",
+   "text": "Bitte lies die Hinweise, bevor du startest.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0044",
+   "kind": "long_phrase",
+   "text": "Die Rechnung Nr. 2024-118 ist bezahlt.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0045",
+   "kind": "long_phrase",
+   "text": "Der Weg führt über die Brücke, dann rechts.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0046",
+   "kind": "long_phrase",
+   "text": "Wir haben heute 14 Grad, abends regnet es.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0047",
+   "kind": "long_phrase",
+   "text": "Ich will die Datei bis Donnerstag fertig haben.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0048",
+   "kind": "long_phrase",
+   "text": "Der Arzt sagt, ich soll genug Wasser trinken.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0049",
+   "kind": "long_phrase",
+   "text": "In Zürich kostet das Ticket oft viel.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0050",
+   "kind": "long_phrase",
+   "text": "Mama fragt, ob wir Ostern bei Oma essen.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0051",
+   "kind": "long_phrase",
+   "text": "Mein Laptop startet langsam, ich prüfe es.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0052",
+   "kind": "long_phrase",
+   "text": "Bitte prüfe, ob alle Felder ausgefüllt sind.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0053",
+   "kind": "long_phrase",
+   "text": "Das Auto braucht bald einen Ölwechsel.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0054",
+   "kind": "long_phrase",
+   "text": "Ich habe mein Passwort neu geändert.",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0055",
+   "kind": "long_phrase",
+   "text": "Der Garten ist im Frühling besonders schön.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0056",
+   "kind": "long_phrase",
+   "text": "Die Gruppe trifft sich jeden Dienstag.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0057",
+   "kind": "long_phrase",
+   "text": "Die Sprechstunde fällt am Freitag aus.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0058",
+   "kind": "long_phrase",
+   "text": "Kannst du bitte den Müll rausbringen?",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0059",
+   "kind": "long_phrase",
+   "text": "Die Zugspitze ist der höchste Berg.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0060",
+   "kind": "long_phrase",
+   "text": "Ich habe mir einen Fahrrad-Helm gekauft.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0061",
+   "kind": "long_phrase",
+   "text": "Mein Vater kocht am Sonntag immer Gulasch.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0062",
+   "kind": "long_phrase",
+   "text": "Das Gerät ist bis Oktober 2027 garantiert.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0063",
+   "kind": "long_phrase",
+   "text": "Wir sollten die Liste heute noch prüfen.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0064",
+   "kind": "long_phrase",
+   "text": "Die Mensa öffnet um 11:30 Uhr und ist voll.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0065",
+   "kind": "long_phrase",
+   "text": "Ich gehe mit Jonas und Mia ins Kino.",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0066",
+   "kind": "long_phrase",
+   "text": "Das Hotel kostet 89 € pro Nacht inkl. Frühstück.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0067",
+   "kind": "long_phrase",
+   "text": "Die Präsentation dauert zwanzig Minuten.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0068",
+   "kind": "long_phrase",
+   "text": "Im Winter fahre ich oft mit der S-Bahn.",
+   "len": 39,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0069",
+   "kind": "long_phrase",
+   "text": "Die Bewerbung muss bis zum 15.03. da sein.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0070",
+   "kind": "long_phrase",
+   "text": "Das Rezept braucht 250 g Mehl und Eier.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0071",
+   "kind": "long_phrase",
+   "text": "Bitte bestätige kurz, ob du dabei bist.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0072",
+   "kind": "long_phrase",
+   "text": "Zwei Freunde waren gestern in Köln.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0073",
+   "kind": "long_phrase",
+   "text": "Der Hund hat im Park einen Ball gefunden.",
+   "len": 41,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0074",
+   "kind": "long_phrase",
+   "text": "Die Bahn bestätigt den Ausfall nach Trier.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0075",
+   "kind": "long_phrase",
+   "text": "Ich brauche neue Batterien für die Fernbedienung.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0076",
+   "kind": "long_phrase",
+   "text": "Der Speiseplan hängt am Eingang aus.",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0077",
+   "kind": "long_phrase",
+   "text": "Es hat den ganzen Tag geregnet, ja.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0078",
+   "kind": "long_phrase",
+   "text": "Die Abgabe ist bis 17:00 Uhr möglich.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0079",
+   "kind": "long_phrase",
+   "text": "Hast du den Link zur Umfrage erhalten?",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0080",
+   "kind": "long_phrase",
+   "text": "Der Kuchen braucht noch 20 Minuten.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0081",
+   "kind": "long_phrase",
+   "text": "Wir wollen im Sommer nach Österreich.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0082",
+   "kind": "long_phrase",
+   "text": "Die Kinder spielen heute im Hof bis zum Abendessen.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0083",
+   "kind": "long_phrase",
+   "text": "Wir haben den Umzug am Wochenende endlich geschafft.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0084",
+   "kind": "long_phrase",
+   "text": "Der Bus fährt nur bis zehn Uhr abends, leider.",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0085",
+   "kind": "long_phrase",
+   "text": "Sie hat die Prüfung mit der Note 1,3 bestanden.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0086",
+   "kind": "long_phrase",
+   "text": "Die Pizza kommt in zehn Minuten, bitte warten.",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0087",
+   "kind": "long_phrase",
+   "text": "Mein Opa erzählt gern Geschichten aus seiner Jugend.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0088",
+   "kind": "long_phrase",
+   "text": "Kannst du mir die Adresse vom Restaurant schicken?",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0089",
+   "kind": "long_phrase",
+   "text": "Ich habe heute die Fenster geputzt.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0090",
+   "kind": "long_phrase",
+   "text": "Der Sommer war heiß, und wir waren am See.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0091",
+   "kind": "long_phrase",
+   "text": "Am Wochenende fahren wir nach Sylt.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0092",
+   "kind": "long_phrase",
+   "text": "Der Tee ist noch zu heiß, warte kurz.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0093",
+   "kind": "long_phrase",
+   "text": "Das Fahrrad steht seit Wochen im Keller.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0094",
+   "kind": "long_phrase",
+   "text": "Im Herbst fallen die Blätter von den Bäumen.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0095",
+   "kind": "long_phrase",
+   "text": "Quark mit Honig schmeckt mir richtig gut.",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0096",
+   "kind": "long_phrase",
+   "text": "Der Vermieter kommt am Montag vorbei.",
+   "len": 37,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0097",
+   "kind": "long_phrase",
+   "text": "Der Parkplatz am Stadion kostet 5 € am Tag, Stand 2027.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0098",
+   "kind": "long_phrase",
+   "text": "Wir brauchen für das Projekt noch zwei Laptops.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0099",
+   "kind": "long_phrase",
+   "text": "Die Präsentation ist fertig, ich muss noch üben.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0100",
+   "kind": "long_phrase",
+   "text": "Gib mir bitte Bescheid, sobald du gelandet bist, ja?",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0101",
+   "kind": "long_phrase",
+   "text": "Ich habe eine Mail vom Amt bekommen.",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0102",
+   "kind": "long_phrase",
+   "text": "Das neue Gerät ist 30 % günstiger als das alte Modell.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0103",
+   "kind": "long_phrase",
+   "text": "Die Sonne geht heute um 6:12 Uhr auf.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0104",
+   "kind": "long_phrase",
+   "text": "Der Strand war voll, also fuhren wir zum See.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0105",
+   "kind": "long_phrase",
+   "text": "Die Ausstellung zeigt Bilder aus Wien.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0106",
+   "kind": "long_phrase",
+   "text": "Zum Glück hat der Zug auf Gleis 5 gehalten.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0107",
+   "kind": "long_phrase",
+   "text": "Der Vertrag hat drei Monate Kündigungsfrist.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0108",
+   "kind": "long_phrase",
+   "text": "Ich wünsche dir einen schönen Tag!",
+   "len": 34,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0109",
+   "kind": "long_phrase",
+   "text": "Mein Zimmer ist klein, aber mit Balkon.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0110",
+   "kind": "long_phrase",
+   "text": "Die Bäume im Park blühen jetzt schon.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0111",
+   "kind": "long_phrase",
+   "text": "Die Wanderung führt auf den Gipfel.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0112",
+   "kind": "long_phrase",
+   "text": "Zum Abendessen gibt es Suppe, Brot und ein paar Oliven.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0113",
+   "kind": "long_phrase",
+   "text": "Ich habe mich für den Kurs angemeldet.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0114",
+   "kind": "long_phrase",
+   "text": "Die Sitzung beginnt um 14 Uhr, sei pünktlich.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0115",
+   "kind": "long_phrase",
+   "text": "Ich bin müde, aber ich will noch die Wäsche aufhängen.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0116",
+   "kind": "long_phrase",
+   "text": "Ihr müsst die Formulare bis Freitag schicken.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0117",
+   "kind": "long_phrase",
+   "text": "Heute Abend schauen wir einen Film.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0118",
+   "kind": "long_phrase",
+   "text": "Die Eltern treffen sich am Mittwoch.",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0119",
+   "kind": "long_phrase",
+   "text": "Das Wasser im Pool ist 24 Grad warm.",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0120",
+   "kind": "long_phrase",
+   "text": "Die Bauarbeiten sind bis Ende Juni fertig.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0121",
+   "kind": "long_phrase",
+   "text": "Der Lehrer hat die Aufgaben an die Tafel geschrieben.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0122",
+   "kind": "long_phrase",
+   "text": "Der neue Chef stellt sich kurz vor.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0123",
+   "kind": "long_phrase",
+   "text": "Wir brauchen mehr Papier für den Drucker.",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0124",
+   "kind": "long_phrase",
+   "text": "Die Milch ist abgelaufen; bitte kauf neue, ja?",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0125",
+   "kind": "long_phrase",
+   "text": "Ein Kaffee kostet im Bistro 2,40 € und im Zug 3,50 €.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0126",
+   "kind": "long_phrase",
+   "text": "Der Film startet um 20:15 Uhr, sei pünktlich.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0127",
+   "kind": "long_phrase",
+   "text": "Mein Kopf tut weh, deshalb lege ich mich kurz hin.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0128",
+   "kind": "long_phrase",
+   "text": "Zu Silvester gibt es bei uns immer Fondue und Raclette.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0129",
+   "kind": "long_phrase",
+   "text": "Unser Hund mag den Park sehr gern.",
+   "len": 34,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0130",
+   "kind": "long_phrase",
+   "text": "Der Vertrag wurde geprüft; alle Angaben sind korrekt.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0131",
+   "kind": "long_phrase",
+   "text": "Ich bringe den Kuchen mit, du den Rest.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0132",
+   "kind": "long_phrase",
+   "text": "Das Frühstück im Hotel ist super.",
+   "len": 33,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0133",
+   "kind": "long_phrase",
+   "text": "Wir treffen uns am Ausgang Nord, sobald du aussteigst.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0134",
+   "kind": "long_phrase",
+   "text": "Der Kühlschrank macht Geräusche.",
+   "len": 32,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0135",
+   "kind": "long_phrase",
+   "text": "Die Zeitung schreibt, Strom wird teurer.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0136",
+   "kind": "long_phrase",
+   "text": "Das Rezept für Zucchini-Taler ist im Heft.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0137",
+   "kind": "long_phrase",
+   "text": "Ich kann dir gerne helfen, sag Bescheid.",
+   "len": 40,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0138",
+   "kind": "long_phrase",
+   "text": "Der Hausmeister kommt um 8 Uhr.",
+   "len": 31,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0139",
+   "kind": "long_phrase",
+   "text": "Am Sonntag gibt es einen Flohmarkt in Ulm.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0140",
+   "kind": "long_phrase",
+   "text": "Der Fehler liegt in Zeile 12, Spalte B.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0141",
+   "kind": "long_phrase",
+   "text": "Zum Glück haben wir noch genug Holz.",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0142",
+   "kind": "long_phrase",
+   "text": "Bitte gib den Schlüssel an der Rezeption ab.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0143",
+   "kind": "long_phrase",
+   "text": "Die Wanderung dauert etwa vier Stunden.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0144",
+   "kind": "long_phrase",
+   "text": "Im Mai blühen die Kirschbäume wieder.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0145",
+   "kind": "long_phrase",
+   "text": "Die Jugend trifft sich abends am Platz.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0146",
+   "kind": "long_phrase",
+   "text": "Deine Tasche steht im Flur, soll ich sie wegbringen?",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0147",
+   "kind": "long_phrase",
+   "text": "Der Empfang ist ab 7 Uhr besetzt.",
+   "len": 33,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0148",
+   "kind": "long_phrase",
+   "text": "Ich möchte bitte zwei Brötchen, danke.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0149",
+   "kind": "long_phrase",
+   "text": "Die Heizkosten haben sich verdoppelt.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0150",
+   "kind": "long_phrase",
+   "text": "Im Januar haben wir oft Glatteis.",
+   "len": 33,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0151",
+   "kind": "long_phrase",
+   "text": "Bei Regen fährt die Straßenbahn langsamer.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0152",
+   "kind": "long_phrase",
+   "text": "Die Tür im Treppenhaus quietscht leider.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0153",
+   "kind": "long_phrase",
+   "text": "Der Fußballplatz ist am Samstag frei.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0154",
+   "kind": "long_phrase",
+   "text": "Ich habe eine Nachricht gefunden.",
+   "len": 33,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0155",
+   "kind": "long_phrase",
+   "text": "Der Hotelbus fährt alle 30 Minuten.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0156",
+   "kind": "long_phrase",
+   "text": "Das Schwimmbad schließt heute früher.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0157",
+   "kind": "long_phrase",
+   "text": "Der Zug hat 25 Minuten Verspätung.",
+   "len": 34,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0158",
+   "kind": "long_phrase",
+   "text": "Zu Ostern fahren wir nach Hause.",
+   "len": 32,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0159",
+   "kind": "long_phrase",
+   "text": "Die Umfrage zeigt: Mehr Radwege sind gewünscht.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0160",
+   "kind": "long_phrase",
+   "text": "Der Weg führt durch den Wald, dort ist es kühl.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0161",
+   "kind": "long_phrase",
+   "text": "Das Handy fiel runter, aber es ist heil.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0162",
+   "kind": "long_phrase",
+   "text": "Bitte schließ die Tür beim Gehen gut.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0163",
+   "kind": "long_phrase",
+   "text": "Wir haben zwei Zimmer mit Blick auf den Park.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0164",
+   "kind": "long_phrase",
+   "text": "Die Zeit vergeht schnell mit Freunden.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0165",
+   "kind": "long_phrase",
+   "text": "Die Bäckerei hat heute Brot im Angebot.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0166",
+   "kind": "long_phrase",
+   "text": "Die Lieferung kann 3 Werktage dauern.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0167",
+   "kind": "long_phrase",
+   "text": "Ich glaube, der Kaffee ist alle.",
+   "len": 32,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0168",
+   "kind": "long_phrase",
+   "text": "Die Tiere im Zoo bekommen frisches Obst.",
+   "len": 40,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0169",
+   "kind": "long_phrase",
+   "text": "Die Lehrerin erklärt die Regeln.",
+   "len": 32,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0170",
+   "kind": "long_phrase",
+   "text": "Wir haben lange geredet, das war schön.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0171",
+   "kind": "long_phrase",
+   "text": "Die Bahnfahrt nach München dauert vier Stunden.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0172",
+   "kind": "long_phrase",
+   "text": "Der Park ist bis 22 Uhr geöffnet.",
+   "len": 33,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0173",
+   "kind": "long_phrase",
+   "text": "Sie fährt jeden Tag mit dem Rad zur Arbeit.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0174",
+   "kind": "long_phrase",
+   "text": "Im Supermarkt gibt es Obst im Angebot.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0175",
+   "kind": "long_phrase",
+   "text": "Das Kind malt ein Bild aus Quedlinburg.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0176",
+   "kind": "long_phrase",
+   "text": "Wir haben das Zimmer um 15 Uhr bezogen.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0177",
+   "kind": "long_phrase",
+   "text": "Der Film ist ab 12 Jahren freigegeben.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0178",
+   "kind": "long_phrase",
+   "text": "Zieh dir eine Jacke an, es wird kalt.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0179",
+   "kind": "long_phrase",
+   "text": "Die Liste mit den Gewinnern hängt aus.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0180",
+   "kind": "long_phrase",
+   "text": "Kannst du bitte die Pflanzen gießen?",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0181",
+   "kind": "long_phrase",
+   "text": "Der Kunde bittet um einen Rückruf.",
+   "len": 34,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0182",
+   "kind": "long_phrase",
+   "text": "Die Versicherung zahlt nur bei Meldung.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0183",
+   "kind": "long_phrase",
+   "text": "Der Preis steigt nächsten Monat um 5 %.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0184",
+   "kind": "long_phrase",
+   "text": "Bitte nicht vergessen: Dienstag ist Mülltag.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0185",
+   "kind": "long_phrase",
+   "text": "Das Museum zeigt eine Ausstellung über Yoga.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0186",
+   "kind": "long_phrase",
+   "text": "Ich lese jeden Tag zehn Minuten lang.",
+   "len": 37,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0187",
+   "kind": "long_phrase",
+   "text": "Der Bürgermeister eröffnet das Bad.",
+   "len": 35,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0188",
+   "kind": "long_phrase",
+   "text": "Die Jungs haben Fußball gespielt.",
+   "len": 33,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0189",
+   "kind": "long_phrase",
+   "text": "Zu meinem Geburtstag wünsche ich mir ein Buch.",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0190",
+   "kind": "long_phrase",
+   "text": "Das Getränk kostet 1,50 € mit Pfand.",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0191",
+   "kind": "long_phrase",
+   "text": "Der Zug von Xanten fährt um 14:23 Uhr.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0192",
+   "kind": "long_phrase",
+   "text": "Im Sommer gibt es viele Feste in der Stadt.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0193",
+   "kind": "long_phrase",
+   "text": "Die Kollegen treffen sich um 12 Uhr.",
+   "len": 36,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0194",
+   "kind": "long_phrase",
+   "text": "Wer hat den Schlüssel? Ich finde ihn nicht.",
+   "len": 43,
+   "split": "eval"
+  },
+  {
+   "id": "de_lp_0195",
+   "kind": "long_phrase",
+   "text": "Bitte bring mir beim nächsten Mal Eier mit.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0196",
+   "kind": "long_phrase",
+   "text": "Der Plan steht: Wandern am Samstag, Ruhe am Sonntag.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0197",
+   "kind": "long_phrase",
+   "text": "Die Polizei hat den Unfall aufgenommen.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0198",
+   "kind": "long_phrase",
+   "text": "Mein Name steht auf der Liste, nicht meine Adresse.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0199",
+   "kind": "long_phrase",
+   "text": "Der Chef möchte bis Freitag eine Liste.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "de_lp_0200",
+   "kind": "long_phrase",
+   "text": "Zum Schluss gibt es noch ein Glas Sekt!",
+   "len": 39,
+   "split": "train"
+  }
+ ],
+ "eval_anchor": [
+  {
+   "id": "de_ea_01",
+   "kind": "short_phrase",
+   "text": "Verbindung getrennt",
+   "len": 19,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "de_ea_02",
+   "kind": "short_phrase",
+   "text": "Passwort vergessen?",
+   "len": 19,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "de_ea_03",
+   "kind": "short_phrase",
+   "text": "Vorstellungsgespräch 14:00",
+   "len": 26,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "de_ea_04",
+   "kind": "short_phrase",
+   "text": "Stromzähler ablesen",
+   "len": 19,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "de_ea_05",
+   "kind": "short_phrase",
+   "text": "Leihfahrrad für 2 Stunden",
+   "len": 25,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "de_ea_06",
+   "kind": "short_phrase",
+   "text": "Sprechstunde um 8:30",
+   "len": 20,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "de_ea_07",
+   "kind": "short_phrase",
+   "text": "Pausenbrot nicht vergessen",
+   "len": 26,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "de_ea_08",
+   "kind": "short_phrase",
+   "text": "Vorsorge am 12.09.",
+   "len": 18,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "de_ea_09",
+   "kind": "short_phrase",
+   "text": "Schichtplan für Mai",
+   "len": 19,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "de_ea_10",
+   "kind": "short_phrase",
+   "text": "Wortschatz: 20 neue Wörter",
+   "len": 26,
+   "split": "eval_anchor"
+  }
+ ]
+}

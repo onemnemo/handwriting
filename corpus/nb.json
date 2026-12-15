@@ -1,0 +1,8829 @@
+{
+ "lang": "nb",
+ "version": "1.0",
+ "label": "Norsk (bokmål)",
+ "items": [
+  {
+   "id": "nb_w_0001",
+   "kind": "word",
+   "text": "hjem",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0002",
+   "kind": "word",
+   "text": "skole",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0003",
+   "kind": "word",
+   "text": "jobb",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0004",
+   "kind": "word",
+   "text": "vær",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0005",
+   "kind": "word",
+   "text": "handle",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0006",
+   "kind": "word",
+   "text": "kaffe",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0007",
+   "kind": "word",
+   "text": "brød",
+   "len": 4,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0008",
+   "kind": "word",
+   "text": "kjøtt",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0009",
+   "kind": "word",
+   "text": "fisk",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0010",
+   "kind": "word",
+   "text": "grønnsaker",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0011",
+   "kind": "word",
+   "text": "banan",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0012",
+   "kind": "word",
+   "text": "lunsj",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0013",
+   "kind": "word",
+   "text": "middag",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0014",
+   "kind": "word",
+   "text": "frokost",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0015",
+   "kind": "word",
+   "text": "suppe",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0016",
+   "kind": "word",
+   "text": "saft",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0017",
+   "kind": "word",
+   "text": "kopp",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0018",
+   "kind": "word",
+   "text": "tallerken",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0019",
+   "kind": "word",
+   "text": "kjøkken",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0020",
+   "kind": "word",
+   "text": "stue",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0021",
+   "kind": "word",
+   "text": "soverom",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0022",
+   "kind": "word",
+   "text": "bad",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0023",
+   "kind": "word",
+   "text": "dusj",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0024",
+   "kind": "word",
+   "text": "vaskemaskin",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0025",
+   "kind": "word",
+   "text": "støvsuger",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0026",
+   "kind": "word",
+   "text": "oppvask",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0027",
+   "kind": "word",
+   "text": "søppel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0028",
+   "kind": "word",
+   "text": "nøkkel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0029",
+   "kind": "word",
+   "text": "dør",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0030",
+   "kind": "word",
+   "text": "vindu",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0031",
+   "kind": "word",
+   "text": "gardin",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0032",
+   "kind": "word",
+   "text": "lampe",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0033",
+   "kind": "word",
+   "text": "bord",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0034",
+   "kind": "word",
+   "text": "pute",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0035",
+   "kind": "word",
+   "text": "telefon",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0036",
+   "kind": "word",
+   "text": "batteri",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0037",
+   "kind": "word",
+   "text": "skjerm",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0038",
+   "kind": "word",
+   "text": "tastatur",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0039",
+   "kind": "word",
+   "text": "nettverk",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0040",
+   "kind": "word",
+   "text": "passord",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0041",
+   "kind": "word",
+   "text": "oppdatering",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0042",
+   "kind": "word",
+   "text": "nedlasting",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0043",
+   "kind": "word",
+   "text": "kalender",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0044",
+   "kind": "word",
+   "text": "påminnelse",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0045",
+   "kind": "word",
+   "text": "møte",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0046",
+   "kind": "word",
+   "text": "prosjekt",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0047",
+   "kind": "word",
+   "text": "frist",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0048",
+   "kind": "word",
+   "text": "oppgave",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0049",
+   "kind": "word",
+   "text": "eksamen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0050",
+   "kind": "word",
+   "text": "huskeliste",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0051",
+   "kind": "word",
+   "text": "kjøpeliste",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0052",
+   "kind": "word",
+   "text": "sjekk",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0053",
+   "kind": "word",
+   "text": "ferdig",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0054",
+   "kind": "word",
+   "text": "kanskje",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0055",
+   "kind": "word",
+   "text": "gjerne",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0056",
+   "kind": "word",
+   "text": "unnskyld",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0057",
+   "kind": "word",
+   "text": "morgen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0058",
+   "kind": "word",
+   "text": "kveld",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0059",
+   "kind": "word",
+   "text": "måned",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0060",
+   "kind": "word",
+   "text": "helg",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0061",
+   "kind": "word",
+   "text": "ferie",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0062",
+   "kind": "word",
+   "text": "sommer",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0063",
+   "kind": "word",
+   "text": "vinter",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0064",
+   "kind": "word",
+   "text": "høst",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0065",
+   "kind": "word",
+   "text": "vår",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0066",
+   "kind": "word",
+   "text": "snø",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0067",
+   "kind": "word",
+   "text": "vind",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0068",
+   "kind": "word",
+   "text": "tåke",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0069",
+   "kind": "word",
+   "text": "varm",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0070",
+   "kind": "word",
+   "text": "sulten",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0071",
+   "kind": "word",
+   "text": "trøtt",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0072",
+   "kind": "word",
+   "text": "glad",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0073",
+   "kind": "word",
+   "text": "billig",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0074",
+   "kind": "word",
+   "text": "dyr",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0075",
+   "kind": "word",
+   "text": "gammel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0076",
+   "kind": "word",
+   "text": "tung",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0077",
+   "kind": "word",
+   "text": "fin",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0078",
+   "kind": "word",
+   "text": "stygg",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0079",
+   "kind": "word",
+   "text": "dårlig",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0080",
+   "kind": "word",
+   "text": "alltid",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0081",
+   "kind": "word",
+   "text": "aldri",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0082",
+   "kind": "word",
+   "text": "ofte",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0083",
+   "kind": "word",
+   "text": "hver",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0084",
+   "kind": "word",
+   "text": "hvor",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0085",
+   "kind": "word",
+   "text": "når",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0086",
+   "kind": "word",
+   "text": "hvorfor",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0087",
+   "kind": "word",
+   "text": "hvordan",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0088",
+   "kind": "word",
+   "text": "hvem",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0089",
+   "kind": "word",
+   "text": "hva",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0090",
+   "kind": "word",
+   "text": "jeg",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0091",
+   "kind": "word",
+   "text": "også",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0092",
+   "kind": "word",
+   "text": "bare",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0093",
+   "kind": "word",
+   "text": "her",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0094",
+   "kind": "word",
+   "text": "frem",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0095",
+   "kind": "word",
+   "text": "bak",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0096",
+   "kind": "word",
+   "text": "foran",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0097",
+   "kind": "word",
+   "text": "buss",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0098",
+   "kind": "word",
+   "text": "sykkel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0099",
+   "kind": "word",
+   "text": "bil",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0100",
+   "kind": "word",
+   "text": "fly",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0101",
+   "kind": "word",
+   "text": "park",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0102",
+   "kind": "word",
+   "text": "bibliotek",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0103",
+   "kind": "word",
+   "text": "bank",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0104",
+   "kind": "word",
+   "text": "post",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0105",
+   "kind": "word",
+   "text": "apotek",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0106",
+   "kind": "word",
+   "text": "sykehus",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0107",
+   "kind": "word",
+   "text": "butikk",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0108",
+   "kind": "word",
+   "text": "bakeri",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0109",
+   "kind": "word",
+   "text": "frisør",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0110",
+   "kind": "word",
+   "text": "bane",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0111",
+   "kind": "word",
+   "text": "stasjon",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0112",
+   "kind": "word",
+   "text": "perrong",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0113",
+   "kind": "word",
+   "text": "billett",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0114",
+   "kind": "word",
+   "text": "postnummer",
+   "len": 10,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0115",
+   "kind": "word",
+   "text": "heis",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0116",
+   "kind": "word",
+   "text": "trapp",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0117",
+   "kind": "word",
+   "text": "kjeller",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0118",
+   "kind": "word",
+   "text": "loft",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0119",
+   "kind": "word",
+   "text": "garasje",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0120",
+   "kind": "word",
+   "text": "hage",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0121",
+   "kind": "word",
+   "text": "balkong",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0122",
+   "kind": "word",
+   "text": "gjerde",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0123",
+   "kind": "word",
+   "text": "postkasse",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0124",
+   "kind": "word",
+   "text": "ekstra",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0125",
+   "kind": "word",
+   "text": "eksempel",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0126",
+   "kind": "word",
+   "text": "taxi",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0127",
+   "kind": "word",
+   "text": "quiz",
+   "len": 4,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0128",
+   "kind": "word",
+   "text": "quinoa",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0129",
+   "kind": "word",
+   "text": "squash",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0130",
+   "kind": "word",
+   "text": "aquapark",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0131",
+   "kind": "word",
+   "text": "quota",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0132",
+   "kind": "word",
+   "text": "wok",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0133",
+   "kind": "word",
+   "text": "watt",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0134",
+   "kind": "word",
+   "text": "web",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0135",
+   "kind": "word",
+   "text": "workshop",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0136",
+   "kind": "word",
+   "text": "wienerbrød",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0137",
+   "kind": "word",
+   "text": "pizza",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0138",
+   "kind": "word",
+   "text": "zebra",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0139",
+   "kind": "word",
+   "text": "zoo",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0140",
+   "kind": "word",
+   "text": "chili",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0141",
+   "kind": "word",
+   "text": "cola",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0142",
+   "kind": "word",
+   "text": "computer",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0143",
+   "kind": "word",
+   "text": "cm",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0144",
+   "kind": "word",
+   "text": "cd",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0145",
+   "kind": "word",
+   "text": "lære",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0146",
+   "kind": "word",
+   "text": "bære",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0147",
+   "kind": "word",
+   "text": "være",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0148",
+   "kind": "word",
+   "text": "klær",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0149",
+   "kind": "word",
+   "text": "kjæreste",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0150",
+   "kind": "word",
+   "text": "øl",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0151",
+   "kind": "word",
+   "text": "øre",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0152",
+   "kind": "word",
+   "text": "bøker",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0153",
+   "kind": "word",
+   "text": "tøy",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0154",
+   "kind": "word",
+   "text": "gøy",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0155",
+   "kind": "word",
+   "text": "høy",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0156",
+   "kind": "word",
+   "text": "lys",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0157",
+   "kind": "word",
+   "text": "rød",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0158",
+   "kind": "word",
+   "text": "grønn",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0159",
+   "kind": "word",
+   "text": "blå",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0160",
+   "kind": "word",
+   "text": "hvit",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0161",
+   "kind": "word",
+   "text": "svart",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0162",
+   "kind": "word",
+   "text": "gul",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0163",
+   "kind": "word",
+   "text": "brun",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0164",
+   "kind": "word",
+   "text": "grå",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0165",
+   "kind": "word",
+   "text": "jakke",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0166",
+   "kind": "word",
+   "text": "bukse",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0167",
+   "kind": "word",
+   "text": "skjorte",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0168",
+   "kind": "word",
+   "text": "sokker",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0169",
+   "kind": "word",
+   "text": "hatt",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0170",
+   "kind": "word",
+   "text": "votter",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0171",
+   "kind": "word",
+   "text": "belte",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0172",
+   "kind": "word",
+   "text": "veske",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0173",
+   "kind": "word",
+   "text": "koffert",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0174",
+   "kind": "word",
+   "text": "visum",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0175",
+   "kind": "word",
+   "text": "kredittkort",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0176",
+   "kind": "word",
+   "text": "debetkort",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0177",
+   "kind": "word",
+   "text": "kontanter",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0178",
+   "kind": "word",
+   "text": "pengeautomat",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0179",
+   "kind": "word",
+   "text": "valuta",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0180",
+   "kind": "word",
+   "text": "gå",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0181",
+   "kind": "word",
+   "text": "stå",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0182",
+   "kind": "word",
+   "text": "skrive",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0183",
+   "kind": "word",
+   "text": "sove",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0184",
+   "kind": "word",
+   "text": "spise",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0185",
+   "kind": "word",
+   "text": "drikke",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0186",
+   "kind": "word",
+   "text": "vaske",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0187",
+   "kind": "word",
+   "text": "rydde",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0188",
+   "kind": "word",
+   "text": "løpe",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0189",
+   "kind": "word",
+   "text": "svømme",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0190",
+   "kind": "word",
+   "text": "hoste",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0191",
+   "kind": "word",
+   "text": "feber",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0192",
+   "kind": "word",
+   "text": "hode",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0193",
+   "kind": "word",
+   "text": "rygg",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0194",
+   "kind": "word",
+   "text": "knær",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0195",
+   "kind": "word",
+   "text": "hånd",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0196",
+   "kind": "word",
+   "text": "fot",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0197",
+   "kind": "word",
+   "text": "hals",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0198",
+   "kind": "word",
+   "text": "resept",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0199",
+   "kind": "word",
+   "text": "medisin",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0200",
+   "kind": "word",
+   "text": "tablett",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0201",
+   "kind": "word",
+   "text": "plaster",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0202",
+   "kind": "word",
+   "text": "bandasje",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0203",
+   "kind": "word",
+   "text": "vaksine",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0204",
+   "kind": "word",
+   "text": "blodprøve",
+   "len": 9,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0205",
+   "kind": "word",
+   "text": "røntgen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0206",
+   "kind": "word",
+   "text": "legevakt",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0207",
+   "kind": "word",
+   "text": "ambulanse",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0208",
+   "kind": "word",
+   "text": "fotball",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0209",
+   "kind": "word",
+   "text": "håndball",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0210",
+   "kind": "word",
+   "text": "golf",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0211",
+   "kind": "word",
+   "text": "trening",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0212",
+   "kind": "word",
+   "text": "kamp",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0213",
+   "kind": "word",
+   "text": "mål",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0214",
+   "kind": "word",
+   "text": "poeng",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0215",
+   "kind": "word",
+   "text": "uavgjort",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0216",
+   "kind": "word",
+   "text": "fil",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0217",
+   "kind": "word",
+   "text": "mappe",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0218",
+   "kind": "word",
+   "text": "server",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0219",
+   "kind": "word",
+   "text": "sikkerhet",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0220",
+   "kind": "word",
+   "text": "feilmelding",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0221",
+   "kind": "word",
+   "text": "tilkobling",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0222",
+   "kind": "word",
+   "text": "bluetooth",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0223",
+   "kind": "word",
+   "text": "hodetelefoner",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0224",
+   "kind": "word",
+   "text": "høyttaler",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0225",
+   "kind": "word",
+   "text": "kamera",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0226",
+   "kind": "word",
+   "text": "bilde",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0227",
+   "kind": "word",
+   "text": "video",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0228",
+   "kind": "word",
+   "text": "lyd",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0229",
+   "kind": "word",
+   "text": "musikk",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0230",
+   "kind": "word",
+   "text": "spilleliste",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0231",
+   "kind": "word",
+   "text": "pasta",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0232",
+   "kind": "word",
+   "text": "potet",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0233",
+   "kind": "word",
+   "text": "løk",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0234",
+   "kind": "word",
+   "text": "gulrot",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0235",
+   "kind": "word",
+   "text": "agurk",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0236",
+   "kind": "word",
+   "text": "tomat",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0237",
+   "kind": "word",
+   "text": "paprika",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0238",
+   "kind": "word",
+   "text": "sjokolade",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0239",
+   "kind": "word",
+   "text": "sukker",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0240",
+   "kind": "word",
+   "text": "smør",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0241",
+   "kind": "word",
+   "text": "fløte",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0242",
+   "kind": "word",
+   "text": "yoghurt",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0243",
+   "kind": "word",
+   "text": "havregrøt",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0244",
+   "kind": "word",
+   "text": "pannekake",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0245",
+   "kind": "word",
+   "text": "vaffel",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0246",
+   "kind": "word",
+   "text": "bolle",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0247",
+   "kind": "word",
+   "text": "ulv",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0248",
+   "kind": "word",
+   "text": "hval",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0249",
+   "kind": "word",
+   "text": "fugl",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0250",
+   "kind": "word",
+   "text": "hund",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0251",
+   "kind": "word",
+   "text": "hest",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0252",
+   "kind": "word",
+   "text": "sau",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0253",
+   "kind": "word",
+   "text": "høne",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0254",
+   "kind": "word",
+   "text": "på",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0255",
+   "kind": "word",
+   "text": "låne",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0256",
+   "kind": "word",
+   "text": "såpe",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0257",
+   "kind": "word",
+   "text": "Inngang",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0258",
+   "kind": "word",
+   "text": "Utgang",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0259",
+   "kind": "word",
+   "text": "Nødutgang",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0260",
+   "kind": "word",
+   "text": "Resepsjon",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0261",
+   "kind": "word",
+   "text": "Parkering",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0262",
+   "kind": "word",
+   "text": "Toalett",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0263",
+   "kind": "word",
+   "text": "Kafé",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0264",
+   "kind": "word",
+   "text": "Pakke",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0265",
+   "kind": "word",
+   "text": "Retur",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0266",
+   "kind": "word",
+   "text": "Levering",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0267",
+   "kind": "word",
+   "text": "Faktura",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0268",
+   "kind": "word",
+   "text": "Lønn",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0269",
+   "kind": "word",
+   "text": "Skatt",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0270",
+   "kind": "word",
+   "text": "Forsikring",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0271",
+   "kind": "word",
+   "text": "Strøm",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0272",
+   "kind": "word",
+   "text": "Internett",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0273",
+   "kind": "word",
+   "text": "Abonnement",
+   "len": 10,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0274",
+   "kind": "word",
+   "text": "Gebyr",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0275",
+   "kind": "word",
+   "text": "Rabatt",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0276",
+   "kind": "word",
+   "text": "Tilbud",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0277",
+   "kind": "word",
+   "text": "Varsel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0278",
+   "kind": "word",
+   "text": "Advarsel",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0279",
+   "kind": "word",
+   "text": "Feil",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0280",
+   "kind": "word",
+   "text": "Lagre",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0281",
+   "kind": "word",
+   "text": "Slett",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0282",
+   "kind": "word",
+   "text": "Avbryt",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0283",
+   "kind": "word",
+   "text": "Søk",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0284",
+   "kind": "word",
+   "text": "Innstillinger",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0285",
+   "kind": "word",
+   "text": "Personvern",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0286",
+   "kind": "word",
+   "text": "Språk",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0287",
+   "kind": "word",
+   "text": "Tema",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0288",
+   "kind": "word",
+   "text": "Åpent",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0289",
+   "kind": "word",
+   "text": "Åpne",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0290",
+   "kind": "word",
+   "text": "Stengt",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0291",
+   "kind": "word",
+   "text": "Ærlig",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0292",
+   "kind": "word",
+   "text": "Ære",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0293",
+   "kind": "word",
+   "text": "Ærend",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0294",
+   "kind": "word",
+   "text": "Æsj",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0295",
+   "kind": "word",
+   "text": "Ønske",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0296",
+   "kind": "word",
+   "text": "Ørn",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0297",
+   "kind": "word",
+   "text": "Høyre",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0298",
+   "kind": "word",
+   "text": "Venstre",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0299",
+   "kind": "word",
+   "text": "Nyhet",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0300",
+   "kind": "word",
+   "text": "Vellykket",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0301",
+   "kind": "word",
+   "text": "Mandag",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0302",
+   "kind": "word",
+   "text": "Tirsdag",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0303",
+   "kind": "word",
+   "text": "Onsdag",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0304",
+   "kind": "word",
+   "text": "Torsdag",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0305",
+   "kind": "word",
+   "text": "Fredag",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0306",
+   "kind": "word",
+   "text": "Lørdag",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0307",
+   "kind": "word",
+   "text": "Søndag",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0308",
+   "kind": "word",
+   "text": "Januar",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0309",
+   "kind": "word",
+   "text": "Februar",
+   "len": 7,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0310",
+   "kind": "word",
+   "text": "Mars",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0311",
+   "kind": "word",
+   "text": "April",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0312",
+   "kind": "word",
+   "text": "Juni",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0313",
+   "kind": "word",
+   "text": "Juli",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0314",
+   "kind": "word",
+   "text": "August",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0315",
+   "kind": "word",
+   "text": "September",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0316",
+   "kind": "word",
+   "text": "Oktober",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0317",
+   "kind": "word",
+   "text": "November",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0318",
+   "kind": "word",
+   "text": "Desember",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0319",
+   "kind": "word",
+   "text": "Kjøp",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0320",
+   "kind": "word",
+   "text": "Salg",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0321",
+   "kind": "word",
+   "text": "Kvittering",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0322",
+   "kind": "word",
+   "text": "Hei",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0323",
+   "kind": "word",
+   "text": "Velkommen",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0324",
+   "kind": "word",
+   "text": "Gratis",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0325",
+   "kind": "word",
+   "text": "Opptatt",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0326",
+   "kind": "word",
+   "text": "Reservert",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0327",
+   "kind": "word",
+   "text": "Kø",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0328",
+   "kind": "word",
+   "text": "Vent",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0329",
+   "kind": "word",
+   "text": "Start",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0330",
+   "kind": "word",
+   "text": "Stopp",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0331",
+   "kind": "word",
+   "text": "Pause",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0332",
+   "kind": "word",
+   "text": "Lukk",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0333",
+   "kind": "word",
+   "text": "Send",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0334",
+   "kind": "word",
+   "text": "Del",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0335",
+   "kind": "word",
+   "text": "Kopier",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0336",
+   "kind": "word",
+   "text": "Nei!",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0337",
+   "kind": "word",
+   "text": "Hurra!",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0338",
+   "kind": "word",
+   "text": "Yngve",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0339",
+   "kind": "word",
+   "text": "Ylva",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0340",
+   "kind": "word",
+   "text": "Yoga",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0341",
+   "kind": "word",
+   "text": "Johan",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0342",
+   "kind": "word",
+   "text": "Julie",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0343",
+   "kind": "word",
+   "text": "Jørgen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0344",
+   "kind": "word",
+   "text": "Vegard",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0345",
+   "kind": "word",
+   "text": "Vilde",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0346",
+   "kind": "word",
+   "text": "Sigrid",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0347",
+   "kind": "word",
+   "text": "Mikkel",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0348",
+   "kind": "word",
+   "text": "Kari",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0349",
+   "kind": "word",
+   "text": "Oslo",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0350",
+   "kind": "word",
+   "text": "Bergen",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0351",
+   "kind": "word",
+   "text": "Trondheim",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0352",
+   "kind": "word",
+   "text": "Tromsø",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0353",
+   "kind": "word",
+   "text": "Stavanger",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0354",
+   "kind": "word",
+   "text": "Ålesund",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0355",
+   "kind": "word",
+   "text": "Drammen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0356",
+   "kind": "word",
+   "text": "Kristiansand",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0357",
+   "kind": "word",
+   "text": "Bodø",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0358",
+   "kind": "word",
+   "text": "Hamar",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0359",
+   "kind": "word",
+   "text": "Lillehammer",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0360",
+   "kind": "word",
+   "text": "Gjøvik",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0361",
+   "kind": "word",
+   "text": "Narvik",
+   "len": 6,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0362",
+   "kind": "word",
+   "text": "Molde",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0363",
+   "kind": "word",
+   "text": "Halden",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0364",
+   "kind": "word",
+   "text": "Sandnes",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0365",
+   "kind": "word",
+   "text": "Skien",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0366",
+   "kind": "word",
+   "text": "Larvik",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0367",
+   "kind": "word",
+   "text": "Arendal",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0368",
+   "kind": "word",
+   "text": "Haugesund",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0369",
+   "kind": "word",
+   "text": "Kongsberg",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0370",
+   "kind": "word",
+   "text": "Lørenskog",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0371",
+   "kind": "word",
+   "text": "Fredrikstad",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0372",
+   "kind": "word",
+   "text": "Sarpsborg",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0373",
+   "kind": "word",
+   "text": "Hønefoss",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0374",
+   "kind": "word",
+   "text": "Egersund",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0375",
+   "kind": "word",
+   "text": "Vadsø",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0376",
+   "kind": "word",
+   "text": "Kirkenes",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0377",
+   "kind": "word",
+   "text": "Svolvær",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0378",
+   "kind": "word",
+   "text": "Østfold",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0379",
+   "kind": "word",
+   "text": "Ørsta",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0380",
+   "kind": "word",
+   "text": "Årnes",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0381",
+   "kind": "word",
+   "text": "Gardermoen",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0382",
+   "kind": "word",
+   "text": "Fornebu",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0383",
+   "kind": "word",
+   "text": "Sandvika",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0384",
+   "kind": "word",
+   "text": "Majorstuen",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0385",
+   "kind": "word",
+   "text": "Frogner",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0386",
+   "kind": "word",
+   "text": "Tøyen",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0387",
+   "kind": "word",
+   "text": "Nydalen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0388",
+   "kind": "word",
+   "text": "Lysaker",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0389",
+   "kind": "word",
+   "text": "Asker",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0390",
+   "kind": "word",
+   "text": "Bærum",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0391",
+   "kind": "word",
+   "text": "Lillestrøm",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0392",
+   "kind": "word",
+   "text": "Kolbotn",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0393",
+   "kind": "word",
+   "text": "Moss",
+   "len": 4,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0394",
+   "kind": "word",
+   "text": "Elverum",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0395",
+   "kind": "word",
+   "text": "Steinkjer",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0396",
+   "kind": "word",
+   "text": "Mosjøen",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0397",
+   "kind": "word",
+   "text": "Harstad",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0398",
+   "kind": "word",
+   "text": "Hammerfest",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0399",
+   "kind": "word",
+   "text": "Honningsvåg",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0400",
+   "kind": "word",
+   "text": "Brumunddal",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0401",
+   "kind": "word",
+   "text": "Geilo",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0402",
+   "kind": "word",
+   "text": "Voss",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0403",
+   "kind": "word",
+   "text": "Flåm",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0404",
+   "kind": "word",
+   "text": "Sogndal",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0405",
+   "kind": "word",
+   "text": "Florø",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0406",
+   "kind": "word",
+   "text": "Førde",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0407",
+   "kind": "word",
+   "text": "Bryne",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0408",
+   "kind": "word",
+   "text": "Hardanger",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0409",
+   "kind": "word",
+   "text": "Vestfold",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0410",
+   "kind": "word",
+   "text": "Telemark",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0411",
+   "kind": "word",
+   "text": "Agder",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0412",
+   "kind": "word",
+   "text": "Rogaland",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0413",
+   "kind": "word",
+   "text": "Hedmark",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0414",
+   "kind": "word",
+   "text": "Nordland",
+   "len": 8,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0415",
+   "kind": "word",
+   "text": "Finnmark",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0416",
+   "kind": "word",
+   "text": "Troms",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0417",
+   "kind": "word",
+   "text": "Trøndelag",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0418",
+   "kind": "word",
+   "text": "Helgeland",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0419",
+   "kind": "word",
+   "text": "Lofoten",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0420",
+   "kind": "word",
+   "text": "Senja",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0421",
+   "kind": "word",
+   "text": "Romerike",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0422",
+   "kind": "word",
+   "text": "Hvaler",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0423",
+   "kind": "word",
+   "text": "Qatar",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0424",
+   "kind": "word",
+   "text": "Norge",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0425",
+   "kind": "word",
+   "text": "Sverige",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0426",
+   "kind": "word",
+   "text": "Danmark",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0427",
+   "kind": "word",
+   "text": "Finland",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0428",
+   "kind": "word",
+   "text": "Spania",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0429",
+   "kind": "word",
+   "text": "Tyskland",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0430",
+   "kind": "word",
+   "text": "Frankrike",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0431",
+   "kind": "word",
+   "text": "Italia",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0432",
+   "kind": "word",
+   "text": "Japan",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0433",
+   "kind": "word",
+   "text": "Jæren",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0434",
+   "kind": "word",
+   "text": "Jeløya",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0435",
+   "kind": "word",
+   "text": "Jessheim",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0436",
+   "kind": "word",
+   "text": "PDF",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0437",
+   "kind": "word",
+   "text": "URL",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0438",
+   "kind": "word",
+   "text": "TODO",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0439",
+   "kind": "word",
+   "text": "NAV",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0440",
+   "kind": "word",
+   "text": "NSB",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0441",
+   "kind": "word",
+   "text": "MVA",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0442",
+   "kind": "word",
+   "text": "SMS",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0443",
+   "kind": "word",
+   "text": "GPS",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0444",
+   "kind": "word",
+   "text": "USB",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0445",
+   "kind": "word",
+   "text": "MP3",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0446",
+   "kind": "word",
+   "text": "JPG",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0447",
+   "kind": "word",
+   "text": "HTML",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0448",
+   "kind": "word",
+   "text": "IT",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0449",
+   "kind": "word",
+   "text": "CV",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0450",
+   "kind": "word",
+   "text": "DVD",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0451",
+   "kind": "word",
+   "text": "LED",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0452",
+   "kind": "word",
+   "text": "SIM",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0453",
+   "kind": "word",
+   "text": "PIN",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0454",
+   "kind": "word",
+   "text": "PC",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0455",
+   "kind": "word",
+   "text": "OSL",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0456",
+   "kind": "word",
+   "text": "BGO",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0457",
+   "kind": "word",
+   "text": "TRD",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0458",
+   "kind": "word",
+   "text": "EU",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0459",
+   "kind": "word",
+   "text": "FN",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0460",
+   "kind": "word",
+   "text": "ID",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0461",
+   "kind": "word",
+   "text": "NRK",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0462",
+   "kind": "word",
+   "text": "DNB",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0463",
+   "kind": "word",
+   "text": "NTNU",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0464",
+   "kind": "word",
+   "text": "SAS",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0465",
+   "kind": "word",
+   "text": "iOS",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0466",
+   "kind": "word",
+   "text": "Android",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0467",
+   "kind": "word",
+   "text": "Excel",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0468",
+   "kind": "word",
+   "text": "CEO",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0469",
+   "kind": "word",
+   "text": "kl.",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0470",
+   "kind": "word",
+   "text": "ca.",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0471",
+   "kind": "word",
+   "text": "f.eks.",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0472",
+   "kind": "word",
+   "text": "bl.a.",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0473",
+   "kind": "word",
+   "text": "m.m.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0474",
+   "kind": "word",
+   "text": "osv.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0475",
+   "kind": "word",
+   "text": "mfl.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0476",
+   "kind": "word",
+   "text": "etc.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0477",
+   "kind": "word",
+   "text": "dvs.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0478",
+   "kind": "word",
+   "text": "inkl.",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0479",
+   "kind": "word",
+   "text": "tlf.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0480",
+   "kind": "word",
+   "text": "nr.",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0481",
+   "kind": "word",
+   "text": "adr.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0482",
+   "kind": "word",
+   "text": "stk.",
+   "len": 4,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0483",
+   "kind": "word",
+   "text": "c/o",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0484",
+   "kind": "word",
+   "text": "A/S",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0485",
+   "kind": "word",
+   "text": "p.g.a.",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0486",
+   "kind": "word",
+   "text": "kst.",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0487",
+   "kind": "word",
+   "text": "t.o.m.",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0488",
+   "kind": "word",
+   "text": "QR",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0489",
+   "kind": "word",
+   "text": "QA",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0490",
+   "kind": "word",
+   "text": "QWERTY",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0491",
+   "kind": "word",
+   "text": "WC",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0492",
+   "kind": "word",
+   "text": "WWF",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0493",
+   "kind": "word",
+   "text": "WWW",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0494",
+   "kind": "word",
+   "text": "XL",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0495",
+   "kind": "word",
+   "text": "XS",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0496",
+   "kind": "word",
+   "text": "XXL",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0497",
+   "kind": "word",
+   "text": "CO2",
+   "len": 3,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0498",
+   "kind": "word",
+   "text": "CE",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0499",
+   "kind": "word",
+   "text": "ZIP",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0500",
+   "kind": "word",
+   "text": "ZONE",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0501",
+   "kind": "word",
+   "text": "Zeta",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0502",
+   "kind": "word",
+   "text": "Wi-Fi",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0503",
+   "kind": "word",
+   "text": "e-post",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0504",
+   "kind": "word",
+   "text": "sms-kode",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0505",
+   "kind": "word",
+   "text": "nett-bank",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0506",
+   "kind": "word",
+   "text": "dør-klokke",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0507",
+   "kind": "word",
+   "text": "hjem-kontor",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0508",
+   "kind": "word",
+   "text": "fri-tid",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0509",
+   "kind": "word",
+   "text": "lav-pris",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0510",
+   "kind": "word",
+   "text": "gjør-det-selv",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0511",
+   "kind": "word",
+   "text": "skog-tur",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0512",
+   "kind": "word",
+   "text": "fjell-tur",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0513",
+   "kind": "word",
+   "text": "sykkel-tur",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0514",
+   "kind": "word",
+   "text": "strand-tur",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0515",
+   "kind": "word",
+   "text": "bok-klubb",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0516",
+   "kind": "word",
+   "text": "kake-kurs",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0517",
+   "kind": "word",
+   "text": "mini-golf",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0518",
+   "kind": "word",
+   "text": "vin-kjeller",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0519",
+   "kind": "word",
+   "text": "tog-billett",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0520",
+   "kind": "word",
+   "text": "bil-verksted",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0521",
+   "kind": "word",
+   "text": "tann-lege",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0522",
+   "kind": "word",
+   "text": "bok-hylle",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0523",
+   "kind": "word",
+   "text": "lys-bryter",
+   "len": 10,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0524",
+   "kind": "word",
+   "text": "sofa-bord",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0525",
+   "kind": "word",
+   "text": "vann-flaske",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0526",
+   "kind": "word",
+   "text": "varme-pumpe",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0527",
+   "kind": "word",
+   "text": "sol-krem",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0528",
+   "kind": "word",
+   "text": "hund-lufting",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0529",
+   "kind": "word",
+   "text": "mobil-lader",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0530",
+   "kind": "word",
+   "text": "smart-klokke",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0531",
+   "kind": "word",
+   "text": "QR-kode",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0532",
+   "kind": "word",
+   "text": "X-ray",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0533",
+   "kind": "word",
+   "text": "bil-leie",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0534",
+   "kind": "word",
+   "text": "kjøre-skole",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0535",
+   "kind": "word",
+   "text": "arbeids-dag",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0536",
+   "kind": "word",
+   "text": "Det'e",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0537",
+   "kind": "word",
+   "text": "Har'u",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0538",
+   "kind": "word",
+   "text": "Vil'u",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0539",
+   "kind": "word",
+   "text": "Kan'u",
+   "len": 5,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0540",
+   "kind": "word",
+   "text": "Hans'",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0541",
+   "kind": "word",
+   "text": "Ola's",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0542",
+   "kind": "word",
+   "text": "Anne's",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0543",
+   "kind": "word",
+   "text": "Lars'",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0544",
+   "kind": "word",
+   "text": "Marit's",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0545",
+   "kind": "word",
+   "text": "Sindre's",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0546",
+   "kind": "word",
+   "text": "0",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0547",
+   "kind": "word",
+   "text": "1",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0548",
+   "kind": "word",
+   "text": "2",
+   "len": 1,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0549",
+   "kind": "word",
+   "text": "3",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0550",
+   "kind": "word",
+   "text": "4",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0551",
+   "kind": "word",
+   "text": "5",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0552",
+   "kind": "word",
+   "text": "6",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0553",
+   "kind": "word",
+   "text": "7",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0554",
+   "kind": "word",
+   "text": "8",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0555",
+   "kind": "word",
+   "text": "9",
+   "len": 1,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0556",
+   "kind": "word",
+   "text": "10",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0557",
+   "kind": "word",
+   "text": "11",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0558",
+   "kind": "word",
+   "text": "12",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0559",
+   "kind": "word",
+   "text": "13",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0560",
+   "kind": "word",
+   "text": "14",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0561",
+   "kind": "word",
+   "text": "15",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0562",
+   "kind": "word",
+   "text": "20",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0563",
+   "kind": "word",
+   "text": "25",
+   "len": 2,
+   "split": "eval"
+  },
+  {
+   "id": "nb_w_0564",
+   "kind": "word",
+   "text": "30",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0565",
+   "kind": "word",
+   "text": "40",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0566",
+   "kind": "word",
+   "text": "50",
+   "len": 2,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0567",
+   "kind": "word",
+   "text": "100",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0568",
+   "kind": "word",
+   "text": "2024",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0569",
+   "kind": "word",
+   "text": "2025",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0570",
+   "kind": "word",
+   "text": "2026",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0571",
+   "kind": "word",
+   "text": "07:45",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0572",
+   "kind": "word",
+   "text": "09:00",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0573",
+   "kind": "word",
+   "text": "17:00",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0574",
+   "kind": "word",
+   "text": "14:30",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0575",
+   "kind": "word",
+   "text": "12:00",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0576",
+   "kind": "word",
+   "text": "20:15",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0577",
+   "kind": "word",
+   "text": "50%",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0578",
+   "kind": "word",
+   "text": "75%",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0579",
+   "kind": "word",
+   "text": "10%",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0580",
+   "kind": "word",
+   "text": "249,-",
+   "len": 5,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0581",
+   "kind": "word",
+   "text": "49,-",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0582",
+   "kind": "word",
+   "text": "99,-",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0583",
+   "kind": "word",
+   "text": "1,5",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0584",
+   "kind": "word",
+   "text": "0,75",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0585",
+   "kind": "word",
+   "text": "2,50",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0586",
+   "kind": "word",
+   "text": "km/t",
+   "len": 4,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0587",
+   "kind": "word",
+   "text": "m/s",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0588",
+   "kind": "word",
+   "text": "R&D",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0589",
+   "kind": "word",
+   "text": "(valgfri)",
+   "len": 9,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0590",
+   "kind": "word",
+   "text": "(mobil)",
+   "len": 7,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0591",
+   "kind": "word",
+   "text": "(hjem)",
+   "len": 6,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0592",
+   "kind": "word",
+   "text": "(kontor)",
+   "len": 8,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0593",
+   "kind": "word",
+   "text": "(1)",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0594",
+   "kind": "word",
+   "text": "(2)",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0595",
+   "kind": "word",
+   "text": "@example.no",
+   "len": 11,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0596",
+   "kind": "word",
+   "text": "+47",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0597",
+   "kind": "word",
+   "text": "2+2",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0598",
+   "kind": "word",
+   "text": "x=2",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0599",
+   "kind": "word",
+   "text": "3/4",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_w_0600",
+   "kind": "word",
+   "text": "1/2",
+   "len": 3,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0001",
+   "kind": "short_phrase",
+   "text": "Ring rørleggeren",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0002",
+   "kind": "short_phrase",
+   "text": "Tøm søppelkassen!",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0003",
+   "kind": "short_phrase",
+   "text": "Rydd opp i skuffen",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0004",
+   "kind": "short_phrase",
+   "text": "Kjøp nye lyspærer",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0005",
+   "kind": "short_phrase",
+   "text": "Fyll på saft i kannen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0006",
+   "kind": "short_phrase",
+   "text": "Lufte hunden kl. 07:45",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0007",
+   "kind": "short_phrase",
+   "text": "Bytt filter i ovnen",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0008",
+   "kind": "short_phrase",
+   "text": "Hent nøkkelen hos Kari",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0009",
+   "kind": "short_phrase",
+   "text": "Rengjør badet på lørdag",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0010",
+   "kind": "short_phrase",
+   "text": "Ta ut søpla i kveld",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0011",
+   "kind": "short_phrase",
+   "text": "Møte med veileder 14:30",
+   "len": 23,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0012",
+   "kind": "short_phrase",
+   "text": "Les kapittel 3 i boka",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0013",
+   "kind": "short_phrase",
+   "text": "Repetisjon til eksamen!",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0014",
+   "kind": "short_phrase",
+   "text": "Frist: 15. mars kl. 12:00",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0015",
+   "kind": "short_phrase",
+   "text": "Gjør oppgave 4 og 5",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0016",
+   "kind": "short_phrase",
+   "text": "Send rapporten på e-post",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0017",
+   "kind": "short_phrase",
+   "text": "Møtereferat for uke 12",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0018",
+   "kind": "short_phrase",
+   "text": "Øv gloser i 20 min",
+   "len": 18,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0019",
+   "kind": "short_phrase",
+   "text": "Hei, ses på torsdag!",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0020",
+   "kind": "short_phrase",
+   "text": "Ønsker du kaffe?",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0021",
+   "kind": "short_phrase",
+   "text": "Hva koster en billett?",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0022",
+   "kind": "short_phrase",
+   "text": "Er møtet flyttet?",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0023",
+   "kind": "short_phrase",
+   "text": "Når er neste prøve?",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0024",
+   "kind": "short_phrase",
+   "text": "Kan du sende fila?",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0025",
+   "kind": "short_phrase",
+   "text": "Hvor er kopimaskinen?",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0026",
+   "kind": "short_phrase",
+   "text": "Tog til Bergen kl. 08:20",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0027",
+   "kind": "short_phrase",
+   "text": "Billett: Oslo S til Bodø",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0028",
+   "kind": "short_phrase",
+   "text": "Bussen går fra torget",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0029",
+   "kind": "short_phrase",
+   "text": "Gate 4, Gardermoen",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0030",
+   "kind": "short_phrase",
+   "text": "Avgang 17:05 fra spor 3",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0031",
+   "kind": "short_phrase",
+   "text": "Kjør sakte i 30 km/t",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0032",
+   "kind": "short_phrase",
+   "text": "Parkering på Majorstuen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0033",
+   "kind": "short_phrase",
+   "text": "Fly til Tromsø 06:40",
+   "len": 20,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0034",
+   "kind": "short_phrase",
+   "text": "Sykkel: Bergen - Voss",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0035",
+   "kind": "short_phrase",
+   "text": "Taxi kommer kl. 22:15",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0036",
+   "kind": "short_phrase",
+   "text": "Bestill hotell i Kirkenes",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0037",
+   "kind": "short_phrase",
+   "text": "Leiebil i Harstad",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0038",
+   "kind": "short_phrase",
+   "text": "Reisebrev fra Svolvær!",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0039",
+   "kind": "short_phrase",
+   "text": "Vi ses i Ålesund!",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0040",
+   "kind": "short_phrase",
+   "text": "Sjekk værmeldingen i Bodø",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0041",
+   "kind": "short_phrase",
+   "text": "Pizza med ekstra ost",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0042",
+   "kind": "short_phrase",
+   "text": "Kjøp egg, smør og mel",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0043",
+   "kind": "short_phrase",
+   "text": "Lag havregrøt til tre",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0044",
+   "kind": "short_phrase",
+   "text": "Pannekaker med syltetøy",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0045",
+   "kind": "short_phrase",
+   "text": "Bestill en vaffel!",
+   "len": 18,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0046",
+   "kind": "short_phrase",
+   "text": "Ingen løk, takk",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0047",
+   "kind": "short_phrase",
+   "text": "Tomat, agurk og paprika",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0048",
+   "kind": "short_phrase",
+   "text": "Kaffe med melk, uten sukker",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0049",
+   "kind": "short_phrase",
+   "text": "Middag kl. 18:30",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0050",
+   "kind": "short_phrase",
+   "text": "Oppskrift på suppe",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0051",
+   "kind": "short_phrase",
+   "text": "Spis 5 porsjoner grønt",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0052",
+   "kind": "short_phrase",
+   "text": "Drikk 2 liter vann",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0053",
+   "kind": "short_phrase",
+   "text": "Hvor mange kalorier?",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0054",
+   "kind": "short_phrase",
+   "text": "Lunsj: wraps og yoghurt",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0055",
+   "kind": "short_phrase",
+   "text": "Vi trenger 6 egg",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0056",
+   "kind": "short_phrase",
+   "text": "Kjøp 1,5 liter melk",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0057",
+   "kind": "short_phrase",
+   "text": "Kjøttdeig til tacos",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0058",
+   "kind": "short_phrase",
+   "text": "Fisk på onsdag",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0059",
+   "kind": "short_phrase",
+   "text": "Ta blodprøve fredag",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0060",
+   "kind": "short_phrase",
+   "text": "Tannlegetime kl. 09:00",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0061",
+   "kind": "short_phrase",
+   "text": "Feber: 38,5 grader",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0062",
+   "kind": "short_phrase",
+   "text": "Ring legevakten ved feber",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0063",
+   "kind": "short_phrase",
+   "text": "Husk plaster og bandasje",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0064",
+   "kind": "short_phrase",
+   "text": "Fysioterapi tirsdag 16:15",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0065",
+   "kind": "short_phrase",
+   "text": "Drikk mye vann i dag",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0066",
+   "kind": "short_phrase",
+   "text": "Vaksine: booster i høst",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0067",
+   "kind": "short_phrase",
+   "text": "Øyedråper to ganger",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0068",
+   "kind": "short_phrase",
+   "text": "Hode- og rygg vondt",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0069",
+   "kind": "short_phrase",
+   "text": "Sov minst 7 timer",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0070",
+   "kind": "short_phrase",
+   "text": "Trening 3 ganger i uka",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0071",
+   "kind": "short_phrase",
+   "text": "Stretch før løping",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0072",
+   "kind": "short_phrase",
+   "text": "Blodtrykk: 120/80",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0073",
+   "kind": "short_phrase",
+   "text": "Puls: 72 slag i minuttet",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0074",
+   "kind": "short_phrase",
+   "text": "Røntgen av hånden",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0075",
+   "kind": "short_phrase",
+   "text": "Nye briller fra optiker",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0076",
+   "kind": "short_phrase",
+   "text": "Oppdater appen nå",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0077",
+   "kind": "short_phrase",
+   "text": "Passord: ikke del!",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0078",
+   "kind": "short_phrase",
+   "text": "Lagre fila som PDF",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0079",
+   "kind": "short_phrase",
+   "text": "Last ned filen her",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0080",
+   "kind": "short_phrase",
+   "text": "Wi-Fi-passord: 4821",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0081",
+   "kind": "short_phrase",
+   "text": "Skann QR-koden her",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0082",
+   "kind": "short_phrase",
+   "text": "Restart PC-en nå",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0083",
+   "kind": "short_phrase",
+   "text": "Feilmelding: ugyldig kode",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0084",
+   "kind": "short_phrase",
+   "text": "Lagre på USB-pinne",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0085",
+   "kind": "short_phrase",
+   "text": "Sjekk SMS-koden din",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0086",
+   "kind": "short_phrase",
+   "text": "Bytt batteri i mus",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0087",
+   "kind": "short_phrase",
+   "text": "Ny mappe: Skole 2026",
+   "len": 20,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0088",
+   "kind": "short_phrase",
+   "text": "Skriv inn PIN-koden",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0089",
+   "kind": "short_phrase",
+   "text": "Server nede i dag!",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0090",
+   "kind": "short_phrase",
+   "text": "Ctrl + S: lagre",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0091",
+   "kind": "short_phrase",
+   "text": "Mørk modus på kvelden",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0092",
+   "kind": "short_phrase",
+   "text": "Rabatt: 20% på alt",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0093",
+   "kind": "short_phrase",
+   "text": "Pris: 249,- per stk",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0094",
+   "kind": "short_phrase",
+   "text": "Tilbud: 2 for 99,-",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0095",
+   "kind": "short_phrase",
+   "text": "Utsalg! Opptil 50%",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0096",
+   "kind": "short_phrase",
+   "text": "Kassa 3 er åpen",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0097",
+   "kind": "short_phrase",
+   "text": "Gratis levering over 500 kr",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0098",
+   "kind": "short_phrase",
+   "text": "Returner innen 14 dager",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0099",
+   "kind": "short_phrase",
+   "text": "Åpent 09:00-17:00",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0100",
+   "kind": "short_phrase",
+   "text": "Parkering: 30 kr/time",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0101",
+   "kind": "short_phrase",
+   "text": "Kjøp to, betal for én",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0102",
+   "kind": "short_phrase",
+   "text": "Abonnement koster 99,-",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0103",
+   "kind": "short_phrase",
+   "text": "Faktura forfaller 15.02",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0104",
+   "kind": "short_phrase",
+   "text": "Handlekurv: 3 varer",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0105",
+   "kind": "short_phrase",
+   "text": "Pakken er underveis",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0106",
+   "kind": "short_phrase",
+   "text": "Retur: skjerm og lader",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0107",
+   "kind": "short_phrase",
+   "text": "Hvor mye koster frakt?",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0108",
+   "kind": "short_phrase",
+   "text": "Regn og 8 grader",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0109",
+   "kind": "short_phrase",
+   "text": "Sol og 19 grader!",
+   "len": 17,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0110",
+   "kind": "short_phrase",
+   "text": "Snø i Finnmark i kveld",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0111",
+   "kind": "short_phrase",
+   "text": "Vind fra vest, 12 m/s",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0112",
+   "kind": "short_phrase",
+   "text": "Tåke over Oslofjorden",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0113",
+   "kind": "short_phrase",
+   "text": "Ta med regnjakke!",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0114",
+   "kind": "short_phrase",
+   "text": "Storm på Lofoten",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0115",
+   "kind": "short_phrase",
+   "text": "Grad: -5 og klart",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0116",
+   "kind": "short_phrase",
+   "text": "Husk: gi Kari beskjed",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0117",
+   "kind": "short_phrase",
+   "text": "Mer søvn og mindre skjerm",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0118",
+   "kind": "short_phrase",
+   "text": "Ikke glem bursdagen!",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0119",
+   "kind": "short_phrase",
+   "text": "Bli bedre på norsk",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0120",
+   "kind": "short_phrase",
+   "text": "Ring mamma i kveld",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0121",
+   "kind": "short_phrase",
+   "text": "Fire mål for uka",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0122",
+   "kind": "short_phrase",
+   "text": "Spar 500 kr til ferie",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0123",
+   "kind": "short_phrase",
+   "text": "Gjør dette først",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0124",
+   "kind": "short_phrase",
+   "text": "Prøv ny oppskrift",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0125",
+   "kind": "short_phrase",
+   "text": "Dagens mål: 10 sider",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0126",
+   "kind": "short_phrase",
+   "text": "Lær 20 nye ord",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0127",
+   "kind": "short_phrase",
+   "text": "Mindre sjokolade, takk",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0128",
+   "kind": "short_phrase",
+   "text": "Fotballkamp lørdag kl. 15",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0129",
+   "kind": "short_phrase",
+   "text": "Lagkamerater møtes 17:30",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0130",
+   "kind": "short_phrase",
+   "text": "Svøm 800 meter i dag",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0131",
+   "kind": "short_phrase",
+   "text": "Løpetur på 5 km",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0132",
+   "kind": "short_phrase",
+   "text": "Golf med Ola på søndag",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0133",
+   "kind": "short_phrase",
+   "text": "Tennisbane 2 er ledig",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0134",
+   "kind": "short_phrase",
+   "text": "Score: 3-1 til oss!",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0135",
+   "kind": "short_phrase",
+   "text": "Vinn med 2 mål",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0136",
+   "kind": "short_phrase",
+   "text": "Påmelding innen 15.06",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0137",
+   "kind": "short_phrase",
+   "text": "Kino kl. 20:15 i kveld",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0138",
+   "kind": "short_phrase",
+   "text": "Filmen er 2 timer",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0139",
+   "kind": "short_phrase",
+   "text": "Velkommen til Ørsta!",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0140",
+   "kind": "short_phrase",
+   "text": "Storgata 12, 0155 Oslo",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0141",
+   "kind": "short_phrase",
+   "text": "Kongens gate 5",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0142",
+   "kind": "short_phrase",
+   "text": "Åpen kl. 10 til 18",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0143",
+   "kind": "short_phrase",
+   "text": "Bibliotek: Frogner",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0144",
+   "kind": "short_phrase",
+   "text": "Resepsjon 2. etasje",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0145",
+   "kind": "short_phrase",
+   "text": "Inngang B, dør 4",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0146",
+   "kind": "short_phrase",
+   "text": "Nødutgang til venstre",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0147",
+   "kind": "short_phrase",
+   "text": "Parkering i kjelleren",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0148",
+   "kind": "short_phrase",
+   "text": "Adresse: Torggata 3",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0149",
+   "kind": "short_phrase",
+   "text": "Ring 110 ved brann",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0150",
+   "kind": "short_phrase",
+   "text": "Kart over Trondheim",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0151",
+   "kind": "short_phrase",
+   "text": "Busstopp ved Ålesund",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0152",
+   "kind": "short_phrase",
+   "text": "Banken på Hamar",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0153",
+   "kind": "short_phrase",
+   "text": "Apotek på Gjøvik",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0154",
+   "kind": "short_phrase",
+   "text": "Museum på Bygdøy",
+   "len": 16,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0155",
+   "kind": "short_phrase",
+   "text": "Hei mamma, hvordan går det?",
+   "len": 27,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0156",
+   "kind": "short_phrase",
+   "text": "Gratulerer med dagen!",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0157",
+   "kind": "short_phrase",
+   "text": "Takk for maten, Ola",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0158",
+   "kind": "short_phrase",
+   "text": "Kari's bursdag er snart",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0159",
+   "kind": "short_phrase",
+   "text": "Ola's bil står i garasjen",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0160",
+   "kind": "short_phrase",
+   "text": "Anne's kjole er klar",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0161",
+   "kind": "short_phrase",
+   "text": "Hans' nøkler ligger der",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0162",
+   "kind": "short_phrase",
+   "text": "Lars' bok er borte",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0163",
+   "kind": "short_phrase",
+   "text": "Marit's katt er sulten",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0164",
+   "kind": "short_phrase",
+   "text": "Det'e fint vær i dag",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0165",
+   "kind": "short_phrase",
+   "text": "Har'u sett filmen?",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0166",
+   "kind": "short_phrase",
+   "text": "Vil'u ha kaffe?",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0167",
+   "kind": "short_phrase",
+   "text": "Kan'u ringe meg?",
+   "len": 16,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0168",
+   "kind": "short_phrase",
+   "text": "Det'e ikke så farlig",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0169",
+   "kind": "short_phrase",
+   "text": "XL-størrelse, takk",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0170",
+   "kind": "short_phrase",
+   "text": "Sone A: ZONE 1",
+   "len": 14,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0171",
+   "kind": "short_phrase",
+   "text": "WWF-kampanje i år",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0172",
+   "kind": "short_phrase",
+   "text": "CEO-møte i Oslo",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0173",
+   "kind": "short_phrase",
+   "text": "CV og søknad",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0174",
+   "kind": "short_phrase",
+   "text": "Zoo i Kristiansand",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0175",
+   "kind": "short_phrase",
+   "text": "Xbox på rommet",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0176",
+   "kind": "short_phrase",
+   "text": "Yoga kl. 07:00 på tirsdag",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0177",
+   "kind": "short_phrase",
+   "text": "Ylva kommer på jobb",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0178",
+   "kind": "short_phrase",
+   "text": "Yngve sender notatet",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0179",
+   "kind": "short_phrase",
+   "text": "Vi ses på Jæren!",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0180",
+   "kind": "short_phrase",
+   "text": "Ærlig talt, jeg vet ikke",
+   "len": 24,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0181",
+   "kind": "short_phrase",
+   "text": "Ære og ansvar",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0182",
+   "kind": "short_phrase",
+   "text": "Ønsker en rolig søndag",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0183",
+   "kind": "short_phrase",
+   "text": "Østfold er fint i juni",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0184",
+   "kind": "short_phrase",
+   "text": "Ørsta ligger ved fjorden",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0185",
+   "kind": "short_phrase",
+   "text": "Årnes stasjon, plattform 2",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0186",
+   "kind": "short_phrase",
+   "text": "Åpent for alle i dag",
+   "len": 20,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0187",
+   "kind": "short_phrase",
+   "text": "Ås kommune, rådhuset",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0188",
+   "kind": "short_phrase",
+   "text": "R&D-møte på mandag",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0189",
+   "kind": "short_phrase",
+   "text": "Sak: A/S-papirer",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0190",
+   "kind": "short_phrase",
+   "text": "Møte: 1/2 time",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0191",
+   "kind": "short_phrase",
+   "text": "2+2=4, det stemmer",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0192",
+   "kind": "short_phrase",
+   "text": "Løs x=2 og y=3",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0193",
+   "kind": "short_phrase",
+   "text": "Tlf: +47 22 00 00",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0194",
+   "kind": "short_phrase",
+   "text": "Ta kontakt på @example.no",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0195",
+   "kind": "short_phrase",
+   "text": "Vurder (1) eller (2)",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0196",
+   "kind": "short_phrase",
+   "text": "Frist (valgfri): 10.10",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0197",
+   "kind": "short_phrase",
+   "text": "Del #5 av serien",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0198",
+   "kind": "short_phrase",
+   "text": "Spørsmål #12: hvorfor?",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0199",
+   "kind": "short_phrase",
+   "text": "Hva er 3/4 av 12?",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0200",
+   "kind": "short_phrase",
+   "text": "Rabatt 50% + gratis frakt",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0201",
+   "kind": "short_phrase",
+   "text": "Regn: 2*6 = 12",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0202",
+   "kind": "short_phrase",
+   "text": "Vurdering: 4/5 stjerner",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0203",
+   "kind": "short_phrase",
+   "text": "Salg & tilbud i uken",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0204",
+   "kind": "short_phrase",
+   "text": "Kaffe & kake, takk",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0205",
+   "kind": "short_phrase",
+   "text": "Lys & lyd: sjekk",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0206",
+   "kind": "short_phrase",
+   "text": "Mat & drikke i Oslo",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0207",
+   "kind": "short_phrase",
+   "text": "Tøy; sko; jakke; hatt",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0208",
+   "kind": "short_phrase",
+   "text": "Strøm; vann; internett",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0209",
+   "kind": "short_phrase",
+   "text": "Gjør ferdig; send inn",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0210",
+   "kind": "short_phrase",
+   "text": "Hent post; betal regning",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0211",
+   "kind": "short_phrase",
+   "text": "Trening; mat; søvn",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0212",
+   "kind": "short_phrase",
+   "text": "Kjøp: brød; melk; egg",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0213",
+   "kind": "short_phrase",
+   "text": "Bil; sykkel; tog; buss",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0214",
+   "kind": "short_phrase",
+   "text": "Pakk: pass; lader; sko",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0215",
+   "kind": "short_phrase",
+   "text": "Kake; kaffe; kakao",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0216",
+   "kind": "short_phrase",
+   "text": "Skritt; søvn; vann",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0217",
+   "kind": "short_phrase",
+   "text": "Vi (ikke de) bestemmer",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0218",
+   "kind": "short_phrase",
+   "text": "Møte (kl. 09:00) i dag",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0219",
+   "kind": "short_phrase",
+   "text": "Det (kanskje) regner",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0220",
+   "kind": "short_phrase",
+   "text": "Pris (inkl. mva.) 129,-",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0221",
+   "kind": "short_phrase",
+   "text": "Ta 3 tabletter daglig",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0222",
+   "kind": "short_phrase",
+   "text": "Har 9 nye meldinger",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0223",
+   "kind": "short_phrase",
+   "text": "Klokken er 06:45",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0224",
+   "kind": "short_phrase",
+   "text": "Bursdag 8. august",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0225",
+   "kind": "short_phrase",
+   "text": "Telefon: 98 76 54 32",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0226",
+   "kind": "short_phrase",
+   "text": "Postnummer 6003 Ålesund",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0227",
+   "kind": "short_phrase",
+   "text": "Kjøp 3 for 2 nå",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0228",
+   "kind": "short_phrase",
+   "text": "Rom 306, etasje 3",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0229",
+   "kind": "short_phrase",
+   "text": "Kl. 14:00 til 16:30",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0230",
+   "kind": "short_phrase",
+   "text": "Ring 112 i nødsituasjon",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0231",
+   "kind": "short_phrase",
+   "text": "Hjelp, 7 dager i uka!",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0232",
+   "kind": "short_phrase",
+   "text": "Sjekk 6 punkter først",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0233",
+   "kind": "short_phrase",
+   "text": "Vekk meg kl. 06:30",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0234",
+   "kind": "short_phrase",
+   "text": "Kjøp 10 kopper",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0235",
+   "kind": "short_phrase",
+   "text": "Rute 4 går fra Hamar",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0236",
+   "kind": "short_phrase",
+   "text": "Gjør 9 øvelser",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0237",
+   "kind": "short_phrase",
+   "text": "Tog nr. 1837 til Oslo",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0238",
+   "kind": "short_phrase",
+   "text": "Lån 8 bøker i biblioteket",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0239",
+   "kind": "short_phrase",
+   "text": "Fyll ut 6 felt",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0240",
+   "kind": "short_phrase",
+   "text": "Bruk 1 dl olje",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0241",
+   "kind": "short_phrase",
+   "text": "Spiser 3 måltider",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0242",
+   "kind": "short_phrase",
+   "text": "Ta 30 dype pust",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0243",
+   "kind": "short_phrase",
+   "text": "Vi er 4 stykker",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0244",
+   "kind": "short_phrase",
+   "text": "Sett 40 minutter",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0245",
+   "kind": "short_phrase",
+   "text": "Kjøp 60 poser",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0246",
+   "kind": "short_phrase",
+   "text": "Avstand: 500 m",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0247",
+   "kind": "short_phrase",
+   "text": "Når starter kurset?",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0248",
+   "kind": "short_phrase",
+   "text": "Har dere ledig rom?",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0249",
+   "kind": "short_phrase",
+   "text": "Hvor går bussen?",
+   "len": 16,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0250",
+   "kind": "short_phrase",
+   "text": "Hvem har nøkkelen?",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0251",
+   "kind": "short_phrase",
+   "text": "Hvordan er været?",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0252",
+   "kind": "short_phrase",
+   "text": "Er det åpent i dag?",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0253",
+   "kind": "short_phrase",
+   "text": "Kan jeg betale her?",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0254",
+   "kind": "short_phrase",
+   "text": "Hva skjedde egentlig?",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0255",
+   "kind": "short_phrase",
+   "text": "Blir det regn i morgen?",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0256",
+   "kind": "short_phrase",
+   "text": "Kommer du tidlig?",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0257",
+   "kind": "short_phrase",
+   "text": "Ønsker du kvittering?",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0258",
+   "kind": "short_phrase",
+   "text": "Hvorfor er det stengt?",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0259",
+   "kind": "short_phrase",
+   "text": "Vil du ha mer kaffe?",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0260",
+   "kind": "short_phrase",
+   "text": "Er bussen forsinket?",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0261",
+   "kind": "short_phrase",
+   "text": "Har du fått svar?",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0262",
+   "kind": "short_phrase",
+   "text": "Skal vi spille spill?",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0263",
+   "kind": "short_phrase",
+   "text": "Hva er PIN-koden?",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0264",
+   "kind": "short_phrase",
+   "text": "Hvor mange er det?",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0265",
+   "kind": "short_phrase",
+   "text": "Ønsker du å bli med?",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0266",
+   "kind": "short_phrase",
+   "text": "Så flott, endelig!",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0267",
+   "kind": "short_phrase",
+   "text": "Hurra, vi vant!",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0268",
+   "kind": "short_phrase",
+   "text": "Nei, vent litt!",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0269",
+   "kind": "short_phrase",
+   "text": "Det var godt!",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0270",
+   "kind": "short_phrase",
+   "text": "Ha en fin dag!",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0271",
+   "kind": "short_phrase",
+   "text": "Kjempebra jobbet!",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0272",
+   "kind": "short_phrase",
+   "text": "Velkommen hjem!",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0273",
+   "kind": "short_phrase",
+   "text": "God tur, ses snart!",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0274",
+   "kind": "short_phrase",
+   "text": "Pust rolig, du klarer det!",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0275",
+   "kind": "short_phrase",
+   "text": "Fantastisk utsikt!",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0276",
+   "kind": "short_phrase",
+   "text": "Stopp! Ikke gjør det",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0277",
+   "kind": "short_phrase",
+   "text": "Ta det med ro!",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0278",
+   "kind": "short_phrase",
+   "text": "Godt nytt år!",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0279",
+   "kind": "short_phrase",
+   "text": "Jeg er sulten!",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0280",
+   "kind": "short_phrase",
+   "text": "Vi har kjøpt den!",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0281",
+   "kind": "short_phrase",
+   "text": "Pakk sekken nå!",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0282",
+   "kind": "short_phrase",
+   "text": "Lykke til på eksamen!",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0283",
+   "kind": "short_phrase",
+   "text": "Glad i deg, mamma!",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0284",
+   "kind": "short_phrase",
+   "text": "Hei, og velkommen!",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0285",
+   "kind": "short_phrase",
+   "text": "Det er kaldt!",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0286",
+   "kind": "short_phrase",
+   "text": "Rolig tempo i dag",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0287",
+   "kind": "short_phrase",
+   "text": "Sommerferien nærmer seg",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0288",
+   "kind": "short_phrase",
+   "text": "Ny dag, nye mål",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0289",
+   "kind": "short_phrase",
+   "text": "Eksamen i matematikk",
+   "len": 20,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0290",
+   "kind": "short_phrase",
+   "text": "Ekstra tid på prøven",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0291",
+   "kind": "short_phrase",
+   "text": "Eksempel på oppgave",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0292",
+   "kind": "short_phrase",
+   "text": "Quiz i kveld kl. 19",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0293",
+   "kind": "short_phrase",
+   "text": "Quinoa og squash",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0294",
+   "kind": "short_phrase",
+   "text": "Zebra på zoo",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0295",
+   "kind": "short_phrase",
+   "text": "Pizza med squash og ost",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0296",
+   "kind": "short_phrase",
+   "text": "Taxi til flyplassen",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0297",
+   "kind": "short_phrase",
+   "text": "Wok med kylling",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0298",
+   "kind": "short_phrase",
+   "text": "Workshop i uke 10",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0299",
+   "kind": "short_phrase",
+   "text": "Web-design for nybegynnere",
+   "len": 26,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0300",
+   "kind": "short_phrase",
+   "text": "Watt-tallet på lampen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0301",
+   "kind": "short_phrase",
+   "text": "Ta cola og chili",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0302",
+   "kind": "short_phrase",
+   "text": "Computer er ødelagt",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0303",
+   "kind": "short_phrase",
+   "text": "Ca. 20 cm lang",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0304",
+   "kind": "short_phrase",
+   "text": "Spill cd-en i bilen",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0305",
+   "kind": "short_phrase",
+   "text": "Wienerbrød til frokost",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0306",
+   "kind": "short_phrase",
+   "text": "Kjæreste på besøk",
+   "len": 17,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0307",
+   "kind": "short_phrase",
+   "text": "Klær til vinteren",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0308",
+   "kind": "short_phrase",
+   "text": "Lære å lese bøker",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0309",
+   "kind": "short_phrase",
+   "text": "Bære bagasjen",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0310",
+   "kind": "short_phrase",
+   "text": "Være snill mot andre",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0311",
+   "kind": "short_phrase",
+   "text": "Øl og pølse i parken",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0312",
+   "kind": "short_phrase",
+   "text": "Øre, nese og hals",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0313",
+   "kind": "short_phrase",
+   "text": "Lys på kjøkkenet",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0314",
+   "kind": "short_phrase",
+   "text": "Gøy i vinterferien",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0315",
+   "kind": "short_phrase",
+   "text": "Høy luftfuktighet",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0316",
+   "kind": "short_phrase",
+   "text": "På torsdag går vi",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0317",
+   "kind": "short_phrase",
+   "text": "Låne bok fra biblioteket",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0318",
+   "kind": "short_phrase",
+   "text": "Gå en tur i skogen",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0319",
+   "kind": "short_phrase",
+   "text": "Høst med sopp og bær",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0320",
+   "kind": "short_phrase",
+   "text": "Rød, grønn eller blå?",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0321",
+   "kind": "short_phrase",
+   "text": "Gul og grå jakke",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0322",
+   "kind": "short_phrase",
+   "text": "Johan og Julie reiser",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0323",
+   "kind": "short_phrase",
+   "text": "Juli er varm i Spania",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0324",
+   "kind": "short_phrase",
+   "text": "Juni er fin i Jæren",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0325",
+   "kind": "short_phrase",
+   "text": "Jeløya har fin strand",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0326",
+   "kind": "short_phrase",
+   "text": "Jørgen kommer kl. 18",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0327",
+   "kind": "short_phrase",
+   "text": "Kongsberg har nytt museum",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0328",
+   "kind": "short_phrase",
+   "text": "Utgang til høyre",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0329",
+   "kind": "short_phrase",
+   "text": "Utgang B er stengt",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0330",
+   "kind": "short_phrase",
+   "text": "Uke 42, fredag",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0331",
+   "kind": "short_phrase",
+   "text": "USB-kabel på bordet",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0332",
+   "kind": "short_phrase",
+   "text": "Ulike typer brød",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0333",
+   "kind": "short_phrase",
+   "text": "Usikker på prisen",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0334",
+   "kind": "short_phrase",
+   "text": "Uten sukker, takk",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0335",
+   "kind": "short_phrase",
+   "text": "Utsett møtet til mandag",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0336",
+   "kind": "short_phrase",
+   "text": "Gamle bøker i kjelleren",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0337",
+   "kind": "short_phrase",
+   "text": "Gratis wifi i kafeen",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0338",
+   "kind": "short_phrase",
+   "text": "Blått skilt ved Gate B",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0339",
+   "kind": "short_phrase",
+   "text": "Gjøvik-lefse til kaffen",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0340",
+   "kind": "short_phrase",
+   "text": "Bodø har mye vind",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0341",
+   "kind": "short_phrase",
+   "text": "Bli med Erik til Egersund",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0342",
+   "kind": "short_phrase",
+   "text": "Ettermiddag i Elverum",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0343",
+   "kind": "short_phrase",
+   "text": "Ekstra sokker i sekken",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0344",
+   "kind": "short_phrase",
+   "text": "Gå til Gjøvik på lørdag",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0345",
+   "kind": "short_phrase",
+   "text": "Guttene spiller i dag",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0346",
+   "kind": "short_phrase",
+   "text": "Grønnsaker fra torget",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0347",
+   "kind": "short_phrase",
+   "text": "Gjør det selv i helgen",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0348",
+   "kind": "short_phrase",
+   "text": "Gratulerer, Gunnar!",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0349",
+   "kind": "short_phrase",
+   "text": "Glad for å se deg",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0350",
+   "kind": "short_phrase",
+   "text": "Hilsen Ingrid",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0351",
+   "kind": "short_phrase",
+   "text": "Hilsen Vilde og Sofie",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0352",
+   "kind": "short_phrase",
+   "text": "Bjørn og Bente sover",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0353",
+   "kind": "short_phrase",
+   "text": "Bodø er nord for Oslo",
+   "len": 21,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0354",
+   "kind": "short_phrase",
+   "text": "Beste hilsen Kari",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0355",
+   "kind": "short_phrase",
+   "text": "Bursdagskake til Vegard",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0356",
+   "kind": "short_phrase",
+   "text": "Dato: 24. desember 2026",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0357",
+   "kind": "short_phrase",
+   "text": "Mandag 14. september",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0358",
+   "kind": "short_phrase",
+   "text": "Oktober: vinterdekk",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0359",
+   "kind": "short_phrase",
+   "text": "November: sjekk forsikring",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0360",
+   "kind": "short_phrase",
+   "text": "Kjøp gaver i desember",
+   "len": 21,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0361",
+   "kind": "short_phrase",
+   "text": "Februar: skiturer i Hardanger",
+   "len": 29,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0362",
+   "kind": "short_phrase",
+   "text": "Mars: vår i Trondheim",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0363",
+   "kind": "short_phrase",
+   "text": "April: vårrengjøring",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0364",
+   "kind": "short_phrase",
+   "text": "Mai: frokost i parken",
+   "len": 21,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0365",
+   "kind": "short_phrase",
+   "text": "August: sjøtur med Hanne",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0366",
+   "kind": "short_phrase",
+   "text": "Søndag: vask og rydding",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0367",
+   "kind": "short_phrase",
+   "text": "Lørdag: kino og pizza",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0368",
+   "kind": "short_phrase",
+   "text": "Fredag: fri kl. 15:00",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0369",
+   "kind": "short_phrase",
+   "text": "Torsdag: trening og lunsj",
+   "len": 25,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0370",
+   "kind": "short_phrase",
+   "text": "Onsdag: møte med Yngve",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0371",
+   "kind": "short_phrase",
+   "text": "Tirsdag: lege kl. 11:15",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0372",
+   "kind": "short_phrase",
+   "text": "Mandag: ny uke, nye mål",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0373",
+   "kind": "short_phrase",
+   "text": "Nyhet: Oslo får sykkelvei",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0374",
+   "kind": "short_phrase",
+   "text": "Hvem ringer deg?",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0375",
+   "kind": "short_phrase",
+   "text": "Hva med 6 eller 7?",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0376",
+   "kind": "short_phrase",
+   "text": "Kurs: dag 8 av 9",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0377",
+   "kind": "short_phrase",
+   "text": "Skjerm: 6,1 tommer",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0378",
+   "kind": "short_phrase",
+   "text": "Pulsen er 78 nå",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0379",
+   "kind": "short_phrase",
+   "text": "Billett: 37,- kr",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0380",
+   "kind": "short_phrase",
+   "text": "Summen av 3+7+9",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0381",
+   "kind": "short_phrase",
+   "text": "Kake: 2 ss sukker; egg",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0382",
+   "kind": "short_phrase",
+   "text": "Vi spiser kl. 19; ses!",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0383",
+   "kind": "short_phrase",
+   "text": "Arbeid: 8 timer; pause",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0384",
+   "kind": "short_phrase",
+   "text": "Kjøp: 1 kg, 2 kg",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0385",
+   "kind": "short_phrase",
+   "text": "Vekt: 75 kg, høyde 180",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0386",
+   "kind": "short_phrase",
+   "text": "E-post: ola@example.no",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0387",
+   "kind": "short_phrase",
+   "text": "Send til kari@example.com",
+   "len": 25,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0388",
+   "kind": "short_phrase",
+   "text": "Bytt #1 og #2 først",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0389",
+   "kind": "short_phrase",
+   "text": "Notat: *husk* dette",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0390",
+   "kind": "short_phrase",
+   "text": "Spør etter #12",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0391",
+   "kind": "short_phrase",
+   "text": "8+2=10, riktig",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0392",
+   "kind": "short_phrase",
+   "text": "Hva er 5+7=?",
+   "len": 12,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0393",
+   "kind": "short_phrase",
+   "text": "Trekk 4 fra 9",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0394",
+   "kind": "short_phrase",
+   "text": "Tall: 1, 2, 3, 4",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0395",
+   "kind": "short_phrase",
+   "text": "Ja, nei, kanskje?",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0396",
+   "kind": "short_phrase",
+   "text": "Hvorfor ikke i dag?",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0397",
+   "kind": "short_phrase",
+   "text": "Er du klar? Start!",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0398",
+   "kind": "short_phrase",
+   "text": "Sjekk: pass, billett, lader?",
+   "len": 28,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0399",
+   "kind": "short_phrase",
+   "text": "Kan dere vente, takk?",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0400",
+   "kind": "short_phrase",
+   "text": "Bli med, vi har plass!",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0401",
+   "kind": "short_phrase",
+   "text": "Nå skjer det!",
+   "len": 13,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0402",
+   "kind": "short_phrase",
+   "text": "Ferdig! Godt jobbet!",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0403",
+   "kind": "short_phrase",
+   "text": "Kjøp: maling; pensel; tape",
+   "len": 26,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0404",
+   "kind": "short_phrase",
+   "text": "Drikk, spis, sov, gjenta",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0405",
+   "kind": "short_phrase",
+   "text": "Xbox, PC og nettbrett",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0406",
+   "kind": "short_phrase",
+   "text": "X-ray av kneet",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0407",
+   "kind": "short_phrase",
+   "text": "XS, S, M eller XL?",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0408",
+   "kind": "short_phrase",
+   "text": "ZONE-skilt ved døren",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0409",
+   "kind": "short_phrase",
+   "text": "Zoo-besøk på søndag",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0410",
+   "kind": "short_phrase",
+   "text": "Zeta-kontoret ringer",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0411",
+   "kind": "short_phrase",
+   "text": "Yoga i Ylvas stue",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0412",
+   "kind": "short_phrase",
+   "text": "Yngve og Ylva er hjemme",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0413",
+   "kind": "short_phrase",
+   "text": "Yoga hver tirsdag kl. 19",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0414",
+   "kind": "short_phrase",
+   "text": "Ytterst til venstre",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0415",
+   "kind": "short_phrase",
+   "text": "Wi-Fi-passordet er endret",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0416",
+   "kind": "short_phrase",
+   "text": "WC er ved heisen",
+   "len": 16,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0417",
+   "kind": "short_phrase",
+   "text": "WWF-medlemskap for 2026",
+   "len": 23,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0418",
+   "kind": "short_phrase",
+   "text": "QR-kode på menyen",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0419",
+   "kind": "short_phrase",
+   "text": "Q4-rapport: send inn",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0420",
+   "kind": "short_phrase",
+   "text": "QA-test før lansering",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0421",
+   "kind": "short_phrase",
+   "text": "Qatar-reise i juni",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0422",
+   "kind": "short_phrase",
+   "text": "CEO-en er på reise",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0423",
+   "kind": "short_phrase",
+   "text": "CV-en er oppdatert",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0424",
+   "kind": "short_phrase",
+   "text": "CO2-utslipp i Norge",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0425",
+   "kind": "short_phrase",
+   "text": "CE-merket på produktet",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0426",
+   "kind": "short_phrase",
+   "text": "Gjør 10% rabatt, takk!",
+   "len": 22,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0427",
+   "kind": "short_phrase",
+   "text": "Dagens lunsj: 89,- kr",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0428",
+   "kind": "short_phrase",
+   "text": "Kafé i Nordnes, Bergen",
+   "len": 22,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0429",
+   "kind": "short_phrase",
+   "text": "Gjenvinning på Årnes",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0430",
+   "kind": "short_phrase",
+   "text": "Ørn på Ørsta-fjellet",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0431",
+   "kind": "short_phrase",
+   "text": "Ås ligger nær Oslo",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0432",
+   "kind": "short_phrase",
+   "text": "Ærend til Ålesund",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0433",
+   "kind": "short_phrase",
+   "text": "Æsj, det var kaldt!",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0434",
+   "kind": "short_phrase",
+   "text": "Ønsker deg god helg!",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0435",
+   "kind": "short_phrase",
+   "text": "Utsikt over Østfold",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0436",
+   "kind": "short_phrase",
+   "text": "Skriv til @example.no",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0437",
+   "kind": "short_phrase",
+   "text": "Kontakt: @example.no",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0438",
+   "kind": "short_phrase",
+   "text": "Tag @kari i meldingen",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0439",
+   "kind": "short_phrase",
+   "text": "Ny melding fra @ola",
+   "len": 19,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0440",
+   "kind": "short_phrase",
+   "text": "Max 30 tegn per linje",
+   "len": 21,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0441",
+   "kind": "short_phrase",
+   "text": "Ekstra svar: x = 3",
+   "len": 18,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0442",
+   "kind": "short_phrase",
+   "text": "Xbox-kontroller til salgs",
+   "len": 25,
+   "split": "eval"
+  },
+  {
+   "id": "nb_sp_0443",
+   "kind": "short_phrase",
+   "text": "Plott x-aksen og y-aksen",
+   "len": 24,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0444",
+   "kind": "short_phrase",
+   "text": "Kjøp 2 kg pasta",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0445",
+   "kind": "short_phrase",
+   "text": "Lunsj kl. 11:45",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0446",
+   "kind": "short_phrase",
+   "text": "Minus 4 grader",
+   "len": 14,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0447",
+   "kind": "short_phrase",
+   "text": "Opp 12%, ned 3%",
+   "len": 15,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0448",
+   "kind": "short_phrase",
+   "text": "Tilbake på jobb 8:15",
+   "len": 20,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0449",
+   "kind": "short_phrase",
+   "text": "Hva er klokka nå?",
+   "len": 17,
+   "split": "train"
+  },
+  {
+   "id": "nb_sp_0450",
+   "kind": "short_phrase",
+   "text": "Zoo-billett for to, takk!",
+   "len": 25,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0001",
+   "kind": "long_phrase",
+   "text": "Bussen til Oslo går hvert kvarter om dagen.",
+   "len": 43,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0002",
+   "kind": "long_phrase",
+   "text": "Kan du hente barna på skolen klokka fire?",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0003",
+   "kind": "long_phrase",
+   "text": "Husk at møtet starter klokka 09:30 på mandag.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0004",
+   "kind": "long_phrase",
+   "text": "Det regnet hele uka, så vi ble inne og spilte kort.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0005",
+   "kind": "long_phrase",
+   "text": "Fjellturen tok seks timer, men utsikten var verdt det.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0006",
+   "kind": "long_phrase",
+   "text": "Jeg har glemt passordet til e-posten min igjen.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0007",
+   "kind": "long_phrase",
+   "text": "Pakken er forsinket og kommer først på fredag.",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0008",
+   "kind": "long_phrase",
+   "text": "Etter lunsj skal vi gjennomgå budsjettet for 2026.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0009",
+   "kind": "long_phrase",
+   "text": "Har du sjekket om vinduet på kjøkkenet er lukket?",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0010",
+   "kind": "long_phrase",
+   "text": "Skolen starter igjen 18. august, så nå må vi handle.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0011",
+   "kind": "long_phrase",
+   "text": "Øv på uttalen av ordene i kapittel seks hver dag.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0012",
+   "kind": "long_phrase",
+   "text": "Kjøp bleier, våtservietter og en pakke kaffe.",
+   "len": 45,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0013",
+   "kind": "long_phrase",
+   "text": "Møtet ble utsatt til neste uke på grunn av sykdom.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0014",
+   "kind": "long_phrase",
+   "text": "Jeg kjøpte billetter til konserten på Ullevaal.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0015",
+   "kind": "long_phrase",
+   "text": "Lag en handleliste før du drar til butikken i dag.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0016",
+   "kind": "long_phrase",
+   "text": "Det var mørkt, kaldt og stille da vi kom hjem.",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0017",
+   "kind": "long_phrase",
+   "text": "Oppdater telefonen før du installerer den nye appen.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0018",
+   "kind": "long_phrase",
+   "text": "Hvor lang tid tar det å kjøre fra Bergen til Voss?",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0019",
+   "kind": "long_phrase",
+   "text": "Fotballaget vant 3-1 etter en tøff andre omgang.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0020",
+   "kind": "long_phrase",
+   "text": "Jeg har bestilt tannlegetime for neste tirsdag kl. 11.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0021",
+   "kind": "long_phrase",
+   "text": "Plantene på balkongen trenger vann to ganger i uka.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0022",
+   "kind": "long_phrase",
+   "text": "Kan du sende meg adressen til restauranten før kl. 18?",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0023",
+   "kind": "long_phrase",
+   "text": "Gjør oppgavene 1 til 6 på side 42 i matteboka.",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0024",
+   "kind": "long_phrase",
+   "text": "Vi må ha en plan for hvordan vi skal spare 5000 kr.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0025",
+   "kind": "long_phrase",
+   "text": "Konserten starter klokka 20:00, men døren åpner 19:15.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0026",
+   "kind": "long_phrase",
+   "text": "Hei! Jeg kommer litt senere, kan dere vente på meg?",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0027",
+   "kind": "long_phrase",
+   "text": "Det er viktig å lese vilkårene før du godtar dem.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0028",
+   "kind": "long_phrase",
+   "text": "Ta en pause hver time, og strekk nakke og rygg.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0029",
+   "kind": "long_phrase",
+   "text": "Hvordan får jeg tilgang til nettverket på kontoret?",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0030",
+   "kind": "long_phrase",
+   "text": "Kaffen på kaféen i Ålesund var den beste jeg har smakt.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0031",
+   "kind": "long_phrase",
+   "text": "Ørnene fløy høyt over fjellet i den kalde vinden.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0032",
+   "kind": "long_phrase",
+   "text": "Vi reiser til Østfold i juni, kanskje også til Årnes.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0033",
+   "kind": "long_phrase",
+   "text": "Ærlig talt, jeg trodde ikke at vi skulle klare det.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0034",
+   "kind": "long_phrase",
+   "text": "Åpent hver dag fra kl. 10 til 22, også på helligdager.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0035",
+   "kind": "long_phrase",
+   "text": "Under oppussingen måtte vi flytte ut i to måneder.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0036",
+   "kind": "long_phrase",
+   "text": "Den nye jakken min er grønn, lett og veldig varm.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0037",
+   "kind": "long_phrase",
+   "text": "Er det ledig time hos fysioterapeuten på torsdag?",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0038",
+   "kind": "long_phrase",
+   "text": "Jeg føler meg bedre etter å ha sovet i åtte timer.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0039",
+   "kind": "long_phrase",
+   "text": "Vi må kjøpe ny vaskemaskin, for den gamle lekker.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0040",
+   "kind": "long_phrase",
+   "text": "Prisen på strøm har steget med 40 prosent siden i fjor.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0041",
+   "kind": "long_phrase",
+   "text": "Det koster 249,- å bli medlem i klubben i ett år.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0042",
+   "kind": "long_phrase",
+   "text": "Kjør forsiktig i tåka, og tenn lysene før du starter.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0043",
+   "kind": "long_phrase",
+   "text": "Kan du hjelpe meg å flytte sofaen før helgen?",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0044",
+   "kind": "long_phrase",
+   "text": "Har du lest boken om norsk historie ennå?",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0045",
+   "kind": "long_phrase",
+   "text": "Jeg tar toget til Trondheim i morgen tidlig.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0046",
+   "kind": "long_phrase",
+   "text": "Appen er gratis, men du kan kjøpe ekstra funksjoner.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0047",
+   "kind": "long_phrase",
+   "text": "Etter tre år med lesing fikk hun endelig fast jobb.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0048",
+   "kind": "long_phrase",
+   "text": "Kjøkkenet trenger ny oppvaskmaskin og nye skuffer.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0049",
+   "kind": "long_phrase",
+   "text": "Butikken på hjørnet har de beste bollene i byen.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0050",
+   "kind": "long_phrase",
+   "text": "Vi gikk en lang tur langs fjorden før vi dro hjem.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0051",
+   "kind": "long_phrase",
+   "text": "Det var fin dag på stranda, men litt for mye vind.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0052",
+   "kind": "long_phrase",
+   "text": "Tenk på hva du vil oppnå før du starter prosjektet.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0053",
+   "kind": "long_phrase",
+   "text": "Er det mulig å bytte billetten til en senere avgang?",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0054",
+   "kind": "long_phrase",
+   "text": "Etter eksamen skal jeg reise til Kirkenes med toget.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0055",
+   "kind": "long_phrase",
+   "text": "Sett en påminnelse, så du ikke glemmer møtet kl. 15.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0056",
+   "kind": "long_phrase",
+   "text": "Huset vårt ligger ved sjøen, og det er stille om natta.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0057",
+   "kind": "long_phrase",
+   "text": "Bestill plass tidlig, for det blir fullt om sommeren.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0058",
+   "kind": "long_phrase",
+   "text": "Finnes det flere eksemplarer igjen på lageret?",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0059",
+   "kind": "long_phrase",
+   "text": "Jeg har lest den boken tre ganger, og den blir bedre.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0060",
+   "kind": "long_phrase",
+   "text": "Mobilen min har lite batteri, så jeg lader den nå.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0061",
+   "kind": "long_phrase",
+   "text": "Vi må finne en løsning før torsdag, ellers blir kaos.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0062",
+   "kind": "long_phrase",
+   "text": "Det finnes gode kafeer i Bergen, men Torget er best.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0063",
+   "kind": "long_phrase",
+   "text": "I helgen laget vi pannekaker, suppe og en stor kake.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0064",
+   "kind": "long_phrase",
+   "text": "Gymsalen er ledig fra kl. 17:00 til 19:30 hver tirsdag.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0065",
+   "kind": "long_phrase",
+   "text": "Finner du ikke nøklene, så sjekk jakkelommen først.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0066",
+   "kind": "long_phrase",
+   "text": "Bakeriet i Trondheim har gode boller og god kaffe.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0067",
+   "kind": "long_phrase",
+   "text": "Skal vi til Lofoten i juli, eller vente til høsten?",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0068",
+   "kind": "long_phrase",
+   "text": "Jeg har tatt 7 prøver på tre uker, og det er mye.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0069",
+   "kind": "long_phrase",
+   "text": "Vi har bestilt hotell i Tromsø for åtte netter.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0070",
+   "kind": "long_phrase",
+   "text": "Lesingen går sakte, men jeg blir bedre for hver dag.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0071",
+   "kind": "long_phrase",
+   "text": "Dokumentet åpnes ikke, og feilmeldingen sier ugyldig.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0072",
+   "kind": "long_phrase",
+   "text": "Dere må levere rapporten innen 31. desember 2026.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0073",
+   "kind": "long_phrase",
+   "text": "Pakk varme klær, for det blir minus 10 på fjellet.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0074",
+   "kind": "long_phrase",
+   "text": "Mens dere spiser, rydder jeg kjøkkenet.",
+   "len": 39,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0075",
+   "kind": "long_phrase",
+   "text": "Denne kjolen er for stor, så jeg bytter den på mandag.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0076",
+   "kind": "long_phrase",
+   "text": "Juleferien begynner 20. desember, og vi skal til Geilo.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0077",
+   "kind": "long_phrase",
+   "text": "Jeg synes det er vanskelig å sove når det er lyst ute.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0078",
+   "kind": "long_phrase",
+   "text": "Kan jeg få en kvittering på e-post, takk?",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0079",
+   "kind": "long_phrase",
+   "text": "Lag en plan for uka: trening, lekser og tid med venner.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0080",
+   "kind": "long_phrase",
+   "text": "Vi bestemte oss for å kjøpe en brukt bil fra naboen.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0081",
+   "kind": "long_phrase",
+   "text": "Ifølge værmeldingen blir det sol og 20 grader i helgen.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0082",
+   "kind": "long_phrase",
+   "text": "Ta med solkrem, drikkeflaske og et håndkle til stranda.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0083",
+   "kind": "long_phrase",
+   "text": "Har du fått oppdateringen, eller må jeg installere den?",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0084",
+   "kind": "long_phrase",
+   "text": "Vi må sortere søpla bedre, særlig plast og papir.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0085",
+   "kind": "long_phrase",
+   "text": "Hvis dere kommer før kl. 10, får dere gratis kaffe.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0086",
+   "kind": "long_phrase",
+   "text": "Fyll ut skjemaet med navn, adresse og postnummer.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0087",
+   "kind": "long_phrase",
+   "text": "Lunsjen er ferdig kl. 12:30, og da kan vi starte møtet.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0088",
+   "kind": "long_phrase",
+   "text": "Vi må huske å betale faktura innen 14 dager.",
+   "len": 44,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0089",
+   "kind": "long_phrase",
+   "text": "Hun er lærer på videregående skole i Stavanger.",
+   "len": 47,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0090",
+   "kind": "long_phrase",
+   "text": "Bilen står på parkeringsplassen utenfor kjøpesenteret.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0091",
+   "kind": "long_phrase",
+   "text": "Det blir kø på veien mot Drammen, så dra tidlig.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0092",
+   "kind": "long_phrase",
+   "text": "Hvem har laget kaffe, og hvorfor er det ingen melk?",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0093",
+   "kind": "long_phrase",
+   "text": "Jeg prøvde sushi i kveld, men det ble rotete.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0094",
+   "kind": "long_phrase",
+   "text": "Fjellet er i tåke, så vi venter til i morgen.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0095",
+   "kind": "long_phrase",
+   "text": "Hvor mye koster det å leie sal til bursdagsfesten?",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0096",
+   "kind": "long_phrase",
+   "text": "Kjøp grønnsaker på torget, de er ferske og billigere.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0097",
+   "kind": "long_phrase",
+   "text": "Han sto lenge og ventet på bussen i det kalde været.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0098",
+   "kind": "long_phrase",
+   "text": "Kaffetrakteren er ødelagt, vi må kjøpe ny i morgen.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0099",
+   "kind": "long_phrase",
+   "text": "Inspeksjon i bygget på torsdag, så rydd kontoret.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0100",
+   "kind": "long_phrase",
+   "text": "Ferien blir kort i år, men vi skal likevel til fjells.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0101",
+   "kind": "long_phrase",
+   "text": "Lag en liste over alt du må ta med til hytta.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0102",
+   "kind": "long_phrase",
+   "text": "Hytta ligger ved et vann, med utsikt mot vest og sør.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0103",
+   "kind": "long_phrase",
+   "text": "Det er kø ved kassen, ta heller snarveien ut.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0104",
+   "kind": "long_phrase",
+   "text": "Trening er bra for både kropp og hode, sier legen min.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0105",
+   "kind": "long_phrase",
+   "text": "Jeg fikk 6 på prøven, men jeg hadde håpet på 5.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0106",
+   "kind": "long_phrase",
+   "text": "Vi kjørte forbi Hamar, Lillehammer og Gjøvik på veien.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0107",
+   "kind": "long_phrase",
+   "text": "Tiden flyr når man har det gøy med gamle venner.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0108",
+   "kind": "long_phrase",
+   "text": "Kan du ta en titt på bildet før vi sender det ut?",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0109",
+   "kind": "long_phrase",
+   "text": "Jeg er hjemme før klokka 18, uansett hva som skjer.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0110",
+   "kind": "long_phrase",
+   "text": "Ekspressbussen går fra Gardermoen til Oslo S.",
+   "len": 45,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0111",
+   "kind": "long_phrase",
+   "text": "Dette er ikke det jeg ba om, og det vet du godt.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0112",
+   "kind": "long_phrase",
+   "text": "I dag er det 8 grader og lett regn i hele Østlandet.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0113",
+   "kind": "long_phrase",
+   "text": "Gutta skal spille fotball på banen ved skolen i morgen.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0114",
+   "kind": "long_phrase",
+   "text": "Appen er enkel å bruke, men mangler noen funksjoner.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0115",
+   "kind": "long_phrase",
+   "text": "Vi kjøpte en ny sofa i mørkt grått, og den passer fint.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0116",
+   "kind": "long_phrase",
+   "text": "Kan du lese gjennom teksten min før jeg sender den?",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0117",
+   "kind": "long_phrase",
+   "text": "Hver fredag går vi en tur til bakeriet og kjøper bolle.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0118",
+   "kind": "long_phrase",
+   "text": "Hent pakken på posten før de stenger kl. 17:00.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0119",
+   "kind": "long_phrase",
+   "text": "Vi tar bussen fra Tøyen og går av ved Grønland.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0120",
+   "kind": "long_phrase",
+   "text": "Dette prosjektet tar lengre tid enn vi først trodde.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0121",
+   "kind": "long_phrase",
+   "text": "Mannen i butikken ga oss gratis prøver av nye oster.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0122",
+   "kind": "long_phrase",
+   "text": "Har du noen tips til en god bok om historie og krig?",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0123",
+   "kind": "long_phrase",
+   "text": "Jeg vil heller ha kaffe enn te når det er så kaldt ute.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0124",
+   "kind": "long_phrase",
+   "text": "Alt er klart til festen, bare musikken mangler.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0125",
+   "kind": "long_phrase",
+   "text": "Jeg kjøpte tre pakker med havregryn og en flaske saft.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0126",
+   "kind": "long_phrase",
+   "text": "Det er sjelden vi får en så fin dag i november.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0127",
+   "kind": "long_phrase",
+   "text": "Kontakt kundeservice om pakken uteblir i 10 dager.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0128",
+   "kind": "long_phrase",
+   "text": "Vi har tilbud på hotellrom i Bodø fra 899 kr per natt.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0129",
+   "kind": "long_phrase",
+   "text": "Kjør 30 km/t i sonen, og vær ekstra obs på barn.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0130",
+   "kind": "long_phrase",
+   "text": "Jeg glemte å levere, så nå må jeg skrive på nytt.",
+   "len": 49,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0131",
+   "kind": "long_phrase",
+   "text": "Det blir kaldt i Finnmark, og vinden kan være sterk.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0132",
+   "kind": "long_phrase",
+   "text": "Vi har booket 2 rom i 3 netter, med frokost inkludert.",
+   "len": 54,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0133",
+   "kind": "long_phrase",
+   "text": "Å lære et nytt språk tar tid, men det går av seg selv.",
+   "len": 54,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0134",
+   "kind": "long_phrase",
+   "text": "Den nye serien er bra, men litt for lang.",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0135",
+   "kind": "long_phrase",
+   "text": "Hvorfor er det alltid så mye å gjøre på mandager?",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0136",
+   "kind": "long_phrase",
+   "text": "Har du husket å ta med ladekabelen til jobben i dag?",
+   "len": 52,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0137",
+   "kind": "long_phrase",
+   "text": "Hvis du får feber over 39 grader, bør du ringe lege.",
+   "len": 52,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0138",
+   "kind": "long_phrase",
+   "text": "Jeg skal jobbe 7,5 timer i dag, og kanskje litt til.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0139",
+   "kind": "long_phrase",
+   "text": "Det er lurt å sjekke værmeldingen før du drar på tur.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0140",
+   "kind": "long_phrase",
+   "text": "Kjøp en ny pakke med kaffe, for den siste er tom.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0141",
+   "kind": "long_phrase",
+   "text": "Jeg har bestilt en tur med båt til Hvaler i august.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0142",
+   "kind": "long_phrase",
+   "text": "Vi bor i en liten by på Romerike med hyggelige folk.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0143",
+   "kind": "long_phrase",
+   "text": "Hun skrev en lang tekst om vennskap og om å være ærlig.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0144",
+   "kind": "long_phrase",
+   "text": "Den gamle dørklokka har endelig begynt å fungere igjen.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0145",
+   "kind": "long_phrase",
+   "text": "Ekstra kaffe står på kjøkkenet, ta gjerne en kopp.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0146",
+   "kind": "long_phrase",
+   "text": "Ha en fin helg, og si hei til familien fra meg!",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0147",
+   "kind": "long_phrase",
+   "text": "Rommet er stort og lyst, med utsikt over hele byen.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0148",
+   "kind": "long_phrase",
+   "text": "Vi bruker mye tid på å planlegge reiser til utlandet.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0149",
+   "kind": "long_phrase",
+   "text": "Kan dere sende bekreftelse på e-post etter betaling?",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0150",
+   "kind": "long_phrase",
+   "text": "Mange vil ha ny bil, men det koster mye penger.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0151",
+   "kind": "long_phrase",
+   "text": "Vi har lagt ut en oppdatering med nye funksjoner i dag.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0152",
+   "kind": "long_phrase",
+   "text": "Lån gjerne boken min, men husk å levere den tilbake.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0153",
+   "kind": "long_phrase",
+   "text": "Etter vinteren kommer våren, og alt blir grønt.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0154",
+   "kind": "long_phrase",
+   "text": "Jeg har prøvd å bli vant til å stå opp tidlig hver dag.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0155",
+   "kind": "long_phrase",
+   "text": "Kan du sjekke om vi har nok egg og melk til kaken?",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0156",
+   "kind": "long_phrase",
+   "text": "Møtet om budsjettet er flyttet til onsdag kl. 13:00.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0157",
+   "kind": "long_phrase",
+   "text": "Pakken fra Kina kom fram etter tre uker, men skadet.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0158",
+   "kind": "long_phrase",
+   "text": "Det er mange turstier i Nordmarka, både lange og korte.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0159",
+   "kind": "long_phrase",
+   "text": "Legg telefonen i stua, så snakker vi en stund.",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0160",
+   "kind": "long_phrase",
+   "text": "Spisesalen stenger kl. 21:00, så husk å komme i tide.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0161",
+   "kind": "long_phrase",
+   "text": "Jeg har fått en ny jobb i Kristiansand fra august 2026.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0162",
+   "kind": "long_phrase",
+   "text": "Det var kaldt å vente på bussen, men toget var i tide.",
+   "len": 54,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0163",
+   "kind": "long_phrase",
+   "text": "Det er enklere å lage mat når kjøkkenet er ryddig.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0164",
+   "kind": "long_phrase",
+   "text": "Teksten har mange feil, men den er bedre enn sist.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0165",
+   "kind": "long_phrase",
+   "text": "Har du hørt at det kommer en ny sommerfilm i juni?",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0166",
+   "kind": "long_phrase",
+   "text": "Vi møtes utenfor kinoen klokka 19:45, ikke 20:00.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0167",
+   "kind": "long_phrase",
+   "text": "Jeg har en avtale hos optikeren i Drammen på fredag.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0168",
+   "kind": "long_phrase",
+   "text": "Vi gjør et forsøk med nye metoder i prosjektet vårt.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0169",
+   "kind": "long_phrase",
+   "text": "Er det mulig å få låne verktøyet ditt i helgen?",
+   "len": 47,
+   "split": "eval"
+  },
+  {
+   "id": "nb_lp_0170",
+   "kind": "long_phrase",
+   "text": "Kan jeg få en ekstra pute og et teppe til sofaen?",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0171",
+   "kind": "long_phrase",
+   "text": "Vi har mange planer for uka, men lite tid.",
+   "len": 42,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0172",
+   "kind": "long_phrase",
+   "text": "Kaffen er fortsatt varm, så vent litt før du drikker.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0173",
+   "kind": "long_phrase",
+   "text": "Jeg tar med brød, ost og litt frukt til tur i marka.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0174",
+   "kind": "long_phrase",
+   "text": "Lærerne har laget en plan for prøvene.",
+   "len": 38,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0175",
+   "kind": "long_phrase",
+   "text": "Kan du hjelpe meg med å fylle ut skjemaet fra NAV?",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0176",
+   "kind": "long_phrase",
+   "text": "Jeg må forberede meg til intervjuet, som er på torsdag.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0177",
+   "kind": "long_phrase",
+   "text": "Kaken er laget med havregryn, nøtter og sjokolade.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0178",
+   "kind": "long_phrase",
+   "text": "Bokhylla i stua er full, så jeg må finne mer plass.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0179",
+   "kind": "long_phrase",
+   "text": "Den nye bilen har plass til fem og mye bagasje.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0180",
+   "kind": "long_phrase",
+   "text": "Kunden ba om nye krav i prosjektet i dag.",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0181",
+   "kind": "long_phrase",
+   "text": "Jeg kan møte deg på kafeen klokka tre, hvis det passer.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0182",
+   "kind": "long_phrase",
+   "text": "Ta kontakt på telefon eller e-post ved spørsmål.",
+   "len": 48,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0183",
+   "kind": "long_phrase",
+   "text": "Vi har laget en sparplan for 2027.",
+   "len": 34,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0184",
+   "kind": "long_phrase",
+   "text": "Den gamle jakken er for liten, så jeg trenger en ny.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0185",
+   "kind": "long_phrase",
+   "text": "Vi spiser lunsj på terrassen når det er fint vær.",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0186",
+   "kind": "long_phrase",
+   "text": "Sjekk at dørene er låst før du går ut av leiligheten.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0187",
+   "kind": "long_phrase",
+   "text": "Jeg har lest om et nytt system for å sortere avfall.",
+   "len": 52,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0188",
+   "kind": "long_phrase",
+   "text": "Vi har tatt med mat til 40 personer på festen i år.",
+   "len": 51,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0189",
+   "kind": "long_phrase",
+   "text": "Fin tur langs elva, med fugler og blomster.",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0190",
+   "kind": "long_phrase",
+   "text": "Hun må ta en prøve i norsk på mandag klokka 09:00.",
+   "len": 50,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0191",
+   "kind": "long_phrase",
+   "text": "Han tok bilde av gruppen før de dro hjem.",
+   "len": 41,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0192",
+   "kind": "long_phrase",
+   "text": "Bruk mørk sjokolade til kaken, den smaker best.",
+   "len": 47,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0193",
+   "kind": "long_phrase",
+   "text": "Det er mye å lære før eksamen, så start tidlig i uka.",
+   "len": 53,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0194",
+   "kind": "long_phrase",
+   "text": "Vi kjørte gjennom Telemark og stoppet ved Gaustatoppen.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0195",
+   "kind": "long_phrase",
+   "text": "Lyset i gangen er ødelagt, så vi må ringe elektrikeren.",
+   "len": 55,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0196",
+   "kind": "long_phrase",
+   "text": "Siste sjanse til å melde seg på kurset, vær rask!",
+   "len": 49,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0197",
+   "kind": "long_phrase",
+   "text": "Vi har tatt med oss kaffe, kaker og et kart over byen.",
+   "len": 54,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0198",
+   "kind": "long_phrase",
+   "text": "Vi tar med hunden på tur i skogen hver søndag.",
+   "len": 46,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0199",
+   "kind": "long_phrase",
+   "text": "Har du prøvd den nye kafeen nede ved havna?",
+   "len": 43,
+   "split": "train"
+  },
+  {
+   "id": "nb_lp_0200",
+   "kind": "long_phrase",
+   "text": "Quizen starter kl. 20, og vi må være der før.",
+   "len": 45,
+   "split": "train"
+  }
+ ],
+ "eval_anchor": [
+  {
+   "id": "nb_ea_01",
+   "kind": "short_phrase",
+   "text": "Kjøp melk og brød",
+   "len": 17,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "nb_ea_02",
+   "kind": "short_phrase",
+   "text": "Ferge fra Moss",
+   "len": 14,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "nb_ea_03",
+   "kind": "short_phrase",
+   "text": "Koble til wifi",
+   "len": 14,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "nb_ea_04",
+   "kind": "short_phrase",
+   "text": "Løp 7 km, 35 min",
+   "len": 16,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "nb_ea_05",
+   "kind": "short_phrase",
+   "text": "Tålmodighet trengs i kø",
+   "len": 23,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "nb_ea_06",
+   "kind": "short_phrase",
+   "text": "Vi ses kl. 19:30!",
+   "len": 17,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "nb_ea_07",
+   "kind": "short_phrase",
+   "text": "Moms inkludert (25%)",
+   "len": 20,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "nb_ea_08",
+   "kind": "short_phrase",
+   "text": "Juli: ferie i Lofoten",
+   "len": 21,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "nb_ea_09",
+   "kind": "short_phrase",
+   "text": "Bok nr. 8 i serien",
+   "len": 18,
+   "split": "eval_anchor"
+  },
+  {
+   "id": "nb_ea_10",
+   "kind": "short_phrase",
+   "text": "Skriv a=1, b=2",
+   "len": 14,
+   "split": "eval_anchor"
+  }
+ ]
+}
