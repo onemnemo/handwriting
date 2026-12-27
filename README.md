@@ -1,74 +1,40 @@
-# Handwriting collection site
+# Handwriting data collection
 
-A single static page (`index.html`) that collects online handwriting samples and stores them in Supabase.
+The website that collects online handwriting samples (pen position, timing, and pressure) to train and evaluate open-source handwriting recognition models. The models run on the device and are also used in the note-taking app Grapho.
 
-## Setup
+Contributors choose a language (English, German, Norwegian, Polish or Chinese) and write the prompts they are shown, preferably with a stylus. No account is needed.
 
-1. Create a Supabase project and pick an EU region (this one runs in Ireland).
-2. Open the SQL editor and run `schema.sql`.
-3. In Project Settings, API: copy the Project URL and the anon / publishable key.
-4. Open `index.html` and fill in the `CONFIG` block at the top of the script:
-   `supabaseUrl`, `supabaseAnonKey`, `controller` (your team or organisation name), `contactEmail` and `region`.
-   The anon key is meant to be public. With this schema it can only call `start_session` and `submit_sample`.
-5. Deploy the folder to any static host: Cloudflare Pages, Netlify (drag and drop) or GitHub Pages.
+## Data and privacy
 
-With an empty `supabaseUrl` the page runs in preview mode and uploads nothing.
+- Stored: pen strokes, the prompt, and the optional answers about hand, style and input. No name or email address.
+- Samples are not sold.
+- Samples are included in the public dataset only with separate consent.
+- Contributors can delete everything they wrote with their contribution code.
 
-## Prompt corpus
+The full privacy notice is on the page.
 
-`corpus/<lang>.json` holds the prompts (words, short and long phrases, eval items and 10 shared eval anchors per language). The page loads the file for the chosen language and falls back to the short built-in lists if it is missing. Sentences longer than the drawing pad can fit are skipped automatically. Anchors are shown to every contributor now and then (about 10% of sentence prompts, each at most once per session) so writers can be compared on the same text. Samples can be matched back to corpus ids and splits by `language` + `prompt`.
+## How it works
 
-## Data format
+The site is a plain web page without a build step, plus a Postgres database at Supabase.
 
-Each row in `samples` is one written word or sentence.
+| File | What it does |
+|---|---|
+| `index.html`, `style.css`, `app.js` | The page |
+| `prompts.js`, `phrases.js`, `corpus/` | Choose what someone writes next |
+| `checks.js` | Asks when a sample looks incomplete |
+| `outbox.js` | Keeps each sample on the device until the database has it |
+| `ink.js`, `tools/ink.py` | The compact stroke format |
+| `schema.sql` | Tables, limits and the four functions that visitors can call |
+| `tools/export.py` | Downloads the samples and shows what is still missing |
 
-- `prompt`: the word or sentence shown
-- `kind`: `word` or `phrase`
-- `language`: the language the contributor picked (`en`, `de`, `pl`, `nb`, `zh`). Add more in `CONFIG.languages`.
-- `strokes`: array of strokes, each an array of `[x, y, t, pressure]`
-  - `x`, `y` in CSS pixels, origin top left of the drawing area
-  - `t` in milliseconds since the first point of that word
-  - `pressure` 0 to 1 (0.5 for mouse or devices without pressure)
-- `width`, `height`: drawing area size, for normalising
-- `input_type`: pen, touch or mouse
+A mixed session of 25 prompts has 7 words, 12 sentences, 4 prompts with numbers and symbols, and 2 that every contributor gets. Most sentences are put together on the spot. In a simulation of 500 people, about three out of four sentences were different, and in Chinese about two out of three.
 
-The dashed guide line sits at 64% of the drawing area height. It is not part of the data.
+[SETUP.md](SETUP.md) explains how to run your own copy.
 
-## Exporting
+## Contributing code
 
-Everything (for training):
+Corrections to the sentences in your own language are welcome. They are in `phrases.js`, and any combination of the parts has to be correct. Run `npm test` and `python tests/test_export.py` before you open a pull request.
 
-```sql
-select s.id, s.prompt, s.strokes, s.width, s.height, s.input_type, s.created_at
-from samples s;
-```
+## Licence
 
-Only samples whose contributor ticked the public dataset box:
-
-```sql
-select s.prompt, s.strokes, s.width, s.height, s.input_type
-from samples s join sessions x on x.id = s.session_id
-where x.consent_public;
-```
-
-How much you have per language:
-
-```sql
-select language, count(*) from samples group by language order by 2 desc;
-```
-
-Use the SQL editor's CSV download, or `psql` with the database connection string.
-
-## Deletion requests
-
-Contributors get their contribution code (the session id) at the end. To delete everything they wrote:
-
-```sql
-delete from sessions where id = 'THEIR-CODE-HERE';
-```
-
-Samples are removed with it (cascade).
-
-## Changing the consent text
-
-If you change what the data is used for, bump `consentVersion` in `CONFIG`. Each session stores the version its contributor agreed to.
+The code is under the [MIT licence](LICENSE). The font Atkinson Hyperlegible is under the [SIL Open Font License](fonts/OFL.txt). The handwriting itself is not part of this repository.
