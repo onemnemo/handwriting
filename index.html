@@ -3,349 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://*.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Handwriting Data Collection</title>
-<meta name="claude:search" content="A handwriting collection page for building an open-source handwriting recognition dataset. Contributors select a language, prompt type and count, accept a GDPR consent form, and write prompted words or sentences on a drawing pad.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<style>
-:root{
-  color-scheme:light dark;
-  --bg:light-dark(#ffffff,#141414);
-  --pad:light-dark(#ffffff,#181818);
-  --ink:light-dark(#111111,#eaeaea);
-  --mute:light-dark(#555555,#9a9a9a);
-  --line:light-dark(#d4d4d4,#333333);
-  --line-strong:light-dark(#999999,#555555);
-  --btn:light-dark(#f6f6f6,#202020);
-  --accent:light-dark(#1a3f7a,#7aa2e3);
-  --onaccent:light-dark(#ffffff,#0e1726);
-  --serif:"STIX Two Text",Georgia,"Times New Roman",serif;
-  --prompt:"Atkinson Hyperlegible","PingFang SC","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;
-  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-
-*{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{
-  margin:0;
-  background:var(--bg);
-  color:var(--ink);
-  font:17px/1.6 var(--serif);
-  font-variant-numeric:tabular-nums;
-  overflow-x:clip;
-}
-a{color:var(--accent)}
-hr{border:0;border-top:1px solid var(--line);margin:24px 0}
-button,input{font:inherit;color:inherit}
-button{
-  touch-action:manipulation;
-  cursor:pointer;
-  min-height:36px;
-  padding:5px 14px;
-  border:1px solid var(--line-strong);
-  border-radius:2px;
-  background:var(--btn);
-  font-size:15px;
-  line-height:1.25;
-}
-button:hover:not(:disabled){border-color:var(--ink)}
-button:focus-visible,input:focus-visible,summary:focus-visible{
-  outline:2px solid var(--accent);
-  outline-offset:2px;
-}
-button:disabled{opacity:.4;cursor:default}
-.primary{
-  background:var(--accent);
-  color:var(--onaccent);
-  border-color:var(--accent);
-}
-[hidden]{display:none!important}
-@media (pointer:coarse){
-  button{min-height:44px;padding:8px 16px}
-}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-
-/* ----- Start screen ----- */
-#start{
-  max-width:660px;
-  margin:0 auto;
-  padding:clamp(28px,6vw,56px) max(20px,env(safe-area-inset-left)) 64px max(20px,env(safe-area-inset-right));
-}
-h1{
-  font-size:clamp(28px,4.5vw,34px);
-  font-weight:600;
-  line-height:1.18;
-  margin:0 0 6px;
-}
-.byline{
-  margin:0 0 20px;
-  color:var(--mute);
-  font-size:15px;
-}
-.lead{margin:0 0 10px}
-.note{margin:0;font-size:15px;color:var(--mute)}
-h2{
-  font-size:18px;
-  font-weight:600;
-  margin:0 0 14px;
-}
-
-.options{
-  display:grid;
-  grid-template-columns:110px 1fr;
-  gap:12px 16px;
-  align-items:baseline;
-}
-.options .lbl{
-  font-size:15px;
-  color:var(--mute);
-}
-.amounts{
-  display:flex;
-  flex-wrap:wrap;
-  gap:6px;
-}
-.amounts button{
-  background:var(--bg);
-  border-color:var(--line);
-}
-.amounts button[aria-pressed=true]{
-  background:var(--ink);
-  color:var(--bg);
-  border-color:var(--ink);
-}
-
-.consent{
-  display:flex;
-  flex-direction:column;
-  gap:12px;
-  margin-bottom:22px;
-}
-.consent label{
-  display:flex;
-  gap:10px;
-  align-items:flex-start;
-  cursor:pointer;
-  font-size:16px;
-  line-height:1.5;
-}
-.consent input{
-  width:16px;
-  height:16px;
-  margin:5px 0 0;
-  flex:none;
-  accent-color:var(--accent);
-}
-.opt{
-  color:var(--mute);
-  font-style:italic;
-}
-#go{
-  padding:8px 24px;
-  font-size:16px;
-}
-.demo{
-  margin:14px 0 0;
-  font-size:14px;
-  font-style:italic;
-  color:var(--mute);
-}
-
-details{margin-top:4px}
-summary{
-  cursor:pointer;
-  font-weight:600;
-  font-size:16px;
-  padding:6px 0;
-}
-details h3{
-  font-size:15px;
-  font-weight:600;
-  margin:16px 0 2px;
-}
-details p{
-  margin:0;
-  font-size:15px;
-  color:var(--mute);
-}
-
-@media (max-width:560px){
-  .options{grid-template-columns:1fr;gap:6px}
-  .options .lbl{margin-top:8px}
-  .options .lbl:first-child{margin-top:0}
-  #go{width:100%}
-}
-
-/* ----- Writing screen ----- */
-#write{
-  -webkit-user-select:none;
-  user-select:none;
-  -webkit-touch-callout:none;
-  position:fixed;
-  inset:0;
-  display:flex;
-  flex-direction:column;
-  background:var(--bg);
-  padding:max(10px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));
-  gap:12px;
-}
-.top{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  padding-bottom:8px;
-  border-bottom:1px solid var(--line);
-}
-#count{font-size:15px;font-weight:600}
-#meta{font-size:14px;color:var(--mute)}
-.spacer{flex:1}
-#sync{font-size:14px;font-style:italic;color:var(--mute)}
-.bar{
-  height:2px;
-  background:var(--line);
-  margin-top:-13px;
-  overflow:hidden;
-  flex:none;
-}
-.bar i{
-  display:block;
-  height:100%;
-  width:0;
-  background:var(--accent);
-  transition:width .2s;
-}
-#word{
-  font-family:var(--prompt);
-  align-self:center;
-  font-size:clamp(30px,5.5vw,50px);
-  font-weight:700;
-  line-height:1.18;
-  margin:6px 0 2px;
-  text-align:center;
-  overflow-wrap:anywhere;
-  max-width:100%;
-}
-#word.long{
-  font-size:clamp(21px,3.4vw,32px);
-  font-weight:400;
-  line-height:1.32;
-}
-.padwrap{
-  position:relative;
-  flex:1;
-  min-height:160px;
-  border:1px solid var(--line-strong);
-  border-radius:2px;
-  background:var(--pad);
-  overflow:hidden;
-}
-.padwrap::after{
-  content:"";
-  position:absolute;
-  left:4%;
-  right:4%;
-  top:65%;
-  border-top:1px dashed var(--line-strong);
-  opacity:.7;
-  pointer-events:none;
-}
-#pad{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  touch-action:none;
-  color:var(--ink);
-  cursor:crosshair;
-}
-.tools{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:8px;
-  flex-wrap:wrap;
-}
-.tools-left{
-  display:flex;
-  gap:8px;
-  flex-wrap:wrap;
-}
-#next{min-width:120px}
-@media (max-width:520px){
-  .tools-left{flex:1}
-  .tools-left button{flex:1}
-  #next{width:100%}
-}
-
-/* ----- Done screen ----- */
-#done{
-  max-width:660px;
-  margin:0 auto;
-  padding:clamp(36px,8vw,64px) max(20px,env(safe-area-inset-left)) 56px max(20px,env(safe-area-inset-right));
-}
-.summary-line{
-  margin:10px 0 0;
-  font-size:18px;
-}
-.code p{
-  margin:0 0 10px;
-  color:var(--mute);
-  font-size:15px;
-}
-.code-box{
-  display:flex;
-  gap:10px;
-  align-items:center;
-  flex-wrap:wrap;
-  padding:10px 12px;
-  border:1px solid var(--line);
-  border-radius:2px;
-  background:var(--btn);
-}
-.code code{
-  flex:1;
-  font:14px/1.4 var(--mono);
-  overflow-wrap:anywhere;
-}
-.again{
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  margin-top:24px;
-}
-</style>
+<meta name="description" content="Online handwriting samples to train and evaluate open-source handwriting recognition models.">
+<meta property="og:title" content="Handwriting Data Collection">
+<meta property="og:description" content="Online handwriting samples to train and evaluate open-source handwriting recognition models.">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/AtkinsonHyperlegible-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
 </head>
 <body>
 
 <main id="start">
   <h1>Handwriting Data Collection</h1>
-  <p class="byline"><span class="ctrl"></span> &middot; Consent version <span class="ver"></span></p>
+  <p class="byline">The Mnemo team &middot; Consent version <span id="version"></span></p>
   <p class="lead">We are collecting online handwriting samples (pen position, timing, and pressure) to train and evaluate open-source handwriting recognition models.</p>
-  <p class="note">Please write in your natural handwriting using a stylus or touchscreen if available (mouse also works), keeping each prompt on a single line.</p>
+  <p class="note">Please write in your natural handwriting using a stylus or touchscreen if available (mouse also works), keeping each prompt on a single line. On a phone, landscape fits longer prompts.</p>
 
   <hr>
 
   <h2>Session setup</h2>
   <div class="options">
-    <div class="lbl">Language</div>
-    <div class="amounts" id="langs"></div>
+    <div class="lbl" id="l-lang">Language</div>
+    <div class="amounts" id="langs" role="radiogroup" aria-labelledby="l-lang"></div>
 
-    <div class="lbl">Prompts</div>
-    <div class="amounts" id="kinds">
-      <button type="button" data-k="word" aria-pressed="false">Words</button>
-      <button type="button" data-k="phrase" aria-pressed="false">Sentences</button>
-      <button type="button" data-k="mixed" aria-pressed="true">Mixed</button>
+    <div class="lbl" id="l-kind">Prompts</div>
+    <div class="amounts" id="kinds" role="radiogroup" aria-labelledby="l-kind">
+      <label><input type="radio" name="kind" value="word"><span>Words</span></label>
+      <label><input type="radio" name="kind" value="phrase"><span>Sentences</span></label>
+      <label><input type="radio" name="kind" value="mixed" checked><span>Mixed</span></label>
     </div>
 
-    <div class="lbl">Count</div>
-    <div class="amounts" id="amounts">
-      <button type="button" data-n="10" aria-pressed="false">10</button>
-      <button type="button" data-n="25" aria-pressed="true">25</button>
-      <button type="button" data-n="50" aria-pressed="false">50</button>
-      <button type="button" data-n="0" aria-pressed="false">Endless</button>
+    <div class="lbl" id="l-amount">Count</div>
+    <div class="amounts" id="amounts" role="radiogroup" aria-labelledby="l-amount">
+      <label><input type="radio" name="amount" value="10"><span>10</span></label>
+      <label><input type="radio" name="amount" value="25" checked><span>25</span></label>
+      <label><input type="radio" name="amount" value="50"><span>50</span></label>
+      <label><input type="radio" name="amount" value="0"><span>Endless</span></label>
+    </div>
+  </div>
+
+  <hr>
+
+  <h2>Your handwriting <span class="opt">(optional)</span></h2>
+  <div class="options">
+    <div class="lbl" id="l-hand">Hand</div>
+    <div class="amounts" id="hands" role="radiogroup" aria-labelledby="l-hand">
+      <label><input type="radio" name="hand" value="right"><span>Right</span></label>
+      <label><input type="radio" name="hand" value="left"><span>Left</span></label>
+      <label><input type="radio" name="hand" value="both"><span>Both</span></label>
+    </div>
+
+    <div class="lbl" id="l-style">Style</div>
+    <div class="amounts" id="styles" role="radiogroup" aria-labelledby="l-style">
+      <label><input type="radio" name="style" value="print"><span>Print</span></label>
+      <label><input type="radio" name="style" value="cursive"><span>Cursive</span></label>
+      <label><input type="radio" name="style" value="mixed"><span>Mixed</span></label>
+    </div>
+
+    <div class="lbl" id="l-tool">Input</div>
+    <div class="amounts" id="tools" role="radiogroup" aria-labelledby="l-tool">
+      <label><input type="radio" name="tool" value="apple-pencil"><span>Apple Pencil</span></label>
+      <label><input type="radio" name="tool" value="s-pen"><span>S Pen</span></label>
+      <label><input type="radio" name="tool" value="other-pen"><span>Other stylus</span></label>
+      <label><input type="radio" name="tool" value="finger"><span>Finger</span></label>
+      <label><input type="radio" name="tool" value="mouse"><span>Mouse</span></label>
     </div>
   </div>
 
@@ -353,63 +77,72 @@ details p{
 
   <h2>Consent</h2>
   <div class="consent">
-    <label><input type="checkbox" id="c-train"><span>I agree that the handwriting I submit is stored and used to train handwriting recognition models, which will be released as open source. I have read the privacy notice below.</span></label>
-    <label><input type="checkbox" id="c-age"><span>I am <span class="age">16</span> years of age or older.</span></label>
-    <label><input type="checkbox" id="c-public"><span>I also allow my samples to be included in a public dataset, if one is released. <span class="opt">(optional)</span></span></label>
+    <label><input type="checkbox" id="c-train"><span>I agree that the handwriting I submit is stored and used to train handwriting recognition models, which will be released as open source and used in the note-taking app Grapho. I have read the privacy notice below.</span></label>
+    <label><input type="checkbox" id="c-age"><span>I am 16 years of age or older.</span></label>
+    <label><input type="checkbox" id="c-public"><span>I also allow my samples to be included in a public dataset. <span class="opt">(optional)</span></span></label>
   </div>
 
   <button type="button" class="primary" id="go" disabled>Start writing</button>
-  <p class="demo" id="demo" hidden>Preview mode: no database is connected, so nothing leaves this device.</p>
 
   <hr>
 
   <details>
     <summary>Privacy notice</summary>
     <h3>Controller</h3>
-    <p><span class="ctrl"></span>. Contact: <a class="mail"></a></p>
+    <p>The Mnemo team. Contact: <a href="mailto:privacy@mnemo.one">privacy@mnemo.one</a></p>
     <h3>Data collected</h3>
-    <p>The pen strokes you draw (position, timing, and pressure), the prompted text, your drawing area dimensions, input type (pen, finger, or mouse), and submission timestamp. We do not ask for your name or email address, and IP addresses are not part of the dataset. Our hosting provider retains short-lived technical logs.</p>
+    <p>The pen strokes you draw (position, timing, and pressure), the prompted text, your drawing area dimensions, input type (pen, finger, or mouse), submission timestamp, and your answers about hand, style, and input if you give them. We do not ask for your name or email address.</p>
+    <h3>IP addresses</h3>
+    <p>IP addresses are not part of the dataset. To prevent spam we count uploads per address, using a hash that cannot be linked to your samples and is deleted the next day the site is used. Our hosting provider retains short-lived technical logs.</p>
     <h3>Purpose and legal basis</h3>
-    <p>Training and evaluating handwriting recognition models, based on your consent (GDPR Article 6(1)(a)).</p>
+    <p>Training and evaluating handwriting recognition models, based on your consent (GDPR Article 6(1)(a)). We do not sell your samples.</p>
     <h3>Publication</h3>
-    <p>The trained models are released as open source. Your handwriting samples are included in a public dataset only if you check the optional consent box above.</p>
+    <p>The trained models are released free of charge under an open-source license. Your handwriting samples are included in the public dataset only if you check the optional consent box above. They are published without your contribution code, but handwriting can be recognisable, and published copies cannot be recalled.</p>
     <h3>Storage and retention</h3>
-    <p>Stored within the EU (<span class="region"></span>) until the project ends or you request deletion.</p>
+    <p>Stored within the EU (Ireland) until the project ends or you request deletion. Your browser stores your contribution code, your settings, the prompts you have had, and samples that have not been uploaded yet.</p>
     <h3>Your rights</h3>
-    <p>You may ask to inspect or delete your samples and withdraw consent at any time using the contribution code provided at the end of your session. Withdrawal does not affect models already trained or released. You have the right to lodge a complaint with Datatilsynet, the Norwegian Data Protection Authority.</p>
+    <p>You may ask to inspect or delete your samples and withdraw consent at any time using your contribution code. Withdrawal does not affect models already trained or released. You have the right to lodge a complaint with Datatilsynet, the Norwegian Data Protection Authority.</p>
     <h3>Please note</h3>
     <p>Only write the displayed prompt. Do not write your name, signature, or any personally identifying information.</p>
   </details>
+
+  <details>
+    <summary>Delete your samples</summary>
+    <p>Enter your contribution code to delete everything submitted with it.</p>
+    <div class="delete"><input class="code-in" id="code-in" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Contribution code"><button type="button" id="delete">Delete</button></div>
+    <p id="delete-note" role="status"></p>
+  </details>
 </main>
 
-<section id="write" hidden>
+<main id="write" hidden>
   <div class="top">
     <span id="count"></span>
-    <span id="meta"></span>
     <span class="spacer"></span>
-    <span id="sync"></span>
+    <span id="sync" role="status"></span>
     <button type="button" id="finish">Finish</button>
   </div>
   <div class="bar" id="bar"><i></i></div>
-  <div id="word"></div>
-  <div class="padwrap"><canvas id="pad"></canvas></div>
+  <div id="word" aria-live="polite"></div>
+  <div class="padwrap"><canvas id="pad" aria-label="Writing area"></canvas><p id="hint" role="status"></p></div>
   <div class="tools">
     <div class="tools-left">
       <button type="button" id="undo" title="Undo (Ctrl+Z)" disabled>Undo</button>
       <button type="button" id="clear" disabled>Clear</button>
       <button type="button" id="skip">Skip</button>
+      <button type="button" id="previous" title="Write the previous prompt again" disabled>Previous</button>
     </div>
     <button type="button" class="primary" id="next" title="Submit and continue (Enter)" disabled>Next</button>
   </div>
-</section>
+</main>
 
 <main id="done" hidden>
   <h1>Thank you</h1>
-  <p class="summary-line"><strong id="done-n">0</strong> <span id="done-msg"></span></p>
+  <p class="summary-line" id="done-text"></p>
+  <p class="note" id="done-sync" role="status"></p>
   <hr>
   <div class="code">
     <h2>Contribution code</h2>
-    <p>Keep this identifier if you later want to request access to or deletion of your samples.</p>
+    <p>Keep it if you may want to delete your samples later. This device remembers it, but only until its browser data is cleared.</p>
     <div class="code-box"><code id="code"></code><button type="button" id="copy">Copy</button></div>
   </div>
   <div class="again">
@@ -418,470 +151,6 @@ details p{
   </div>
 </main>
 
-<script>
-{
-/* ===== Configuration: fill these in before publishing ===== */
-const CONFIG = {
-  supabaseUrl: "https://liajqxbduqyuupapndrc.supabase.co",
-  supabaseAnonKey: "sb_publishable_vWD7_4Xk5dM0J2oz-pRPmw_rojNjBB9",
-  controller: "The Mnemo team",
-  contactEmail: "privacy@mnemo.one",
-  region: "Ireland",
-  minAge: 16,
-  consentVersion: "2026-12-15",
-
-  // Corpus loading options:
-  // 1) If useSupabasePrompts is true, prompts are fetched via RPC get_balanced_prompts.
-  // 2) Otherwise, the page loads `${corpusBaseUrl}/${lang.code}.json` (generated by your corpus pipeline).
-  // 3) If neither is reachable, it falls back seamlessly to the embedded starter lists below.
-  useSupabasePrompts: false,
-  corpusBaseUrl: "./corpus",
-  proceduralRate: 0.12,
-  anchorRate: 0.1,        // Share of prompts taken from the shared eval anchors (each at most once per session)   // Share of prompts dynamically generated as numbers/dates/times/prices (0 to disable)
-  minStrokeLengthPx: 14,  // Prevents accidental single-dot submissions
-
-  languages: [
-    { code: "en", name: "English", phrases: ["We left the harbour at 6.", "Buy milk, eggs and bread.", "The train leaves at 14:35.", "It rained all week.", "Turn left at the bakery.", "Please don't forget your keys!", "How many stars tonight?", "He paid $12.50 for tickets.", "The library closes early.", "I'll call you at home.", "Need 3 cups of flour.", "Is this seat taken?", "Built in 1887.", "Back in 10 minutes.", "Send photos from Friday.", "Bring an extra jacket."],
-      words: [
-      "the","and","people","water","house","quick","brown","fox","jumps","over","lazy","dog","apple","river","mountain",
-      "yellow","window","garden","music","letter","number","paper","pencil","school","doctor","heart","light","night",
-      "morning","evening","coffee","bread","butter","winter","summer","autumn","travel","station","bridge","forest",
-      "island","ocean","planet","rocket","simple","strange","quiet","happy","little","enough","through","thought",
-      "rhythm","knowledge","question","answer","because","between","together","yesterday","tomorrow","probably",
-      "beautiful","Friday","Wednesday","London","PDF","URL","TODO","Why?","don't","e-mail","42","1999","3.14","07:30"
-    ]},
-    { code: "de", name: "Deutsch", phrases: ["Der Zug fährt um 9 Uhr ab.", "Wir trinken morgens Kaffee.", "Die Straße ist nass.", "Können Sie mir helfen?", "Im Winter fällt viel Schnee.", "Sie wohnt in Köln.", "Das Frühstück ist fertig.", "Über die Brücke zu Fuß.", "Vergiss die Schlüssel nicht!", "Wie spät ist es?", "Morgen ins Schwimmbad.", "3 Äpfel und 2 Birnen."],
-      words: [
-      "Straße","Mädchen","schön","Brücke","Größe","Käse","Fußball","über","Bäckerei","Frühstück","Hund","Haus",
-      "Wasser","Zeitung","Schmetterling","Kühlschrank","weiß","heißen","Äpfel","Öl","Übung","grün","Mutter","Vater",
-      "Freund","Arbeit","Wohnung","Zucker","Fenster","Stuhl","morgen","gestern","warum","vielleicht","zwölf","Löwe",
-      "Tür","Gemüse","Geschwindigkeit","Donnerstag"
-    ]},
-    { code: "pl", name: "Polski", phrases: ["Pociąg odjeżdża o 8:15.", "Jutro idziemy do kina.", "Czy możesz mi pomóc?", "Kot śpi na parapecie.", "Zimą jest dużo śniegu.", "Chleb, masło i dwa jabłka.", "Nie zapomnij zamknąć drzwi!", "Która jest godzina?", "Wczoraj padał deszcz.", "Łódź płynie przez rzekę."],
-      words: [
-      "źdźbło","żółw","gęś","jabłko","dziękuję","cześć","książka","mąż","ręka","słońce","pięć","łódź","źródło","ćma",
-      "śnieg","żaba","chleb","woda","szkoła","przyjaciel","miłość","jutro","wczoraj","dlaczego","może","róża",
-      "pszczoła","chrząszcz","ząb","kość","język","rzeka","góra","miasto","dom","kot","pies","Łódź","Środa","Życie"
-    ]},
-    { code: "nb", name: "Norsk", phrases: ["Bussen går klokka 07:45.", "Vi gikk tur i fjellet.", "Kan du kjøpe melk og brød?", "Det snødde i Trondheim.", "Husk å låse døra!", "Hvor mye koster billetten?", "Møtet er flyttet til torsdag.", "Vi så nordlyset fra hytta.", "Ålesund ligger ved kysten.", "Østfold har milde somre."],
-      words: [
-      "og","ikke","hjem","skole","fjell","sjø","båt","øye","ære","blåbær","smørbrød","kjøkken","høst","våren",
-      "lærer","jordbær","gøy","hjerte","brød","kaffe","mørke","lys","rød","grønn","gul","Trondheim","Bergen",
-      "Ålesund","Østfold","Ærlig","sykkel","fotball","regnvær","snø","hvorfor","kanskje","språk","dør","tusen"
-    ]},
-    { code: "zh", name: "中文 (简体)", phrases: ["今天天气很好。", "我们明天去学校。", "你喜欢喝茶吗？", "火车八点出发。", "我的猫在睡觉。", "请把门关上。", "这本书很有意思。", "周末去爬山吧。", "现在几点了？", "北京的冬天很冷。"],
-      words: [
-      "你好","谢谢","中国","学校","老师","朋友","水","火","山","人","大","小","天气","今天","明天","昨天","电话",
-      "电脑","书","汉字","学习","工作","医生","苹果","米饭","喝茶","北京","上海","爸爸","妈妈","猫","狗","红色",
-      "绿色","星期一","时间","快乐","飞机","火车","我们"
-    ]}
-  ]
-};
-/* ========================================================== */
-
-const live = !!(CONFIG.supabaseUrl && CONFIG.supabaseAnonKey);
-const $ = s => document.querySelector(s);
-const uuid = () => crypto.randomUUID ? crypto.randomUUID() :
-  "10000000-1000-4000-8000-100000000000".replace(/[018]/g, c => (c ^ crypto.getRandomValues(new Uint8Array(1))[0] & 15 >> c / 4).toString(16));
-const rpcHeaders = () => Object.assign(
-  { apikey: CONFIG.supabaseAnonKey, "Content-Type": "application/json" },
-  CONFIG.supabaseAnonKey.startsWith("eyJ") ? { Authorization: "Bearer " + CONFIG.supabaseAnonKey } : {}
-);
-
-document.querySelectorAll(".ctrl").forEach(e => e.textContent = CONFIG.controller);
-document.querySelectorAll(".mail").forEach(e => { e.textContent = CONFIG.contactEmail; e.href = "mailto:" + CONFIG.contactEmail; });
-document.querySelectorAll(".region").forEach(e => e.textContent = CONFIG.region);
-document.querySelectorAll(".age").forEach(e => e.textContent = CONFIG.minAge);
-document.querySelectorAll(".ver").forEach(e => e.textContent = CONFIG.consentVersion);
-$("#demo").hidden = live;
-
-const show = id => { for (const v of ["start", "write", "done"]) $("#" + v).hidden = v !== id; if (id === "write") fit(); };
-
-/* ----- Start screen ----- */
-const nav = (navigator.language || "en").toLowerCase();
-let lang = CONFIG.languages.find(l => nav.startsWith(l.code) || (l.code === "nb" && /^(no|nn)/.test(nav))) || CONFIG.languages[0];
-const langBox = $("#langs");
-CONFIG.languages.forEach(l => {
-  const b = document.createElement("button");
-  b.type = "button"; b.textContent = l.name; b.dataset.code = l.code;
-  b.setAttribute("aria-pressed", l === lang);
-  langBox.append(b);
-});
-langBox.addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
-  lang = CONFIG.languages.find(l => l.code === b.dataset.code);
-  for (const x of langBox.children) x.setAttribute("aria-pressed", x === b);
-  loadCorpus(lang);
-});
-
-let kindMode = "mixed";
-$("#kinds").addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
-  kindMode = b.dataset.k;
-  for (const x of $("#kinds").children) x.setAttribute("aria-pressed", x === b);
-});
-
-let target = 25;
-$("#amounts").addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
-  target = +b.dataset.n;
-  for (const x of $("#amounts").children) x.setAttribute("aria-pressed", x === b);
-});
-
-const req = [$("#c-train"), $("#c-age")];
-const check = () => $("#go").disabled = !req.every(c => c.checked);
-req.forEach(c => c.addEventListener("change", check));
-
-let sessionId = null, sessionPublicOk = null, roundDone = 0, total = 0;
-// GDPR fix: changing optional public-dataset consent starts a fresh session
-$("#c-public").addEventListener("change", () => {
-  if (sessionId && $("#c-public").checked !== sessionPublicOk) { sessionId = null; total = 0; }
-});
-$("#go").addEventListener("click", () => {
-  if (!sessionId) {
-    sessionId = uuid();
-    sessionPublicOk = $("#c-public").checked;
-    send("start_session", { p_id: sessionId, p_consent_version: CONFIG.consentVersion, p_public_ok: sessionPublicOk, p_mode: target ? String(target) : "endless" });
-  }
-  begin();
-});
-
-/* ----- Upload queue (sequential, retries on network errors) ----- */
-const queue = []; let busy = false, delay = 1000;
-function send(fn, body) { queue.push({ fn, body }); status(); flush(); }
-async function post({ fn, body }) {
-  if (!live) { await new Promise(r => setTimeout(r, 120)); return; }
-  const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/rpc/${fn}`, {
-    method: "POST", headers: rpcHeaders(), body: JSON.stringify(body)
-  });
-  if (r.ok) return;
-  if (r.status >= 400 && r.status < 500 && r.status !== 408 && r.status !== 429) { console.warn("Rejected", fn, await r.text()); return; }
-  throw new Error("HTTP " + r.status);
-}
-async function flush() {
-  if (busy) return; busy = true;
-  while (queue.length) {
-    try { await post(queue[0]); queue.shift(); delay = 1000; status(); }
-    catch { status(true); setTimeout(flush, delay); delay = Math.min(delay * 2, 30000); break; }
-  }
-  busy = false;
-}
-function status(failed) {
-  const t = failed ? "Offline, retrying" : queue.length ? "Saving…" : "";
-  $("#sync").textContent = t;
-  if (!$("#done").hidden) doneMsg();
-}
-addEventListener("beforeunload", e => { if (queue.length) e.preventDefault(); });
-
-/* ----- Corpus loader + procedural numeric generator ----- */
-const corpusCache = new Map();
-function fallbackPool(l) {
-  return {
-    word: [...(l.words || [])],
-    short_phrase: [...(l.phrases || [])],
-    long_phrase: [],
-    anchor: []
-  };
-}
-function parseCorpusJson(data, l) {
-  const pool = { word: [], short_phrase: [], long_phrase: [], anchor: [] };
-  if (Array.isArray(data.items)) {
-    for (const it of data.items) {
-      if (!it || typeof it.text !== "string" || !it.text.trim()) continue;
-      const t = it.text.trim();
-      if (it.kind === "word") pool.word.push(t);
-      else if (it.kind === "long_phrase") pool.long_phrase.push(t);
-      else pool.short_phrase.push(t);
-    }
-    if (Array.isArray(data.eval_anchor)) {
-      for (const a of data.eval_anchor) {
-        const t = typeof a === "string" ? a.trim() : (a && a.text ? a.text.trim() : "");
-        if (t) pool.anchor.push(t);
-      }
-    }
-  } else {
-    if (Array.isArray(data.words)) pool.word.push(...data.words);
-    if (Array.isArray(data.short_phrases)) pool.short_phrase.push(...data.short_phrases);
-    if (Array.isArray(data.phrases)) pool.short_phrase.push(...data.phrases);
-    if (Array.isArray(data.long_phrases)) pool.long_phrase.push(...data.long_phrases);
-  }
-  if (!pool.word.length && !pool.short_phrase.length && !pool.long_phrase.length) return fallbackPool(l);
-  return pool;
-}
-async function loadCorpus(l) {
-  if (corpusCache.has(l.code)) return corpusCache.get(l.code);
-  const p = (async () => {
-    if (CONFIG.corpusBaseUrl) {
-      try {
-        const r = await fetch(`${CONFIG.corpusBaseUrl}/${l.code}.json`, { cache: "no-cache" });
-        if (r.ok) return parseCorpusJson(await r.json(), l);
-      } catch {}
-    }
-    return fallbackPool(l);
-  })();
-  corpusCache.set(l.code, p);
-  return p;
-}
-loadCorpus(lang); // prefetch default language on page load
-
-const ri = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
-const pick = a => a[Math.floor(Math.random() * a.length)];
-const pad2 = n => String(n).padStart(2, "0");
-function genProcedural(code) {
-  const d = pad2(ri(1, 28)), m = pad2(ri(1, 12)), y = ri(1985, 2028);
-  const hh = pad2(ri(6, 22)), mm = pick(["00", "05", "10", "15", "20", "30", "40", "45", "50", "55"]);
-  const a = ri(2, 49), b = ri(2, 29), pct = ri(1, 99), dec = `${ri(0, 99)}.${ri(1, 99)}`;
-  const modes = [
-    () => `${hh}:${mm}`,
-    () => `${pct}%`,
-    () => code === "en" || code === "zh" ? dec : dec.replace(".", ","),
-    () => `${a} + ${b} = ${a + b}`,
-    () => `${a + b} - ${b} = ${a}`,
-    () => code === "zh" ? `${y}年${Number(m)}月${Number(d)}日` : code === "en" ? `${y}-${m}-${d}` : `${d}.${m}.${y}`,
-    () => code === "nb" ? `kr ${ri(15, 990)},-`
-        : code === "de" ? `${ri(2, 199)},${pick(["00", "50", "90", "95"])} €`
-        : code === "pl" ? `${ri(5, 250)},${pick(["00", "50", "99"])} zł`
-        : code === "zh" ? `${ri(5, 380)}元`
-        : `$${ri(2, 199)}.${pick(["00", "25", "50", "95", "99"])}`,
-    () => `${ri(1, 9999)}`
-  ];
-  const text = pick(modes)();
-  return { text, kind: text.includes(" ") ? "phrase" : "word", tag: "number" };
-}
-
-/* ----- Prompts ----- */
-let anchorsUsed = {};
-let decks = {}, deckLang = null, prompt = "", kind = "word", remoteBuf = [], promptSeq = 0;
-function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function maxPhraseChars(code) {
-  // Handwriting takes far more room than the typed prompt: budget roughly 24px per letter (48px per hanzi)
-  const w = cv.clientWidth || innerWidth;
-  if (code === "zh") return Math.max(6, Math.floor(w / 48));
-  return Math.max(14, Math.floor(w / 24));
-}
-async function fetchRemotePrompt(l, reqKind) {
-  if (!CONFIG.useSupabasePrompts || !live) return null;
-  const maxLen = reqKind === "word" ? 24 : maxPhraseChars(l.code);
-  const idx = remoteBuf.findIndex(x => x.lang === l.code && (reqKind === "word" ? x.kind === "word" : x.kind !== "word") && x.text.length <= maxLen);
-  if (idx >= 0) return remoteBuf.splice(idx, 1)[0];
-  try {
-    const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/rpc/get_balanced_prompts`, {
-      method: "POST", headers: rpcHeaders(),
-      body: JSON.stringify({ p_lang: l.code, p_kind: reqKind === "word" ? "word" : "phrase", p_max_len: maxLen, p_limit: 25 })
-    });
-    if (!r.ok) return null;
-    const rows = await r.json();
-    if (Array.isArray(rows) && rows.length) {
-      for (const row of rows) remoteBuf.push({ lang: l.code, kind: row.kind === "word" ? "word" : "phrase", text: row.text });
-      return remoteBuf.shift();
-    }
-  } catch {}
-  return null;
-}
-
-async function nextPrompt() {
-  const seq = ++promptSeq;
-  prompt = ""; strokes = []; history = []; cur = null; pid = null; draw(); ui();
-  if (deckLang !== lang) { decks = {}; deckLang = lang; remoteBuf = []; }
-
-  let chosenText = "", chosenKind = "word", tagLabel = "";
-  const wantKind = kindMode === "mixed" ? (Math.random() < 0.5 ? "phrase" : "word") : kindMode;
-
-  // Eval anchors: the same short phrases for every writer, served now and then, once each per session
-  if (kindMode !== "word") {
-    const pool0 = await loadCorpus(lang);
-    if (seq !== promptSeq) return;
-    const used = anchorsUsed[sessionId + lang.code] || (anchorsUsed[sessionId + lang.code] = new Set());
-    const fresh = pool0.anchor.filter(t => !used.has(t) && t.length <= maxPhraseChars(lang.code));
-    if (fresh.length && Math.random() < CONFIG.anchorRate) {
-      const t = pick(fresh); used.add(t);
-      prompt = t; kind = "phrase";
-      $("#word").classList.toggle("long", true);
-      $("#word").textContent = prompt; $("#word").lang = lang.code;
-      $("#meta").textContent = `${lang.name} · sentence`;
-      strokes = []; history = []; draw(); ui();
-      return;
-    }
-  }
-
-  let g = null;
-  if (CONFIG.proceduralRate > 0 && Math.random() < CONFIG.proceduralRate) {
-    for (let i = 0; i < 6 && !g; i++) {
-      const c = genProcedural(lang.code);
-      if (kindMode === "mixed" || c.kind === kindMode) g = c;
-    }
-  }
-  if (g) {
-    chosenText = g.text; chosenKind = g.kind; tagLabel = g.tag;
-  } else {
-    const remote = await fetchRemotePrompt(lang, wantKind);
-    if (seq !== promptSeq) return;
-    if (remote) {
-      chosenText = remote.text; chosenKind = remote.kind;
-    } else {
-      const pool = await loadCorpus(lang);
-      if (seq !== promptSeq) return;
-      const maxLen = maxPhraseChars(lang.code);
-      let phrasePool = [...pool.short_phrase, ...pool.long_phrase].filter(s => s.length <= maxLen);
-      // Too few sentences fit this screen (phones held upright): use words instead of repeating the same few
-      if (phrasePool.length < 5) phrasePool = [];
-
-      chosenKind = wantKind;
-      if (chosenKind === "phrase" && !phrasePool.length) chosenKind = "word";
-      const src = chosenKind === "phrase" ? phrasePool : pool.word;
-      const deckKey = chosenKind === "phrase" ? `phrase_${maxLen}` : "word";
-      let d = decks[deckKey];
-      if (!d || d.i >= d.list.length) d = decks[deckKey] = { list: shuffle([...src]), i: 0 };
-      chosenText = d.list[d.i++];
-    }
-    tagLabel = chosenKind === "phrase" ? "sentence" : "word";
-  }
-
-  prompt = chosenText;
-  kind = chosenKind;
-  $("#word").classList.toggle("long", kind === "phrase" || prompt.length > 16);
-  $("#word").textContent = prompt;
-  $("#word").lang = lang.code;
-  $("#meta").textContent = `${lang.name} · ${tagLabel}`;
-  strokes = []; history = []; draw(); ui();
-}
-function begin() {
-  roundDone = 0;
-  $("#bar").hidden = !target;
-  show("write"); nextPrompt();
-}
-
-/* ----- Drawing pad ----- */
-const cv = $("#pad"), ctx = cv.getContext("2d");
-// Each stroke: { input: "pen"|"touch"|"mouse", pts: [[x, y, rawTimestampMs, pressure], ...] }
-let strokes = [], history = [], cur = null, pid = null, penSeen = false;
-
-function fit() {
-  const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1;
-  if (!r.width) return;
-  cv.width = Math.round(r.width * d); cv.height = Math.round(r.height * d);
-  ctx.setTransform(d, 0, 0, d, 0, 0); draw();
-}
-const padObserver = new ResizeObserver(fit); padObserver.observe(cv);
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => draw());
-const themeObserver = new MutationObserver(() => draw()); themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-
-const width = p => 1.6 + p * 3.4;
-function seg(a, b) {
-  ctx.lineWidth = width(b[3]); ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
-}
-function dot(a) { ctx.beginPath(); ctx.arc(a[0], a[1], width(a[3]) / 2, 0, Math.PI * 2); ctx.fill(); }
-function draw() {
-  ctx.clearRect(0, 0, cv.width, cv.height);
-  const ink = getComputedStyle(cv).color;
-  ctx.strokeStyle = ctx.fillStyle = ink; ctx.lineCap = ctx.lineJoin = "round";
-  for (const s of strokes) {
-    const p = s.pts;
-    dot(p[0]);
-    for (let i = 1; i < p.length; i++) seg(p[i - 1], p[i]);
-  }
-}
-const r1 = v => Math.round(v * 10) / 10, r3 = v => Math.round(v * 1000) / 1000;
-function point(e) {
-  const r = cv.getBoundingClientRect();
-  const p = e.pointerType === "mouse" || !e.pressure ? 0.5 : e.pressure;
-  return [r1(e.clientX - r.left), r1(e.clientY - r.top), Math.round(e.timeStamp), r3(p)];
-}
-cv.addEventListener("pointerdown", e => {
-  if (e.pointerType === "pen") penSeen = true;
-  if (e.pointerType === "touch" && penSeen) return;   // palm rejection once a pen has been used
-  if (cur || e.button > 0) return;
-  e.preventDefault(); cv.setPointerCapture(e.pointerId); pid = e.pointerId;
-  const s = { input: e.pointerType || "mouse", pts: [point(e)] };
-  cur = s.pts; strokes.push(s); history.push("stroke");
-  const ink = getComputedStyle(cv).color; ctx.strokeStyle = ctx.fillStyle = ink; ctx.lineCap = ctx.lineJoin = "round";
-  dot(cur[0]);
-});
-cv.addEventListener("pointermove", e => {
-  if (e.pointerId !== pid || !cur) return;
-  let evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [];
-  if (!evs.length) evs = [e];
-  for (const ev of evs) { const p = point(ev); seg(cur[cur.length - 1], p); cur.push(p); }
-});
-const end = e => { if (e.pointerId !== pid) return; cur = null; pid = null; ui(); };
-cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
-
-function strokeLength() {
-  let len = 0;
-  for (const s of strokes) {
-    const p = s.pts;
-    for (let i = 1; i < p.length; i++) len += Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]);
-  }
-  return len;
-}
-function dominantInput() {
-  const counts = {};
-  for (const s of strokes) counts[s.input] = (counts[s.input] || 0) + s.pts.length;
-  let best = "mouse", n = -1;
-  for (const [k, v] of Object.entries(counts)) if (v > n) { best = k; n = v; }
-  return best;
-}
-function normalizedStrokes() {
-  let minT = Infinity;
-  for (const s of strokes) for (const p of s.pts) if (p[2] < minT) minT = p[2];
-  if (!isFinite(minT)) minT = 0;
-  return strokes.map(s => s.pts.map(p => [p[0], p[1], Math.max(0, p[2] - minT), p[3]]));
-}
-
-function ui() {
-  const hasAny = strokes.length > 0 && !cur;
-  const ready = hasAny && !!prompt && strokeLength() >= CONFIG.minStrokeLengthPx;
-  $("#next").disabled = !ready; $("#clear").disabled = !hasAny; $("#undo").disabled = !history.length;
-  $("#count").textContent = target ? `${Math.min(roundDone + 1, target)} / ${target}` : `${roundDone} written`;
-  $("#bar i").style.width = target ? (roundDone / target * 100) + "%" : "0";
-}
-
-/* ----- Tools ----- */
-function undo() {
-  const h = history.pop(); if (!h) return;
-  if (h === "stroke") strokes.pop(); else strokes = h.restore;
-  draw(); ui();
-}
-function clear() { if (!strokes.length) return; history.push({ restore: strokes }); strokes = []; draw(); ui(); }
-function next() {
-  if (!prompt || !strokes.length || cur || strokeLength() < CONFIG.minStrokeLengthPx) return;
-  send("submit_sample", {
-    p_session: sessionId, p_prompt: prompt, p_kind: kind, p_lang: lang.code, p_strokes: normalizedStrokes(),
-    p_width: Math.round(cv.clientWidth), p_height: Math.round(cv.clientHeight),
-    p_dpr: devicePixelRatio || 1, p_input: dominantInput()
-  });
-  roundDone++; total++;
-  if (target && roundDone >= target) finish(); else nextPrompt();
-}
-$("#undo").addEventListener("click", undo);
-$("#clear").addEventListener("click", clear);
-$("#skip").addEventListener("click", nextPrompt);
-$("#next").addEventListener("click", next);
-$("#finish").addEventListener("click", finish);
-addEventListener("keydown", e => {
-  if ($("#write").hidden) return;
-  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); undo(); }
-  else if (e.key === "Enter") { e.preventDefault(); next(); }
-});
-
-/* ----- Done screen ----- */
-function doneMsg() {
-  const base = total === 1 ? "sample recorded." : "samples recorded.";
-  $("#done-msg").textContent = queue.length ? `${base} Saving ${queue.length} more, please keep this page open…` : base;
-}
-function finish() {
-  $("#done-n").textContent = total;
-  $("#code").textContent = sessionId;
-  $("#copy").textContent = "Copy";
-  doneMsg(); show("done");
-}
-$("#copy").addEventListener("click", async () => {
-  try { await navigator.clipboard.writeText(sessionId); $("#copy").textContent = "Copied"; }
-  catch { $("#copy").textContent = "Select and copy"; }
-});
-$("#more").addEventListener("click", begin);
-$("#home").addEventListener("click", () => show("start"));
-}
-</script>
+<noscript>This page needs JavaScript.</noscript>
 </body>
 </html>
