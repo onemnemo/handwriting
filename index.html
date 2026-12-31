@@ -19,7 +19,7 @@
 <main id="start">
   <h1>Handwriting Data Collection</h1>
   <p class="lead">We are collecting online handwriting samples (pen position, timing, and pressure) to train and evaluate open-source handwriting recognition models.</p>
-  <p class="note">Please write in your natural handwriting using a stylus or touchscreen if available (mouse also works), keeping each prompt on a single line. On a phone, landscape fits longer prompts.</p>
+  <p class="note">Please write in your natural handwriting using a stylus or touchscreen if available (mouse also works), keeping each prompt on a single line. Copy the text exactly, including capitals and punctuation. If you make a mistake, undo it and write it again. On a phone, landscape fits longer prompts.</p>
   <div class="scan">
     <img src="qr.svg" width="144" height="144" alt="QR code for write.mnemo.one">
     <p>Have a tablet? Scan the code to write there.</p>
@@ -158,6 +158,13 @@
     </div>
     <button type="button" class="primary" id="next" title="Submit and continue (Enter)" disabled>Next</button>
   </div>
+</main>
+
+<main id="review" hidden>
+  <h1>Check your writing</h1>
+  <p>Does each line match its text exactly? Rewrite or remove the ones that don't.</p>
+  <ul id="lines"></ul>
+  <div class="checked"><button type="button" class="primary" id="checked">Done</button></div>
 </main>
 
 <main id="done" hidden>

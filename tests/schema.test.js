@@ -42,12 +42,20 @@ test("a writer can write, change their answers and delete it all", { skip }, asy
   assert.deepEqual(await totals(db), { writers: 1, samples: 1, languages: { en: 1 } });
 });
 
-test("visitors reach nothing but the four functions", { skip }, async () => {
+test("a writer can remove one sample, but not somebody else's", { skip }, async () => {
+  const db = await start(), a = uuid(), b = uuid(), id = uuid(), remove = who => visitor(db, "select remove_sample($1,$2)", [who, id]);
+  await writer(db, a); await writer(db, b); await ink(db, a, { id }); await ink(db, a);
+  await remove(b); assert.equal((await totals(db)).samples, 2);
+  await remove(a); await remove(a); assert.equal((await totals(db)).samples, 1);
+  assert.equal((await db.query("select written from sessions where id=$1", [a])).rows[0].written, 1);
+});
+
+test("visitors reach nothing but the five functions", { skip }, async () => {
   const db = await start(); await writer(db, uuid());
   for (const sql of ["select * from sessions", "select * from samples", "insert into sessions(id,consent_version) values (gen_random_uuid(),'x')", "delete from samples", "select * from collector.visits", "select collector.visit(0,0)", "update collector.totals set samples=0"])
     await assert.rejects(visitor(db, sql), e => code(e) === "42501", sql);
   const { rows } = await db.query("select p.proname from pg_proc p join pg_namespace n on n.oid=p.pronamespace where n.nspname in ('public','collector') and has_function_privilege('anon',p.oid,'execute') and has_schema_privilege('anon',n.oid,'usage') order by 1");
-  assert.deepEqual(rows.map(r => r.proname), ["delete_writer", "get_totals", "save_writer", "submit_ink"]);
+  assert.deepEqual(rows.map(r => r.proname), ["delete_writer", "get_totals", "remove_sample", "save_writer", "submit_ink"]);
 });
 
 test("nonsense is refused", { skip }, async () => {

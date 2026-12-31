@@ -25,7 +25,7 @@ The site is a plain web page without a build step, plus a Postgres database at S
 | `qr.svg` | The QR code on the start page, which opens write.mnemo.one |
 | `outbox.js` | Keeps each sample on the device until the database has it |
 | `ink.js`, `tools/ink.py` | The compact stroke format |
-| `schema.sql` | Tables, limits and the four functions that visitors can call |
+| `schema.sql` | Tables, limits and the five functions that visitors can call |
 | `tools/export.py` | Downloads the samples and shows what is still missing |
 
 A mixed session of 25 prompts has 7 words, 12 sentences (8 from the corpus and 4 put together on the spot), 4 prompts with numbers and symbols, and 2 that every contributor gets. In a simulation, 500 people wrote more than 3,000 different words in each of the four languages with Latin letters. One writer in ten gets words and sentences that nobody else gets, for testing models.

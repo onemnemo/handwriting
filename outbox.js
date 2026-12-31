@@ -11,7 +11,7 @@ export class Outbox {
     this.held = null; this.lost = 0; this.trouble = null; this.paused = true; this.running = null;
     this.writerDirty = !!storage.get("writer-dirty");
   }
-  get waiting() { return this.queue.length + (this.held ? 1 : 0); }
+  get waiting() { return this.queue.filter(l => !l.body.remove).length + (this.held ? 1 : 0); }
 
   /** Calls a function of the database. An error has `status`, which is 0 without a connection. */
   async call(name, body) {
@@ -34,6 +34,11 @@ export class Outbox {
   }
   takeBack() { if (this.held) { this.storage.drop(this.held.key); this.held = null; this.onChange(); } }
   release() { if (this.held) { this.queue.push(this.held); this.held = null; this.onChange(); this.flush(); this.wake?.(); } }
+  /** Deletes a line that may have been sent already. It waits in the same queue, so it never overtakes the line itself. */
+  remove(code, id) {
+    const line = { key: `line.${Date.now().toString(36)}.~${id}`, body: { remove: true, p_code: code, p_id: id } };
+    this.storage.set(line.key, line.body); this.queue.push(line); this.onChange(); this.flush();
+  }
   empty() {
     for (const key of this.storage.keys("line.")) this.storage.drop(key);
     this.queue = []; this.held = null; this.writerDirty = false; this.lost = 0; this.trouble = null; this.storage.drop("writer-dirty"); this.onChange();
@@ -56,9 +61,12 @@ export class Outbox {
           const sent = JSON.stringify(this.writerBody());
           await this.call("save_writer", JSON.parse(sent));
           if (sent === JSON.stringify(this.writerBody())) { this.writerDirty = false; this.storage.drop("writer-dirty"); }
-        } else if (body) { await this.call("submit_ink", body); this.sent(line); } else this.writerDirty = false;
+        } else if (body?.remove) { await this.call("remove_sample", { p_code: body.p_code, p_id: body.p_id }); this.sent(line); }
+        else if (body) { await this.call("submit_ink", body); this.sent(line); } else this.writerDirty = false;
         this.trouble = null; pause = this.pauseMs; this.onChange();
       } catch (e) {
+        // A database without this function must not hold up the lines behind it. The removal is tried again on the next visit.
+        if (body?.remove && !this.writerDirty && e.status >= 400 && e.status < 500 && ![401, 429].includes(e.status)) { this.queue = this.queue.filter(l => l !== line); continue; }
         // The database doesn't know the writer: introduce them once more. If they still are unknown, the line is lost.
         const unknown = e.status === 404 && e.message.includes("unknown writer"); // Any other 404 is a database that isn't set up.
         if (unknown && body && !this.writerDirty && this.writerBody()?.p_code === body.p_code && this.introduced !== body.p_id) { this.introduced = body.p_id; this.writerDirty = true; continue; }

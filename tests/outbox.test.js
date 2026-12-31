@@ -10,7 +10,7 @@ function server(answer = () => 204) {
   db.fetch = async (url, { body }) => {
     const name = url.split("/").pop(), b = JSON.parse(body); db.calls.push(name);
     const s = answer(name, b, db.calls.length, db); if (s === 0) throw new TypeError("offline");
-    if (s < 300) { if (name === "save_writer") db.writers.add(b.p_code); else { if (!db.writers.has(b.p_code)) return new Response('{"message":"unknown writer"}', { status: 404 }); db.got.set(b.p_id, b); } return new Response(null, { status: 204 }); }
+    if (s < 300) { if (name === "save_writer") db.writers.add(b.p_code); else if (name === "remove_sample") db.got.delete(b.p_id); else { if (!db.writers.has(b.p_code)) return new Response('{"message":"unknown writer"}', { status: 404 }); db.got.set(b.p_id, b); } return new Response(null, { status: 204 }); }
     return new Response('{"message":"no"}', { status: s });
   };
   return db;
@@ -50,5 +50,16 @@ test("a refused line is counted and doesn't block the rest", async () => {
 test("pausing doesn't wait for the next try, and emptying clears the device", async () => {
   const s = storage(), o = box(server(() => 0), s); o.pauseMs = 60000; o.writerChanged(); write(o, 2); await new Promise(r => setTimeout(r, 20));
   const t = Date.now(); await o.pause(); assert.ok(Date.now() - t < 1000); o.empty(); assert.equal(s.m.size, 0); assert.equal(o.waiting, 0);
+});
+test("a line can be removed, whether it was sent or not", async () => {
+  const db = server(), o = box(db), a = line(), b = line(); o.writerChanged(); o.hold(a); o.release(); await o.running; assert.equal(db.got.size, 1);
+  o.remove(code, a.p_id); await o.running; assert.equal(db.got.size, 0);
+  const s = storage(), off = box(server(() => 0), s); off.hold(b); off.release(); off.remove(code, b.p_id); assert.equal(off.waiting, 1); await off.pause();
+  await box(db, s).running; assert.equal(db.got.size, 0); assert.equal(db.calls.at(-1), "remove_sample"); assert.equal(s.m.size, 0);
+});
+test("a database that can't remove yet doesn't hold up the rest", async () => {
+  const s = storage(), db = server(name => name === "remove_sample" ? 404 : 204), o = box(db, s), a = line(); o.writerChanged(); o.hold(a); o.release(); o.remove(code, a.p_id); write(o, 2);
+  await o.running; assert.equal(db.got.size, 3); assert.equal(o.trouble, null); assert.equal(s.m.size, 1);
+  const later = server(); later.writers.add(code); later.got.set(a.p_id, a); await box(later, s).running; assert.equal(later.got.size, 0); assert.equal(s.m.size, 0);
 });
 test("without storage it says so", () => { const o = box(server(() => 0), storage(false)); o.hold(line()); assert.ok(o.onlyHere); o.paused = true; o.wake?.(); });

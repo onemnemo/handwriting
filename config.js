@@ -1,4 +1,4 @@
-// Fill these in for your own project. The key is meant to be public: it can only call the four functions in schema.sql.
+// Fill these in for your own project. The key is meant to be public: it can only call the five functions in schema.sql.
 export const CONFIG = {
   supabaseUrl: "https://liajqxbduqyuupapndrc.supabase.co",
   supabaseKey: "sb_publishable_vWD7_4Xk5dM0J2oz-pRPmw_rojNjBB9",

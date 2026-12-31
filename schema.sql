@@ -187,6 +187,12 @@ begin
     on conflict (client_id) do nothing;
 end $$;
 
+-- Deletes one sample that its writer found wrong. Whoever has the code and the id of the sample may do that.
+create or replace function public.remove_sample(p_code uuid, p_id uuid) returns void
+language sql security definer set search_path = '' as $$
+  delete from public.samples where session_id = p_code and client_id = p_id;
+$$;
+
 -- Deletes a writer and everything they wrote. Whoever has the code may do that. Gives how many samples there were.
 create or replace function public.delete_writer(p_code uuid) returns int
 language plpgsql security definer set search_path = '' as $$
@@ -210,10 +216,12 @@ $$;
 revoke all on all functions in schema collector from public, anon, authenticated;
 revoke all on function public.save_writer(uuid, text, boolean, text, text, text) from public, authenticated;
 revoke all on function public.submit_ink(uuid, uuid, text, text, text, text, text, int, int, int, real, text, boolean) from public, authenticated;
+revoke all on function public.remove_sample(uuid, uuid) from public, authenticated;
 revoke all on function public.delete_writer(uuid) from public, authenticated;
 revoke all on function public.get_totals() from public, authenticated;
 grant execute on function public.save_writer(uuid, text, boolean, text, text, text) to anon;
 grant execute on function public.submit_ink(uuid, uuid, text, text, text, text, text, int, int, int, real, text, boolean) to anon;
+grant execute on function public.remove_sample(uuid, uuid) to anon;
 grant execute on function public.delete_writer(uuid) to anon;
 grant execute on function public.get_totals() to anon;
 

@@ -19,6 +19,10 @@ To try it on your own computer, run `python -m http.server` in this folder and o
 
 People who agreed to an earlier version of the text are asked again when they come back. Every sample keeps the version it was written under in `consent_version`. Version 1 samples have none there, theirs is in `sessions`.
 
+## Updating a site that runs version 2
+
+Run `schema.sql` again before you put new files online. It changes nothing that is already there.
+
 ## Limits
 
 - A network address can start 100 writers and send 5000 lines a day. A writer can send 5000 lines in all.

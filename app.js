@@ -97,13 +97,14 @@ $("delete").addEventListener("click", async () => {
 
 /* ----- A round of writing ----- */
 let prompts, prompt = null, target = 25, kind = "mixed", lang = "en", done = 0, held = null, perLetter = [], warned = false, saving = false;
+let round = [], redo = null; // What was written in this round, for the review, and the line that is being written again.
 
 function show(id) {
-  for (const v of ["start", "write", "done"]) $(v).hidden = v !== id;
+  for (const v of ["start", "write", "review", "done"]) $(v).hidden = v !== id;
   if (id !== "write") scrollTo(0, 0);
 }
 async function begin() {
-  lang = chosen("lang"); target = +chosen("amount"); kind = chosen("kind"); done = 0; held = null;
+  lang = chosen("lang"); target = +chosen("amount"); kind = chosen("kind"); done = 0; held = null; round = []; redo = null;
   const used = store.get("used") ?? {};
   prompts = new Prompts(lang, await corpusOf(lang), { used: used[lang] ?? [], tester: isTester(writer.code) });
   show("write"); fit(); next();
@@ -119,15 +120,16 @@ function ask(p) {
 function hint(text) { $("hint").textContent = text; }
 function buttons() {
   const has = strokes.length > 0 && !cur;
-  $("next").disabled = !has || saving; $("clear").disabled = !has; $("undo").disabled = !past.length || !!cur; $("previous").disabled = !held || saving; $("skip").disabled = saving;
-  $("count").textContent = target ? `${Math.min(done + 1, target)} / ${target}` : `${done} written`;
-  $("bar").hidden = !target; $("bar").firstElementChild.style.width = target ? `${done / target * 100}%` : "0";
+  $("next").disabled = !has || saving; $("clear").disabled = !has; $("undo").disabled = !past.length || !!cur; $("previous").disabled = !held || saving; $("skip").disabled = saving; $("skip").hidden = $("previous").hidden = !!redo;
+  $("finish").textContent = redo ? "Cancel" : "Finish"; $("next").textContent = redo ? "Save" : "Next";
+  $("count").textContent = redo ? "Rewrite" : target ? `${Math.min(done + 1, target)} / ${target}` : `${done} written`;
+  $("bar").hidden = !target || !!redo; $("bar").firstElementChild.style.width = target ? `${done / target * 100}%` : "0";
 }
 
 async function submit() {
   if (!prompt || !strokes.length || cur || saving) return;
   const problem = doubt(prompt, strokes, lang);
-  if (problem && !warned) { warned = true; hint(problem + " Press Next again to submit it anyway."); return; }
+  if (problem && !warned) { warned = true; hint(problem + ` Press ${redo ? "Save" : "Next"} again to submit it anyway.`); return; }
   saving = true; buttons();
   const start = strokes[0].points[0][2], rel = strokes.map(s => s.points.map(([x, y, t, p]) => [x, y, Math.max(0, t - start), p]));
   const count = {}; for (const s of strokes) count[s.input] = (count[s.input] ?? 0) + s.points.length;
@@ -135,23 +137,61 @@ async function submit() {
   const body = { p_code: writer.code, p_id: uuid(), p_prompt: asked.text, p_kind: asked.kind, p_source: asked.source, p_lang: lang, p_ink: await encode(rel),
     p_points: rel.reduce((n, s) => n + s.length, 0), p_width: w, p_height: h, p_dpr: devicePixelRatio || 1,
     p_input: Object.entries(count).sort((a, b) => b[1] - a[1])[0][0], p_doubtful: !!problem };
+  const line = { id: body.p_id, prompt: asked, strokes: rel };
+  if (redo) {
+    outbox.hold(body); outbox.release(); outbox.remove(writer.code, redo.id);
+    round[round.indexOf(redo)] = line; saving = false; review(line); return;
+  }
+  round.push(line);
   release(); // Only the newest sample can be written again.
   held = { body, prompt: asked }; outbox.hold(body);
   if (asked.text.length >= 4 && !problem) perLetter = [...perLetter, (Math.max(...xs) - Math.min(...xs)) / asked.text.length].slice(-8);
   done++; writer.total++; store.set("writer", writer);
   const used = store.get("used") ?? {}; used[lang] = [...(used[lang] ?? []), asked.text].slice(-1500); store.set("used", used);
   saving = false;
-  if (target && done >= target) finish(); else next();
+  if (target && done >= target) stop(); else next();
 }
 function release() { if (held) { outbox.release(); held = null; } }
 function previous() {
   if (!held || saving) return;
   const { prompt: again } = held;
-  outbox.takeBack(); held = null; done--; writer.total--; store.set("writer", writer);
+  outbox.takeBack(); held = null; round.pop(); done--; writer.total--; store.set("writer", writer);
   ask(again);
 }
-function finish() {
+/* ----- The review ----- */
+function picture(strokes) {
+  const all = strokes.flat(), xs = all.map(p => p[0]), ys = all.map(p => p[1]), x = Math.min(...xs), y = Math.min(...ys);
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg"), path = document.createElementNS(svg.namespaceURI, "path");
+  svg.setAttribute("viewBox", `${x - 4} ${y - 4} ${Math.max(...xs) - x + 8} ${Math.max(...ys) - y + 8}`);
+  svg.setAttribute("preserveAspectRatio", "xMinYMid meet"); svg.setAttribute("aria-hidden", "true");
+  // A dot has one point and still needs a line to be seen.
+  path.setAttribute("d", strokes.map(s => "M" + [...s, s.at(-1)].map(p => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join("L")).join(""));
+  svg.append(path); return svg;
+}
+function review(at = null) {
+  redo = null; prompt = null;
+  $("lines").replaceChildren(...round.map(line => {
+    const li = document.createElement("li"), text = document.createElement("p"), acts = document.createElement("div");
+    text.textContent = line.prompt.text; text.lang = lang;
+    for (const [name, act] of [["Rewrite", () => { redo = line; show("write"); fit(); ask(line.prompt); }], ["Remove", () => {
+      outbox.remove(writer.code, line.id); round = round.filter(l => l !== line); done--; writer.total--; store.set("writer", writer);
+      if (round.length) li.remove(); else finish();
+    }]]) {
+      const b = document.createElement("button"); b.type = "button"; b.textContent = name; b.setAttribute("aria-label", `${name}: ${line.prompt.text}`);
+      b.addEventListener("click", act); acts.append(b);
+    }
+    li.append(text, acts, picture(line.strokes)); return li;
+  }));
+  show("review");
+  if (at) $("lines").children[round.indexOf(at)]?.scrollIntoView({ block: "center" });
+}
+function stop() {
+  if (saving) return;
+  if (redo) { review(redo); return; }
   release();
+  if (round.length) review(); else finish();
+}
+function finish() {
   if (!done) { showWriter(); show("start"); return; }
   $("done-text").textContent = `${samples(done)} recorded.`;
   $("code").textContent = writer.code; $("copy").textContent = "Copy";
@@ -177,7 +217,7 @@ function fit() {
   // A line that was begun on another shape of screen would not fit its numbers any more.
   if (size && (Math.abs(size[0] - w) > 1 || Math.abs(size[1] - h) > 1)) { strokes = []; past = []; cur = null; pointer = null; size = null; hint("The drawing area changed size. Please write the prompt again."); buttons(); }
   canvas.width = Math.round(w * d); canvas.height = Math.round(h * d); ctx.setTransform(d, 0, 0, d, 0, 0); draw();
-  if (prompt && !strokes.length && prompt.source !== "word" && prompt.text.length > room() && prompts) next();
+  if (prompt && !redo && !strokes.length && prompt.source !== "word" && prompt.text.length > room() && prompts) next();
 }
 new ResizeObserver(fit).observe(canvas);
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
@@ -216,7 +256,7 @@ for (const type of ["touchstart", "touchmove"]) $("write").addEventListener(type
 function undo() { if (!past.length || cur) return; const p = past.pop(); if (p) strokes = p; else strokes.pop(); if (!strokes.length) size = null; warned = false; hint(""); draw(); buttons(); }
 function clear() { if (!strokes.length || cur) return; past.push(strokes); strokes = []; size = null; warned = false; hint(""); draw(); buttons(); }
 
-for (const [id, act] of Object.entries({ undo, clear, previous, next: submit, finish, more: begin, skip: () => !saving && next(), home: () => show("start") })) $(id).addEventListener("click", act);
+for (const [id, act] of Object.entries({ undo, clear, previous, next: submit, finish: stop, checked: finish, more: begin, skip: () => !saving && next(), home: () => show("start") })) $(id).addEventListener("click", act);
 addEventListener("keydown", e => {
   if ($("write").hidden) return;
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); undo(); }
