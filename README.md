@@ -28,7 +28,7 @@ The site is a plain web page without a build step, plus a Postgres database at S
 | `schema.sql` | Tables, limits and the four functions that visitors can call |
 | `tools/export.py` | Downloads the samples and shows what is still missing |
 
-A mixed session of 25 prompts has 7 words, 12 sentences, 4 prompts with numbers and symbols, and 2 that every contributor gets. Most sentences are put together on the spot. In a simulation of 500 people, about three out of four sentences were different, and in Chinese about two out of three.
+A mixed session of 25 prompts has 7 words, 12 sentences (8 from the corpus and 4 put together on the spot), 4 prompts with numbers and symbols, and 2 that every contributor gets. In a simulation, 500 people wrote more than 3,000 different words in each of the four languages with Latin letters. One writer in ten gets words and sentences that nobody else gets, for testing models.
 
 [SETUP.md](SETUP.md) explains how to run your own copy.
 

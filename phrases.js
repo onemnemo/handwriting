@@ -1,5 +1,6 @@
 // Building blocks for sentences that nobody has written before. Each language has its own small grammar, made so that
-// any combination is correct: the actions are infinitives, so nothing has to agree with the name or the day.
+// any combination is correct: the actions are infinitives, so nothing has to agree with the name or the day. testActions
+// and testThings are only for testers, see prompts.js. Never move one of them to the other lists.
 
 export const PHRASES = {
   en: {
@@ -7,6 +8,8 @@ export const PHRASES = {
     days: "Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday",
     actions: "fix the squeaky door|bake a lemon cake|water the plants|visit the aquarium|return the library books|jog along the river|book a quiet table|charge the laptop|feed the neighbour's cat|move the heavy sofa|call the dentist|buy new hiking boots|learn some Japanese|pack the suitcases|repair my bicycle|walk the dog|write a thank-you note|sharpen the kitchen knives|paint the fence green|pick up the parcel|try the Mexican place|finish the jigsaw puzzle|practise the violin|clean the fish tank|hang up the washing|check the tyre pressure|renew my passport|plant six tomatoes|cook dinner for eight|catch the early ferry|watch the solar eclipse|sort the recycling|unplug the toaster|tune the old guitar|make fresh orange juice|plan a surprise party|sweep the garage|borrow a ladder|mix the blue paint|go ice skating|order extra pizza|study chapter twelve|back up the photos|swap the batteries|build a snowman|sew on a button|explore the old castle|draw a map|print the boarding pass|taste the soup",
     things: "milk|eggs|brown rice|zucchini|jam|coffee|yoghurt|onions|matches|soap|walnuts|basil|quinoa|tape|light bulbs|ketchup|pears|flour|oat biscuits|figs|a mop|toothpaste|garlic|honey|AA batteries|kiwis|vinegar|dog food|sponges|blueberries",
+    testActions: "wind up the clock|rescue the kitten|polish the silver spoons|dig a small pond|iron a white shirt|knit a scarf|rent a canoe|label the jars|fold the napkins|prune the rose bushes|visit the lighthouse|record a podcast",
+    testThings: "lentils|paprika|batter mix|candles|radishes|plums|string|cinnamon|envelopes|yeast",
     made: ["{n} wants to {a} on {d}.", "Don't forget to {a}!", "Can you help me {a}?", "We could {a} at {t}.", "Did {n} {a} yesterday?", "I'd rather {a} than {a}.", "{n} and {n} will {a}.", "Why not {a} this {d}?", "Remind {n} to {a}.", "\"Let's {a},\" said {n}.", "To do: {a}", "First {a}, then {a}.", "Next {d} we have to {a}.", "Is it too late to {a}?", "{n} asked me to {a}.", "Buy {i}, {i} and {i}.", "Do we still need {i} or {i}?", "{n}: {i}, {i}, {i}", "No {i} left, get {i} instead.", "It's {t}. Time to {a}!", "Don't forget to {a} on {d}!", "Can you help me {a} before {t}?", "{n} has to {a} with {n}.", "Did {n} really {a} at {t}?", "On {d} at {t}: {a}", "Could you {a} and buy {i}?", "{n} and I will {a} on {d}.", "Ask {n} to {a} by {t}.", "{n} can {a} while I get {i}."]
   },
   de: {
@@ -14,6 +17,8 @@ export const PHRASES = {
     days: "Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag",
     actions: "den Müll rausbringen|einen Apfelkuchen backen|die Blumen gießen|das Fahrrad reparieren|im Fluss schwimmen|die Großeltern besuchen|neue Schuhe kaufen|den Zahnarzt anrufen|das Wohnzimmer streichen|Klavier üben|die Wäsche aufhängen|einen Tisch reservieren|den Koffer packen|früh aufstehen|das Fenster schließen|Suppe kochen|im Wald spazieren gehen|den Hund füttern|die Bücher zurückgeben|Japanisch lernen|das Paket abholen|die Küche putzen|zum Bahnhof laufen|ein Foto machen|das Licht ausschalten|die Reifen wechseln|Brötchen holen|einen Brief schreiben|den Schlüssel suchen|ins Museum gehen|die Tür ölen|Gemüse schneiden|den Text überprüfen|eine Pause machen|Tee trinken|das Zelt aufbauen|die Heizung aufdrehen|Schlittschuh laufen|den Rasen mähen|einen Vortrag halten|die Straße fegen|das Rätsel lösen|Milch und Käse einkaufen|den Zug nehmen|die Batterien tauschen|ein Märchen vorlesen|Geschenke einpacken|den Computer neu starten|mit Ayşe telefonieren|Plätzchen verzieren",
     things: "Milch|Eier|Käse|Äpfel|Öl|Brötchen|Joghurt|Zwiebeln|Quark|Nüsse|Seife|Kaffee|Mehl|Möhren|Gewürze|Reis|Grünkohl|Honig|Batterien|Pfirsiche|Butter|Süßkartoffeln|Tee|Essig|Klebeband|Pilze|Waschmittel|Zahnpasta|Kürbis|Salz",
+    testActions: "den Kamin anzünden|einen Schal stricken|die Hemden bügeln|ein Kanu mieten|die Gläser beschriften|das Silber polieren|den Leuchtturm besichtigen|eine Decke nähen|Kürbiskerne rösten|die Rosen gießen|einen Drachen steigen lassen|die Uhr stellen",
+    testThings: "Linsen|Kerzen|Radieschen|Pflaumen|Zimt|Hefe|Briefumschläge|Schnittlauch|Haferflocken|Rosinen",
     made: ["{n} will am {d} {a}.", "Bitte nicht vergessen: {a}!", "Willst du heute {a}?", "Wir könnten um {t} {a}.", "Ich muss noch {a}.", "{n} und {n} wollen {a}.", "Lieber {a} als {a}.", "Darf ich morgen {a}?", "Am {d} müssen wir {a}.", "\"Lass uns {a}\", sagte {n}.", "Zuerst {a}, dann {a}.", "Kann {n} am {d} {a}?", "Einkaufen: {i}, {i}, {i}", "Wir brauchen {i}, {i} und {i}.", "Hast du {i} oder {i}?", "{n}: {i} und {i}", "Es ist {t}. Ich möchte {a}!", "{n} möchte um {t} {a}.", "Willst du mit {n} {a}?", "{n} und {n} können am {d} {a}.", "Am {d} um {t}: {a}", "Ich will {a} und {i} kaufen.", "{n} soll bitte {a}!", "Müssen wir am {d} um {t} {a}?", "Vor {d} kann {n} nicht {a}."]
   },
   nb: {
@@ -21,6 +26,8 @@ export const PHRASES = {
     days: "mandag|tirsdag|onsdag|torsdag|fredag|lørdag|søndag",
     actions: "vanne blomstene|bake en eplekake|gå på ski|ringe tannlegen|måke snø|male gjerdet grønt|kjøpe nye støvler|bytte dekk|lufte hunden|koke fårikål|levere bøkene|rydde på kjøkkenet|øve på piano|hente pakken|sykle rundt vannet|fiske makrell|pakke kofferten|lese høyt|lage vafler|bade i sjøen|slå av lyset|lære litt japansk|besøke bestemor|fikse sykkelen|brette klærne|tenne bål|plukke blåbær|bestille billetter|sage ned treet|spille sjakk|skrive et brev|vaske bilen|hogge ved|lete etter nøklene|ta første buss|måle temperaturen|fylle på olje|sette opp teltet|gå en tur i fjellet|spørre læreren|smake på suppa|strikke en lue|stemme gitaren|kjøre til flyplassen|ta en pause|løse kryssordet|feire bursdagen|låne en stige|klippe plenen|sove ute",
     things: "melk|egg|brød|smør|løk|blåbær|kaffe|yoghurt|fårikålkjøtt|gulrøtter|såpe|ost|poteter|mel|syltetøy|pærer|batterier|rømme|kål|tørrfisk|teip|knekkebrød|appelsinjuice|nøtter|lyspærer|hvitløk|eddik|kvikklunsj|pålegg|havregryn",
+    testActions: "stryke skjortene|leie en kano|pusse sølvtøyet|grave en dam|merke glassene|stille klokka|se på fyret|sy et forkle|måle høyden på døra|rake løv|bygge en fuglekasse|plante tulipaner",
+    testThings: "linser|stearinlys|reddiker|plommer|kanel|gjær|konvolutter|rosiner|gressløk|hyssing",
     made: ["{n} vil {a} på {d}.", "Husk å {a}!", "Kan du hjelpe meg med å {a}?", "Vi kan {a} klokka {t}.", "Jeg vil heller {a} enn å {a}.", "{n} og {n} skal {a}.", "Skal vi {a} på {d}?", "\"La oss {a}\", sa {n}.", "Først må vi {a}, så skal vi {a}.", "Neste {d} må jeg {a}.", "Er det for sent å {a}?", "{n} ba meg om å {a}.", "Kjøp {i}, {i} og {i}.", "Trenger vi {i} eller {i}?", "{n}: {i}, {i}, {i}", "Klokka er {t}. På tide å {a}!", "Husk å {a} på {d}!", "{n} må {a} med {n}.", "Kan {n} {a} klokka {t}?", "På {d} klokka {t}: {a}", "Jeg skal {a} og kjøpe {i}.", "{n} og jeg vil {a} på {d}.", "Si til {n} at vi må {a}.", "Rekker vi å {a} før {t}?"]
   },
   pl: {
@@ -28,6 +35,8 @@ export const PHRASES = {
     days: "w poniedziałek|we wtorek|w środę|w czwartek|w piątek|w sobotę|w niedzielę",
     actions: "podlać kwiaty|upiec szarlotkę|zadzwonić do dentysty|naprawić rower|kupić świeży chleb|pomalować ścianę|odwiedzić babcię|wyrzucić śmieci|zagrać w szachy|umyć okna|wyjść z psem|ugotować żurek|oddać książki|znaleźć klucze|napisać list|pojechać nad jezioro|spakować walizkę|posprzątać kuchnię|obejrzeć mecz|zrobić zdjęcie|wstać wcześnie|zamknąć drzwi|uczyć się włoskiego|kupić bilety|wymienić żarówkę|zebrać grzyby|pójść na łyżwy|nakarmić gęsi|odebrać paczkę|zmierzyć temperaturę|naostrzyć nóż|przeczytać rozdział|wypić herbatę|posłuchać muzyki|rozwiązać krzyżówkę|zapłacić rachunek|zgasić światło|ćwiczyć jogę|zawiązać buty|rozłożyć namiot|przesunąć łóżko|zjeść śniadanie|narysować żółwia|wysłać zaproszenie|pożyczyć drabinę|skosić trawę|odkurzyć dywan|zdążyć na pociąg|odpocząć|wytrzeć kurz",
     things: "mleko|jajka|masło|chleb|żółty ser|cebula|jabłka|śmietana|mąka|kawa|sól|ryż|miód|czosnek|pączki|gruszki|baterie|płatki|mydło|olej|orzechy|wiśnie|świeczki|herbata|ogórki|taśma|proszek|bułki|dżem|źdźbła lnu",
+    testActions: "wyprasować koszulę|wypożyczyć kajak|wyczyścić srebro|wykopać staw|podpisać słoiki|nastawić zegar|zwiedzić latarnię|uszyć fartuch|zgrabić liście|zbudować karmnik|posadzić tulipany|puścić latawiec",
+    testThings: "soczewica|rodzynki|rzodkiewki|śliwki|cynamon|drożdże|koperty|sznurek|szczypiorek|papryka",
     made: ["{n} chce {a} {d}.", "Nie zapomnij {a}!", "Czy możesz {a}?", "Muszę jeszcze {a}.", "O {t} trzeba {a}.", "{n} i {n} chcą {a}.", "Wolę {a} niż {a}.", "Czy {d} da się {a}?", "Najpierw {a}, potem {a}.", "„Czas {a}”, mówi {n}.", "Jutro mamy {a}.", "Zakupy: {i}, {i}, {i}", "{n}: {i} i {i}", "Co wolisz: {i} czy {i}?", "Jest {t}. Pora {a}!", "Nie zapomnij {a} {d}!", "{n} musi {a} o {t}.", "Czy {n} może {a} {d}?", "{n} i {n} mają {a} {d}.", "Chcę {a} i kupić {i}.", "Przed {t} trzeba {a}.", "{n} woli {a} niż {a}.", "Czy zdążymy {a} przed {t}?"]
   },
   zh: {
@@ -35,6 +44,8 @@ export const PHRASES = {
     days: "星期一|星期二|星期三|星期四|星期五|星期六|星期天",
     actions: "去图书馆还书|买新鲜的水果|给奶奶打电话|学习游泳|打扫厨房|看一场电影|修理自行车|包饺子|去公园散步|写一封信|喝一杯热茶|整理书架|给花浇水|参加会议|坐地铁去机场|练习钢琴|拍几张照片|换一个灯泡|做晚饭|预订火车票|爬长城|打乒乓球|复习数学|洗衣服|遛狗|吃北京烤鸭|画一只熊猫|听古典音乐|搬沙发|去银行取钱|买两斤苹果|看日出",
     things: "牛奶|鸡蛋|面包|苹果|米饭|酱油|豆腐|茶叶|香蕉|白菜|牙膏|电池|饺子|葡萄|蜂蜜|肥皂",
+    testActions: "熨衬衫|租一条船|织一条围巾|种郁金香|放风筝|参观灯塔|扫落叶|钓鱼|擦玻璃|学打太极拳|堆雪人|缝纽扣",
+    testThings: "蜡烛|萝卜|李子|信封|葱|辣椒|绿豆|胡椒",
     made: ["{n}想在{d}{a}。", "别忘了{a}！", "你能帮我{a}吗？", "我们{d}一起{a}吧。", "{n}和{n}要{a}。", "先{a}，再{a}。", "我还没有{a}。", "你喜欢{i}还是{i}？", "请买{i}、{i}和{i}。", "“我要{a}。”{n}说。", "{t}以后可以{a}吗？", "{n}，今天{a}吧！", "{n}{d}{t}要{a}。", "{d}别忘了{a}！", "{n}和我想{a}。", "我想{a}，然后买{i}。", "{n}问：“谁要{a}？”", "{d}{t}，{a}。", "你和{n}{d}{a}吗？", "{n}不想{a}，想{a}。"]
   }
 };

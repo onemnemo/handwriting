@@ -1,6 +1,6 @@
 import { CONFIG } from "./config.js";
 import { encode } from "./ink.js";
-import { Prompts, parseCorpus } from "./prompts.js";
+import { Prompts, parseCorpus, isTester } from "./prompts.js";
 import { Outbox } from "./outbox.js";
 import { doubt, roomFor } from "./checks.js";
 
@@ -105,7 +105,7 @@ function show(id) {
 async function begin() {
   lang = chosen("lang"); target = +chosen("amount"); kind = chosen("kind"); done = 0; held = null;
   const used = store.get("used") ?? {};
-  prompts = new Prompts(lang, await corpusOf(lang), { used: used[lang] ?? [] });
+  prompts = new Prompts(lang, await corpusOf(lang), { used: used[lang] ?? [], tester: isTester(writer.code) });
   show("write"); fit(); next();
 }
 function room() { return roomFor(canvas.clientWidth, lang, perLetter); }

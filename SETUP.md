@@ -38,7 +38,11 @@ python tools/export.py --public   # only what may be published
 
 In PowerShell, set them with `$env:SUPABASE_URL = "..."`.
 
-Each line of `export/samples.jsonl` is one sample. `strokes` is a list of strokes, each a list of `[x, y, milliseconds, pressure]`. `x` and `y` are CSS pixels from the top left of the pad, whose size is in `width` and `height`. The dashed line is at 65% of the height. About a tenth of the writers are marked `test`. Keep them out of training, so that a model is measured on hands it has never seen. `check` says why a sample should be looked at before it is used.
+Each line of `export/samples.jsonl` is one sample. `strokes` is a list of strokes, each a list of `[x, y, milliseconds, pressure]`. `x` and `y` are CSS pixels from the top left of the pad, whose size is in `width` and `height`. The dashed line is at 65% of the height. About a tenth of the writers are marked `test`. Keep them out of training, so that a model is measured on hands it has never seen. They also get their own words and sentences. `seen` is true when the text of a test sample was written for training as well, which is always so for the anchors. Leave those out to measure on new texts.
+
+Nobody checks on the page whether the right text was written. Run a recognizer over the export and look at every sample where it disagrees with `text`.
+
+`check` says why a sample should be looked at before it is used.
 
 ## Deleting
 

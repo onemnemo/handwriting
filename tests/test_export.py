@@ -19,7 +19,7 @@ PACKED = "\\x01" + "01" + "02" + "14" + "28" + "00" + "e807" + "14" + "00" + "c8
 def rows(n=1200):
     return [{"id": i * 2, "prompt": "hello world", "kind": "phrase", "source": "made", "language": "en" if i % 3 else "nb", "strokes": None if i % 2 else [[[1, 2, 0, .5], [2, 2, 10, .5]]],
              "ink": PACKED if i % 2 else None, "width": 900, "height": 400, "dpr": 2, "input_type": "pen", "doubtful": False, "created_at": "2026-12-28T00:00:00Z",
-             "sessions": {"writer_no": i % 40 + 1, "consent_public": i % 40 < 10, "hand": "left", "style": None, "tool": None}} for i in range(1, n + 1)]
+             "sessions": {"id": f"{i % 40 * 6:02x}000000-0000-4000-8000-000000000000", "writer_no": i % 40 + 1, "consent_public": i % 40 < 10, "hand": "left", "style": None, "tool": None}} for i in range(1, n + 1)]
 
 
 class Fake(BaseHTTPRequestHandler):
@@ -47,15 +47,21 @@ class ExportTest(unittest.TestCase):
                 got = [json.loads(x) for x in pathlib.Path(folder, f"{name}.jsonl").read_text(encoding="utf-8").splitlines()]
                 self.assertEqual(len(got), n)
                 self.assertTrue(all(s["strokes"] == [[[1, 2, 0, .5], [2, 2, 10, .5]]] for s in got))
+                self.assertNotIn("0000-4000-8000", json.dumps(got))
                 if extra:
                     self.assertFalse({"id", "public", "created"} & set(got[0]))
         server.shutdown()
         server.server_close()
 
     def test_a_writer_is_on_one_side_only(self):
-        self.assertEqual({export.split_of(7) for _ in range(5)}.__len__(), 1)
-        share = sum(export.split_of(i) == "test" for i in range(5000)) / 5000
+        self.assertEqual({export.split_of("07aa") for _ in range(5)}.__len__(), 1)
+        share = sum(export.split_of(f"{i:02x}000000") == "test" for i in range(256)) / 256
         self.assertTrue(.08 < share < .13, share)
+
+    def test_texts_that_were_trained_on_are_marked(self):
+        s = [{"language": "en", "text": t, "split": p} for t, p in (("a", "train"), ("a", "test"), ("b", "test"))]
+        export.mark_seen(s)
+        self.assertEqual([x["seen"] for x in s], [False, True, False])
 
     def test_odd_samples_are_marked(self):
         rng = random.Random(1)

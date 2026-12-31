@@ -1,31 +1,38 @@
 // Decides what someone writes next, so that every contributor adds as much as possible.
 //
 // - A round is a fixed mix of words, sentences, symbols and anchors, not a coin toss for each prompt.
-// - Most sentences are put together on the spot, so hardly any two people write the same one.
-// - Of a handful of candidates the one with the letters that this writer has written least wins, and letters that are
+// - Most sentences come from the corpus, for many different words. Others are put together on the spot.
+// - Of a few candidates the one with the letters that this writer has written least wins, and letters that are
 //   rare in the language count for more.
+// - One writer in ten is a tester. Testers get words and sentences that nobody else gets, so a model can be measured on
+//   hands and texts that it has never seen. tools/export.py makes the same choice from the code.
 // - Anchors are the same few sentences for everybody, for comparing writers.
 
 import { PHRASES } from "./phrases.js";
 
 const MIX = {
-  mixed: { word: 7, corpus: 3, made: 9, symbols: 4, anchor: 2 },
-  phrase: { corpus: 5, made: 15, symbols: 3, anchor: 2 },
+  mixed: { word: 7, corpus: 8, made: 4, symbols: 4, anchor: 2 },
+  phrase: { corpus: 14, made: 6, symbols: 3, anchor: 2 },
   word: { word: 21, symbols: 4 }
 };
-const CANDIDATES = 6;
+const CANDIDATES = 6, FROM_CORPUS = 2; // With more from the corpus, everybody gets the same few texts with rare letters.
 const LETTER = /[\p{L}\p{N}\p{P}\p{S}]/u;
+
+/** True for one code in ten. The codes are random, so their first two digits are enough. */
+export const isTester = code => code.toLowerCase() < "1a";
 
 export function parseCorpus(data) {
   const text = list => (Array.isArray(list) ? list : []).map(x => (typeof x === "string" ? x : x?.text ?? "").trim()).filter(Boolean);
   const items = Array.isArray(data?.items) ? data.items : [];
-  return { word: text(items.filter(i => i?.kind === "word")), corpus: text(items.filter(i => i?.kind !== "word")), anchor: text(data?.eval_anchor) };
+  const side = list => ({ word: text(list.filter(i => i?.kind === "word")), corpus: text(list.filter(i => i?.kind !== "word")), anchor: text(data?.eval_anchor) });
+  return { ...side(items.filter(i => i?.split !== "eval")), test: side(items.filter(i => i?.split === "eval")) };
 }
 
 export class Prompts {
   /** `used` holds what this writer has had before, so that nothing comes twice. */
-  constructor(lang, corpus, { random = Math.random, used = [] } = {}) {
-    this.lang = lang; this.corpus = corpus; this.random = random;
+  constructor(lang, corpus, { random = Math.random, used = [], tester = false } = {}) {
+    if (tester && corpus.test) corpus = corpus.test;
+    this.lang = lang; this.corpus = corpus; this.tester = tester; this.random = random;
     this.used = new Set(used); this.seen = new Map(); this.deck = []; this.first = true;
     const count = new Map();
     for (const t of [...corpus.word, ...corpus.corpus]) for (const c of t) if (LETTER.test(c)) count.set(c, (count.get(c) ?? 0) + 1);
@@ -63,14 +70,14 @@ export class Prompts {
 
   best(source, room, again = false) {
     let list;
-    if (source === "made") list = Array.from({ length: CANDIDATES * 3 }, () => made(this.lang, this.random));
+    if (source === "made") list = Array.from({ length: CANDIDATES * 3 }, () => made(this.lang, this.random, this.tester));
     else if (source === "symbols") list = Array.from({ length: CANDIDATES }, () => symbols(this.lang, this.random));
     else list = this.corpus[source];
     list = list.filter(t => t && t.length <= (source === "word" ? Math.max(room, 24) : room) && (again || !this.used.has(t)));
     if (!list.length) return null;
     if (source === "anchor" || source === "symbols") return this.pick(list);
     let top = null, most = -1;
-    for (let i = 0; i < CANDIDATES; i++) {
+    for (let i = 0; i < (source === "made" ? CANDIDATES : FROM_CORPUS); i++) {
       const t = this.pick(list), v = this.value(t);
       if (v > most) { most = v; top = t; }
     }
@@ -91,12 +98,12 @@ export class Prompts {
 const split = {};
 function words(lang, key) { const id = lang + key; return split[id] ??= PHRASES[lang][key].split("|"); }
 
-export function made(lang, random = Math.random) {
+export function made(lang, random = Math.random, tester = false) {
   if (!PHRASES[lang]) return null;
   const pick = list => list[Math.floor(random() * list.length)], had = new Set();
   const other = key => { let w; do w = pick(words(lang, key)); while (had.has(w)); had.add(w); return w; };
   const text = pick(PHRASES[lang].made).replace(/\{(\w)\}/g, (_, slot) =>
-    slot === "n" ? other("names") : slot === "d" ? pick(words(lang, "days")) : slot === "a" ? other("actions") : slot === "i" ? other("things") : time(lang, random));
+    slot === "n" ? other("names") : slot === "d" ? pick(words(lang, "days")) : slot === "a" ? other(tester ? "testActions" : "actions") : slot === "i" ? other(tester ? "testThings" : "things") : time(lang, random));
   return text[0].toUpperCase() + text.slice(1);
 }
 

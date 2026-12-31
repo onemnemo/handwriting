@@ -10,7 +10,6 @@ handwriting is personal data. Contribution codes are never exported.
 """
 import argparse
 import collections
-import hashlib
 import json
 import os
 import pathlib
@@ -25,7 +24,7 @@ import ink  # noqa: E402
 
 PAGE = 500
 FIELDS = "id,prompt,kind,source,language,strokes,ink,width,height,dpr,input_type,doubtful,created_at," \
-         "sessions(writer_no,consent_public,hand,style,tool)"
+         "sessions(id,writer_no,consent_public,hand,style,tool)"
 
 
 def download(url, key):
@@ -43,15 +42,22 @@ def download(url, key):
         print(f"\r{last}", end="", file=sys.stderr)
 
 
-def split_of(writer):
-    """Whole writers go to one side, so a model is always tested on hands it has never seen."""
-    return "test" if hashlib.sha256(f"split-{writer}".encode()).digest()[0] < 26 else "train"
+def split_of(code):
+    """Whole writers go to one side, so a model is always tested on hands it has never seen. The page does the same, see isTester in prompts.js."""
+    return "test" if code.lower() < "1a" else "train"
+
+
+def mark_seen(samples):
+    """Marks test samples whose text was also written for training. Leave them out to measure on new texts only."""
+    trained = {(s["language"], s["text"]) for s in samples if s["split"] == "train"}
+    for s in samples:
+        s["seen"] = s["split"] == "test" and (s["language"], s["text"]) in trained
 
 
 def sample_of(row):
     who = row["sessions"]
     strokes = row["strokes"] if row["strokes"] else ink.unpack(bytes.fromhex(row["ink"].removeprefix("\\x")))
-    return {"id": row["id"], "writer": who["writer_no"], "split": split_of(who["writer_no"]), "text": row["prompt"],
+    return {"id": row["id"], "writer": who["writer_no"], "split": split_of(who["id"]), "text": row["prompt"],
             "language": row["language"], "kind": row["kind"], "source": row["source"], "input": row["input_type"],
             "hand": who["hand"], "style": who["style"], "tool": who["tool"], "public": who["consent_public"],
             "width": row["width"], "height": row["height"], "dpr": row["dpr"], "doubtful": row["doubtful"],
@@ -99,7 +105,8 @@ def report(samples):
     say = out.append
     writers = {s["writer"] for s in samples}
     say(f"{len(samples)} samples from {len(writers)} writers, {sum(s['split'] == 'test' for s in samples)} samples kept for testing "
-        f"({len({s['writer'] for s in samples if s['split'] == 'test'})} writers), {sum(bool(s['check']) for s in samples)} to look at")
+        f"({len({s['writer'] for s in samples if s['split'] == 'test'})} writers, "
+        f"{sum(s['split'] == 'test' and not s.get('seen') for s in samples)} with a text that is not in training), {sum(bool(s['check']) for s in samples)} to look at")
     first = {s["writer"]: s for s in samples}.values()
     for key in ("hand", "style", "tool"):
         say(f"  {key}: " + ", ".join(f"{k or 'not said'} {n}" for k, n in count(s[key] for s in first).most_common()))
@@ -142,6 +149,7 @@ def main():
     if not samples:
         sys.exit("No samples.")
     check(samples)
+    mark_seen(samples)
     if args.public:
         samples = for_publishing(samples)
     folder = pathlib.Path(args.to)
