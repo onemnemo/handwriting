@@ -59,7 +59,7 @@ test("500 people write many different words and every letter often", { timeout: 
     const own = { en: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ", de: "abcdefghijklmnopqrstuvwxyzäöüßABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜ", nb: "abcdefghijklmnopqrstuvwxyzæøåABCDEFGHIJKLMNOPQRSTUVWXYZÆØÅ", pl: "abcdefghijklmnoprstuwyząćęłńóśźżABCDEFGHIJKLMNOPRSTUWYZĆŁŚŹŻ", zh: "？！，。、" }[lang] + '0123456789.:-+=()[]{}<>"%/@_#&;~';
     const low = [...own].map(c => [c, letters.get(c) ?? 0, people.get(c) ?? 0]).sort((a, b) => a[1] - b[1]);
     t.diagnostic(`${lang}: ${total} sentences, ${sentences.size} different (${Math.round(100 * sentences.size / total)}%), ${words.size} words, rarest ${low.slice(0, 9).map(x => `${x[0]} ${x[1]}x/${x[2]}p`).join(", ")}`);
-    assert.ok(words.size > (lang === "zh" ? 1500 : 3000), `${lang} ${words.size} words`);
+    assert.ok(words.size > ({ zh: 1500, en: 6000 }[lang] ?? 3000), `${lang} ${words.size} words`);
     assert.ok(low[0][1] >= 40, `${lang} ${low[0]}`);
   }
 });

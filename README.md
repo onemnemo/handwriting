@@ -28,7 +28,7 @@ The site is a plain web page without a build step, plus a Postgres database at S
 | `schema.sql` | Tables, limits and the five functions that visitors can call |
 | `tools/export.py` | Downloads the samples and shows what is still missing |
 
-A mixed session of 25 prompts has 7 words, 12 sentences (8 from the corpus and 4 put together on the spot), 4 prompts with numbers and symbols, and 2 that every contributor gets. In a simulation, 500 people wrote more than 3,000 different words in each of the four languages with Latin letters. One writer in ten gets words and sentences that nobody else gets, for testing models.
+A mixed session of 25 prompts has 7 words, 12 sentences (8 from the corpus and 4 put together on the spot), 4 prompts with numbers and symbols, and 2 that every contributor gets. In a simulation, 500 people wrote more than 6,000 different words in English, and more than 3,000 each in German, Norwegian and Polish. The English corpus has about 11,500 different words. One writer in ten gets words and sentences that nobody else gets, for testing models.
 
 [SETUP.md](SETUP.md) explains how to run your own copy.
 
@@ -39,3 +39,5 @@ Corrections to the sentences in your own language are welcome. They are in `phra
 ## Licence
 
 The code is under the [MIT licence](LICENSE). The font Atkinson Hyperlegible is under the [SIL Open Font License](fonts/OFL.txt). The handwriting itself is not part of this repository.
+
+About 3,800 English sentences come from [Mozilla Common Voice](https://github.com/common-voice/common-voice), where volunteers gave them to the public domain (CC0). They have an id that begins with `en_c_`.
