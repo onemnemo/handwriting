@@ -5,7 +5,7 @@
 1. Create a Supabase project in an EU region.
 2. Open the SQL editor and run all of `schema.sql`.
 3. Fill in `config.js` with the project URL and the publishable key. The key is meant to be public.
-4. In `index.html`, change the team, the contact address, the region and the consent text to your own.
+4. In `index.html`, change the team, the contact address, the region and the consent text to your own. Replace `qr.svg` with a code for your address.
 5. Put the folder on any static host with HTTPS, such as Cloudflare Pages, Netlify or GitHub Pages.
 
 To try it on your own computer, run `python -m http.server` in this folder and open `http://localhost:8000`. It then writes to the project in `config.js`.

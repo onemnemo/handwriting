@@ -22,6 +22,7 @@ The site is a plain web page without a build step, plus a Postgres database at S
 | `index.html`, `style.css`, `app.js` | The page |
 | `prompts.js`, `phrases.js`, `corpus/` | Choose what someone writes next |
 | `checks.js` | Asks when a sample looks incomplete |
+| `qr.svg` | The QR code on the start page, which opens write.mnemo.one |
 | `outbox.js` | Keeps each sample on the device until the database has it |
 | `ink.js`, `tools/ink.py` | The compact stroke format |
 | `schema.sql` | Tables, limits and the four functions that visitors can call |
