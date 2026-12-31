@@ -72,13 +72,19 @@ h1{
   line-height:1.18;
   margin:0 0 6px;
 }
-.byline{
-  margin:0 0 20px;
-  color:var(--mute);
-  font-size:15px;
-}
+#start h1{margin-bottom:20px}
 .lead{margin:0 0 10px}
 .note{margin:0;font-size:15px;color:var(--mute)}
+.scan{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin-top:20px;
+}
+.scan p{margin:0;font-size:15px}
+.scan img{flex:none;border:1px solid var(--line);border-radius:2px}
+/* Whoever is on a tablet already does not need it. */
+@media (pointer:coarse) and (min-width:600px) and (min-height:600px){.scan{display:none}}
 h2{
   font-size:18px;
   font-weight:600;
