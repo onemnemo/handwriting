@@ -81,6 +81,7 @@
   <h2>Consent</h2>
   <div class="consent">
     <label><input type="checkbox" id="c-train"><span>I agree that the handwriting I submit is stored and used to train handwriting recognition models, which will be released as open source and used in the note-taking app Grapho. I have read the privacy notice below.</span></label>
+    <label><input type="checkbox" id="c-agree"><span>I accept the contributor agreement below.</span></label>
     <label><input type="checkbox" id="c-age"><span>I am 16 years of age or older.</span></label>
     <label><input type="checkbox" id="c-public"><span>I also allow my samples to be included in a public dataset. <span class="opt">(optional)</span></span></label>
   </div>
@@ -90,9 +91,28 @@
   <hr>
 
   <details>
+    <summary>Contributor agreement</summary>
+    <p>This is an agreement between you and the Mnemo team ("we"). The person responsible is <a href="https://github.com/torstfugl">@torstfugl</a> on GitHub. It says what we may do with the handwriting samples you submit, and what we must and must not do. The privacy notice explains how we handle personal data.</p>
+    <h3>What you allow</h3>
+    <p>Your handwriting stays yours. You allow us, free of charge, to store your samples and use them to train and evaluate handwriting recognition models, and to release those models and use them in apps such as Grapho. We may publish the samples themselves only if you check the optional box about the public dataset.</p>
+    <h3>We must not sell your samples</h3>
+    <p>We must not sell, rent or trade your samples, or give them to anyone in return for money or other benefits. Companies that store data for us may handle them only on our behalf.</p>
+    <h3>We must release the models for free</h3>
+    <p>Every model trained on your samples that we use in a released app or share outside the team must be available to everyone, free of charge, under a license approved by the Open Source Initiative. It must be available no later than the day we start using or sharing it that way.</p>
+    <h3>Deletion</h3>
+    <p>You can delete your samples on this site at any time with your contribution code, without giving a reason. That also ends the permission you gave us. We must delete them from our own working copies within 30 days and leave them out of later versions of the public dataset. Models already trained and dataset copies already published cannot be taken back.</p>
+    <h3>What we ask of you</h3>
+    <p>Submit only your own handwriting, and write only the displayed prompt. You do not have to contribute any particular amount and can stop at any time. You are not paid.</p>
+    <h3>Changes and transfer</h3>
+    <p>If we change this agreement, we ask you to accept the new version before you write more. A change cannot weaken these promises for samples you have already submitted. If someone else takes over the project, they may receive your samples only if they take on the same promises. The promises also cover samples you submitted before this agreement existed.</p>
+    <h3>Law</h3>
+    <p>Norwegian law applies. You keep any rights that the law of the country you live in gives you as a consumer, and your rights under the GDPR. Questions: <a href="mailto:privacy@mnemo.one">privacy@mnemo.one</a></p>
+  </details>
+
+  <details>
     <summary>Privacy notice</summary>
     <h3>Controller</h3>
-    <p>The Mnemo team. Contact: <a href="mailto:privacy@mnemo.one">privacy@mnemo.one</a></p>
+    <p>The Mnemo team. The person responsible is <a href="https://github.com/torstfugl">@torstfugl</a> on GitHub. Contact: <a href="mailto:privacy@mnemo.one">privacy@mnemo.one</a></p>
     <h3>Data collected</h3>
     <p>The pen strokes you draw (position, timing, and pressure), the prompted text, your drawing area dimensions, input type (pen, finger, or mouse), submission timestamp, and your answers about hand, style, and input if you give them. We do not ask for your name or email address.</p>
     <h3>IP addresses</h3>
@@ -108,7 +128,7 @@
     <h3>Please note</h3>
     <p>Only write the displayed prompt. Do not write your name, signature, or any personally identifying information.</p>
     <h3>Version</h3>
-    <p>Consent version <span id="version"></span></p>
+    <p>Consent version <span id="version"></span>. It covers the consent text, the contributor agreement and this notice.</p>
   </details>
 
   <details>

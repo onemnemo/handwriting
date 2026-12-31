@@ -53,11 +53,11 @@ for (const id of ["hands", "styles", "tools"]) $(id).addEventListener("click", e
 });
 for (const i of document.querySelectorAll("#hands input:checked,#styles input:checked,#tools input:checked")) i.dataset.on = "1";
 
-const ready = () => { $("go").disabled = !$("c-train").checked || !$("c-age").checked; };
-for (const id of ["c-train", "c-age"]) $(id).addEventListener("change", ready);
+const ready = () => { $("go").disabled = !$("c-train").checked || !$("c-agree").checked || !$("c-age").checked; };
+for (const id of ["c-train", "c-agree", "c-age"]) $(id).addEventListener("change", ready);
 function showWriter() {
   const agreed = !!writer && writer.version === CONFIG.consentVersion;
-  $("c-train").checked = $("c-age").checked = agreed;
+  $("c-train").checked = $("c-agree").checked = $("c-age").checked = agreed;
   $("c-public").checked = agreed && writer.public;
   $("code-in").value = writer?.code ?? "";
   ready();

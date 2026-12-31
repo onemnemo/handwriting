@@ -11,7 +11,7 @@ Contributors choose a language (English, German, Norwegian, Polish or Chinese) a
 - Samples are included in the public dataset only with separate consent.
 - Contributors can delete everything they wrote with their contribution code.
 
-The full privacy notice is on the page.
+The contributor agreement makes these promises binding. It is on the page, together with the full privacy notice.
 
 ## How it works
 
