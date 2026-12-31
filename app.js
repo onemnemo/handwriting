@@ -193,7 +193,10 @@ function point(e, box) {
   return [e.clientX - box.left, e.clientY - box.top, e.timeStamp, Math.min(1, pressure)];
 }
 canvas.addEventListener("pointerdown", e => {
-  if (e.pointerType === "pen") penSeen = true;
+  if (e.pointerType === "pen" && !penSeen) { // What a hand left before the pen came is not writing.
+    penSeen = true;
+    if (strokes.some(s => s.input === "touch")) { strokes = strokes.filter(s => s.input !== "touch"); past = strokes.map(() => null); cur = null; draw(); }
+  }
   if (e.pointerType === "touch" && penSeen || cur || saving || e.button > 0 || !prompt) return; // Once a pen was used, a touch is a palm.
   if (strokes.reduce((n, s) => n + s.points.length, 0) > MOST_POINTS || strokes.length >= 600) { hint("This sample is full. Submit it or clear it."); return; }
   e.preventDefault(); canvas.setPointerCapture(e.pointerId); pointer = e.pointerId;
